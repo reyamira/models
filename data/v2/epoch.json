@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-11-30T06:18:35.542497774+00:00",
+    "fetched_at": "2026-11-30T18:18:29.493228036+00:00",
     "verified": true
   },
   "metrics": [
@@ -69,7 +69,7 @@
       "label": "Chess Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-11-27",
       "description": "100 programmatically generated chess positions (in FEN) where the model must name the single best move as judged by Stockfish. Scored as accuracy (% of positions with the correct move); higher is better.",
       "short_label": "Chess"
     },
@@ -120,14 +120,14 @@
       "label": "Frontiermath Tier 4 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-20"
+      "last_updated": "2026-11-30"
     },
     {
       "id": "frontiermath_tiers_1_3_v2",
       "label": "Frontiermath Tiers 1 3 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-20"
+      "last_updated": "2026-11-30"
     },
     {
       "id": "frontierswe",
@@ -141,14 +141,14 @@
       "label": "Furniture Assembly",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-20"
+      "last_updated": "2026-11-27"
     },
     {
       "id": "gpqa_diamond",
       "label": "GPQA Diamond",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-11-27",
       "description": "198 'Google-proof' graduate-level biology, chemistry, and physics questions that stump non-experts even with web access. Scored as accuracy (% correct); higher is better.",
       "short_label": "GPQA"
     },
@@ -171,21 +171,21 @@
       "label": "Mirrorcode",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-21"
+      "last_updated": "2026-11-27"
     },
     {
       "id": "mystery_game_puzzles",
       "label": "Mystery Game Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-20"
+      "last_updated": "2026-11-27"
     },
     {
       "id": "otis_mock_aime_2024_2025",
       "label": "OTIS Mock AIME",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-11-27",
       "description": "45 competition-style math problems from the 2024-2025 OTIS Mock AIME exams (integer answers 0-999), harder than MATH Level 5 but easier than FrontierMath. Scored as accuracy (% correct); higher is better.",
       "short_label": "OTIS AIME"
     },
@@ -224,7 +224,7 @@
       "label": "SimpleQA Verified",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-11-27",
       "description": "A cleaned 1,000-prompt factuality benchmark of short fact-seeking questions, measuring parametric knowledge and resistance to hallucination. Scored as accuracy (% answered correctly); higher is better.",
       "short_label": "SimpleQA"
     },
@@ -233,21 +233,21 @@
       "label": "Spireclimb",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-23"
+      "last_updated": "2026-11-27"
     },
     {
       "id": "spireclimb_sts1_a20_heart",
       "label": "Spireclimb Sts1 A20 Heart",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-23"
+      "last_updated": "2026-11-27"
     },
     {
       "id": "spireclimb_sts2_a10",
       "label": "Spireclimb Sts2 A10",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-23"
+      "last_updated": "2026-11-27"
     },
     {
       "id": "surface_evolver_bench",
@@ -564,17 +564,65 @@
           "value": 0.5704989154013016,
           "date": "2026-11-17"
         },
+        "chess_puzzles": {
+          "value": 0.78,
+          "date": "2026-11-27"
+        },
         "dtbench": {
           "value": 0.9733,
           "date": "2026-11-17"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.9512195121951219,
+          "date": "2026-11-27"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.9263157894736842,
+          "date": "2026-11-27"
+        },
+        "furniture_assembly": {
+          "value": 0.9083333333333333,
+          "date": "2026-11-27"
+        },
+        "gpqa_diamond": {
+          "value": 0.9621212121212122,
+          "date": "2026-11-27"
         },
         "lmca": {
           "value": 57.04,
           "date": "2026-11-17"
         },
+        "mirrorcode": {
+          "value": 0.7,
+          "date": "2026-11-27"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.93,
+          "date": "2026-11-27"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 1.0,
+          "date": "2026-11-27"
+        },
         "simplebench": {
           "value": 0.6990000000000001,
           "date": "2026-11-17"
+        },
+        "simpleqa_verified": {
+          "value": 0.708,
+          "date": "2026-11-27"
+        },
+        "spireclimb": {
+          "value": 0.19833333333333333,
+          "date": "2026-11-27"
+        },
+        "spireclimb_sts1_a20_heart": {
+          "value": 0.18333333333333332,
+          "date": "2026-11-27"
+        },
+        "spireclimb_sts2_a10": {
+          "value": 0.21333333333333335,
+          "date": "2026-11-27"
         }
       }
     },
@@ -1040,6 +1088,14 @@
         "ebr_bench": {
           "value": 0.17142857142857143,
           "date": "2026-11-19"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.43902439024390244,
+          "date": "2026-11-30"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.7263157894736842,
+          "date": "2026-11-30"
         },
         "furniture_assembly": {
           "value": 0.48333333333333334,
