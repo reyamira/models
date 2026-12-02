@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-01T18:18:17.956370138+00:00",
+    "fetched_at": "2026-12-02T06:18:30.086702112+00:00",
     "verified": true
   },
   "metrics": [
@@ -120,14 +120,14 @@
       "label": "Frontiermath Tier 4 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-30"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "frontiermath_tiers_1_3_v2",
       "label": "Frontiermath Tiers 1 3 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-30"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "frontierswe",
@@ -141,7 +141,7 @@
       "label": "Furniture Assembly",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-27"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "gpqa_diamond",
@@ -295,6 +295,18 @@
         "chess_puzzles": {
           "value": 0.39,
           "date": "2026-11-25"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.0975609756097561,
+          "date": "2026-12-01"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.4105263157894737,
+          "date": "2026-12-01"
+        },
+        "furniture_assembly": {
+          "value": 0.175,
+          "date": "2026-12-01"
         },
         "gpqa_diamond": {
           "value": 0.8680555555555556,
@@ -9123,6 +9135,33 @@
         "ale_bench": {
           "value": 1299.9,
           "date": "2025-12-18"
+        }
+      }
+    },
+    {
+      "id": "seed-1.8",
+      "name": "seed-1.8_high",
+      "display_name": "seed-1.8",
+      "creator": "bytedance",
+      "creator_name": "ByteDance",
+      "release_date": "2025-12-18",
+      "effort_level": "high",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.21,
+          "date": "2026-11-09"
+        },
+        "gpqa_diamond": {
+          "value": 0.8106060606060606,
+          "date": "2026-11-09"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 0.8472222222222222,
+          "date": "2026-11-09"
+        },
+        "simpleqa_verified": {
+          "value": 0.208,
+          "date": "2026-11-09"
         }
       }
     },
