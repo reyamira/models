@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-04T18:18:30.390018301+00:00",
+    "fetched_at": "2026-12-05T06:18:25.954705232+00:00",
     "verified": true
   },
   "metrics": [
@@ -69,7 +69,7 @@
       "label": "Chess Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "description": "100 programmatically generated chess positions (in FEN) where the model must name the single best move as judged by Stockfish. Scored as accuracy (% of positions with the correct move); higher is better.",
       "short_label": "Chess"
     },
@@ -280,6 +280,10 @@
       "creator_name": "Amazon",
       "release_date": "2026-12-01",
       "scores": {
+        "chess_puzzles": {
+          "value": 0.4,
+          "date": "2026-12-02"
+        },
         "frontiermath_tier_4_v2": {
           "value": 0.5121951219512195,
           "date": "2026-12-02"
