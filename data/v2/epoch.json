@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-08T06:18:29.565807990+00:00",
+    "fetched_at": "2026-12-08T18:20:18.952069606+00:00",
     "verified": true
   },
   "metrics": [
@@ -104,7 +104,7 @@
       "label": "Frontiermath Erdos",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-20"
+      "last_updated": "2026-11-27"
     },
     {
       "id": "frontiermath_tier_4_v2",
@@ -1085,6 +1085,10 @@
           "value": 70.61,
           "date": "2026-11-09"
         },
+        "mirrorcode": {
+          "value": 0.9888888888888889,
+          "date": "2026-11-06"
+        },
         "mystery_game_puzzles": {
           "value": 0.9,
           "date": "2026-11-06"
@@ -1347,6 +1351,10 @@
           "value": 0.780952380952381,
           "date": "2026-10-26"
         },
+        "frontiermath_erdos": {
+          "value": 0.014705882352941176,
+          "date": "2026-11-27"
+        },
         "frontiermath_tier_4_v2": {
           "value": 0.926829268292683,
           "date": "2026-10-26"
@@ -1511,6 +1519,50 @@
         "spireclimb_sts2_a10": {
           "value": 0.0,
           "date": "2026-11-13"
+        }
+      }
+    },
+    {
+      "id": "flint",
+      "name": "flint",
+      "display_name": "flint",
+      "creator": "recursive",
+      "creator_name": "Recursive",
+      "release_date": "2026-10-21",
+      "scores": {
+        "gpqa_diamond": {
+          "value": 0.73989898989899,
+          "date": "2026-12-03"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 0.825,
+          "date": "2026-12-03"
+        },
+        "simpleqa_verified": {
+          "value": 0.069,
+          "date": "2026-12-03"
+        }
+      }
+    },
+    {
+      "id": "flint-int4-gguf",
+      "name": "flint-int4-gguf",
+      "display_name": "flint-int4-gguf",
+      "creator": "recursive",
+      "creator_name": "Recursive",
+      "release_date": "2026-10-21",
+      "scores": {
+        "gpqa_diamond": {
+          "value": 0.7089646464646465,
+          "date": "2026-12-03"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 0.8305555555555556,
+          "date": "2026-12-03"
+        },
+        "simpleqa_verified": {
+          "value": 0.073,
+          "date": "2026-12-03"
         }
       }
     },
