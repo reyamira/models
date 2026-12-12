@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-11T18:18:41.191375333+00:00",
+    "fetched_at": "2026-12-12T06:18:51.830662434+00:00",
     "verified": true
   },
   "metrics": [
@@ -60,7 +60,7 @@
       "label": "Chess Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-10",
       "description": "100 programmatically generated chess positions (in FEN) where the model must name the single best move as judged by Stockfish. Scored as accuracy (% of positions with the correct move); higher is better.",
       "short_label": "Chess"
     },
@@ -70,6 +70,13 @@
       "kind": "percentage",
       "group": "Academic",
       "last_updated": "2026-11-10"
+    },
+    {
+      "id": "critpt_v2",
+      "label": "Critpt V2",
+      "kind": "percentage",
+      "group": "Academic",
+      "last_updated": "2026-12-04"
     },
     {
       "id": "cursorbench",
@@ -90,7 +97,7 @@
       "label": "Ebr Bench",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-27"
+      "last_updated": "2026-12-10"
     },
     {
       "id": "frontiercode",
@@ -111,14 +118,14 @@
       "label": "Frontiermath Tier 4 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-03"
+      "last_updated": "2026-12-10"
     },
     {
       "id": "frontiermath_tiers_1_3_v2",
       "label": "Frontiermath Tiers 1 3 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-03"
+      "last_updated": "2026-12-11"
     },
     {
       "id": "frontierswe",
@@ -132,14 +139,14 @@
       "label": "Furniture Assembly",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-03"
+      "last_updated": "2026-12-10"
     },
     {
       "id": "gpqa_diamond",
       "label": "GPQA Diamond",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-11",
       "description": "198 'Google-proof' graduate-level biology, chemistry, and physics questions that stump non-experts even with web access. Scored as accuracy (% correct); higher is better.",
       "short_label": "GPQA"
     },
@@ -169,14 +176,14 @@
       "label": "Mystery Game Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-03"
+      "last_updated": "2026-12-11"
     },
     {
       "id": "otis_mock_aime_2024_2025",
       "label": "OTIS Mock AIME",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-11",
       "description": "45 competition-style math problems from the 2024-2025 OTIS Mock AIME exams (integer answers 0-999), harder than MATH Level 5 but easier than FrontierMath. Scored as accuracy (% correct); higher is better.",
       "short_label": "OTIS AIME"
     },
@@ -215,7 +222,7 @@
       "label": "SimpleQA Verified",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-11",
       "description": "A cleaned 1,000-prompt factuality benchmark of short fact-seeking questions, measuring parametric knowledge and resistance to hallucination. Scored as accuracy (% answered correctly); higher is better.",
       "short_label": "SimpleQA"
     },
@@ -257,6 +264,95 @@
   ],
   "models": [
     {
+      "id": "muse-ember-1.1",
+      "name": "muse-ember-1.1_max",
+      "display_name": "muse-ember-1.1",
+      "creator": "meta-ai",
+      "creator_name": "Meta AI",
+      "release_date": "2026-12-08",
+      "effort_level": "max",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.47,
+          "date": "2026-12-10"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.6585365853658537,
+          "date": "2026-12-10"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.8,
+          "date": "2026-12-11"
+        },
+        "furniture_assembly": {
+          "value": 0.525,
+          "date": "2026-12-10"
+        },
+        "gpqa_diamond": {
+          "value": 0.922979797979798,
+          "date": "2026-12-10"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.33,
+          "date": "2026-12-11"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 0.9972222222222222,
+          "date": "2026-12-10"
+        },
+        "simpleqa_verified": {
+          "value": 0.296,
+          "date": "2026-12-10"
+        }
+      }
+    },
+    {
+      "id": "Qwen4-35B-A3B",
+      "name": "Qwen4-35B-A3B",
+      "display_name": "Qwen4-35B-A3B",
+      "creator": "alibaba",
+      "creator_name": "Alibaba",
+      "release_date": "2026-12-04",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.2,
+          "date": "2026-12-08"
+        },
+        "critpt_v2": {
+          "value": 0.334285714285714,
+          "date": "2026-12-04"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.14634146341463414,
+          "date": "2026-12-10"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.49473684210526314,
+          "date": "2026-12-10"
+        },
+        "furniture_assembly": {
+          "value": 0.2916666666666667,
+          "date": "2026-12-08"
+        },
+        "gpqa_diamond": {
+          "value": 0.8800505050505051,
+          "date": "2026-12-08"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.26,
+          "date": "2026-12-08"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 0.9666666666666667,
+          "date": "2026-12-08"
+        },
+        "simpleqa_verified": {
+          "value": 0.129,
+          "date": "2026-12-08"
+        }
+      }
+    },
+    {
       "id": "Ergo",
       "name": "Ergo",
       "display_name": "Ergo",
@@ -267,6 +363,10 @@
         "chess_puzzles": {
           "value": 0.4,
           "date": "2026-12-02"
+        },
+        "critpt_v2": {
+          "value": 0.617142857142857,
+          "date": "2026-12-01"
         },
         "frontiermath_tier_4_v2": {
           "value": 0.5121951219512195,
@@ -296,16 +396,19 @@
     },
     {
       "id": "glm-5.4",
-      "name": "glm-5.4_max",
+      "name": "glm-5.4",
       "display_name": "glm-5.4",
       "creator": "z-ai-zhipu-ai",
       "creator_name": "Z.ai (Zhipu AI)",
       "release_date": "2026-11-23",
-      "effort_level": "max",
       "scores": {
         "chess_puzzles": {
           "value": 0.39,
           "date": "2026-12-03"
+        },
+        "critpt_v2": {
+          "value": 0.7000000000000001,
+          "date": "2026-11-23"
         },
         "frontiermath_tier_4_v2": {
           "value": 0.4146341463414634,
@@ -361,6 +464,10 @@
           "value": 0.42,
           "date": "2026-11-25"
         },
+        "critpt_v2": {
+          "value": 0.314285714285714,
+          "date": "2026-11-20"
+        },
         "frontiermath_tier_4_v2": {
           "value": 0.0975609756097561,
           "date": "2026-12-01"
@@ -414,6 +521,10 @@
         "chess_puzzles": {
           "value": 0.83,
           "date": "2026-11-19"
+        },
+        "critpt_v2": {
+          "value": 0.78,
+          "date": "2026-11-18"
         },
         "cursorbench": {
           "value": 0.654,
@@ -528,6 +639,10 @@
         "chess_puzzles": {
           "value": 0.78,
           "date": "2026-10-27"
+        },
+        "critpt_v2": {
+          "value": 0.837142857142857,
+          "date": "2026-11-17"
         },
         "dtbench": {
           "value": 0.976,
@@ -645,6 +760,10 @@
           "value": 0.78,
           "date": "2026-11-27"
         },
+        "critpt_v2": {
+          "value": 0.785714285714286,
+          "date": "2026-11-17"
+        },
         "dtbench": {
           "value": 0.9733,
           "date": "2026-11-17"
@@ -731,6 +850,10 @@
           "value": 0.36,
           "date": "2026-11-20"
         },
+        "critpt_v2": {
+          "value": 0.66,
+          "date": "2026-11-16"
+        },
         "ebr_bench": {
           "value": 0.39999999999999997,
           "date": "2026-11-21"
@@ -812,6 +935,10 @@
         "chess_puzzles": {
           "value": 0.6,
           "date": "2026-11-13"
+        },
+        "critpt_v2": {
+          "value": 0.8057142857142862,
+          "date": "2026-11-12"
         },
         "cursorbench": {
           "value": 0.614,
@@ -921,6 +1048,10 @@
         },
         "critpt": {
           "value": 0.36,
+          "date": "2026-11-10"
+        },
+        "critpt_v2": {
+          "value": 0.822857142857143,
           "date": "2026-11-10"
         },
         "cursorbench": {
@@ -1043,6 +1174,10 @@
         },
         "critpt": {
           "value": 0.35714285714285704,
+          "date": "2026-11-09"
+        },
+        "critpt_v2": {
+          "value": 0.8628571428571431,
           "date": "2026-11-09"
         },
         "cursorbench": {
@@ -1178,6 +1313,10 @@
           "value": 0.43,
           "date": "2026-11-19"
         },
+        "critpt_v2": {
+          "value": 0.622857142857143,
+          "date": "2026-11-09"
+        },
         "ebr_bench": {
           "value": 0.17142857142857143,
           "date": "2026-11-19"
@@ -1244,6 +1383,10 @@
           "value": 0.8166666666666668,
           "date": "2026-11-05"
         },
+        "critpt_v2": {
+          "value": 0.557142857142857,
+          "date": "2026-11-05"
+        },
         "frontierswe": {
           "value": 0.25069580588235296,
           "date": "2026-11-05"
@@ -1251,6 +1394,49 @@
         "scicode": {
           "value": 0.523148148148148,
           "date": "2026-11-05"
+        }
+      }
+    },
+    {
+      "id": "hy4-fp8-modal",
+      "name": "hy4-fp8-modal_high",
+      "display_name": "hy4-fp8-modal",
+      "creator": "tencent",
+      "creator_name": "Tencent",
+      "release_date": "2026-11-04",
+      "effort_level": "high",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.48,
+          "date": "2026-12-09"
+        },
+        "ebr_bench": {
+          "value": 0.42857142857142855,
+          "date": "2026-12-10"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.6341463414634146,
+          "date": "2026-12-09"
+        },
+        "furniture_assembly": {
+          "value": 0.39166666666666666,
+          "date": "2026-12-10"
+        },
+        "gpqa_diamond": {
+          "value": 0.9128787878787878,
+          "date": "2026-12-09"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.38,
+          "date": "2026-12-09"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 1.0,
+          "date": "2026-12-09"
+        },
+        "simpleqa_verified": {
+          "value": 0.613,
+          "date": "2026-12-09"
         }
       }
     },
@@ -1295,6 +1481,10 @@
         },
         "critpt": {
           "value": 0.111428571428571,
+          "date": "2026-10-29"
+        },
+        "critpt_v2": {
+          "value": 0.502857142857143,
           "date": "2026-10-29"
         },
         "ebr_bench": {
@@ -1349,6 +1539,10 @@
         },
         "critpt": {
           "value": 0.28,
+          "date": "2026-10-26"
+        },
+        "critpt_v2": {
+          "value": 0.814285714285714,
           "date": "2026-10-26"
         },
         "ebr_bench": {
@@ -1439,6 +1633,10 @@
         },
         "critpt": {
           "value": 0.245714285714286,
+          "date": "2026-10-23"
+        },
+        "critpt_v2": {
+          "value": 0.705714285714286,
           "date": "2026-10-23"
         },
         "dtbench": {
@@ -1610,6 +1808,10 @@
           "value": 0.24,
           "date": "2026-10-17"
         },
+        "critpt_v2": {
+          "value": 0.522857142857143,
+          "date": "2026-10-17"
+        },
         "frontiermath_tier_4_v2": {
           "value": 0.4634146341463415,
           "date": "2026-10-19"
@@ -1672,6 +1874,10 @@
           "value": 0.148571428571429,
           "date": "2026-10-15"
         },
+        "critpt_v2": {
+          "value": 0.525714285714286,
+          "date": "2026-10-15"
+        },
         "frontiermath_tier_4_v2": {
           "value": 0.3170731707317073,
           "date": "2026-10-15"
@@ -1732,6 +1938,10 @@
         },
         "critpt": {
           "value": 0.271428571428571,
+          "date": "2026-10-13"
+        },
+        "critpt_v2": {
+          "value": 0.7285714285714291,
           "date": "2026-10-13"
         },
         "cursorbench": {
@@ -1860,6 +2070,10 @@
           "value": 0.282857142857143,
           "date": "2026-10-12"
         },
+        "critpt_v2": {
+          "value": 0.711428571428571,
+          "date": "2026-10-12"
+        },
         "dtbench": {
           "value": 0.9520000000000001,
           "date": "2026-10-12"
@@ -1956,6 +2170,10 @@
         },
         "critpt": {
           "value": 0.225714285714286,
+          "date": "2026-10-07"
+        },
+        "critpt_v2": {
+          "value": 0.662857142857143,
           "date": "2026-10-07"
         },
         "cursorbench": {
@@ -2060,6 +2278,10 @@
           "value": 0.105714285714286,
           "date": "2026-10-06"
         },
+        "critpt_v2": {
+          "value": 0.437142857142857,
+          "date": "2026-10-06"
+        },
         "dtbench": {
           "value": 0.8824,
           "date": "2026-10-06"
@@ -2146,6 +2368,10 @@
           "value": 0.131428571428571,
           "date": "2026-10-05"
         },
+        "critpt_v2": {
+          "value": 0.4,
+          "date": "2026-10-05"
+        },
         "proofbench": {
           "value": 0.18,
           "date": "2026-10-05"
@@ -2190,6 +2416,10 @@
         },
         "critpt": {
           "value": 0.317142857142857,
+          "date": "2026-09-29"
+        },
+        "critpt_v2": {
+          "value": 0.825714285714286,
           "date": "2026-09-29"
         },
         "dtbench": {
@@ -2322,6 +2552,10 @@
           "value": 0.314285714285714,
           "date": "2026-09-28"
         },
+        "critpt_v2": {
+          "value": 0.757142857142857,
+          "date": "2026-09-28"
+        },
         "cursorbench": {
           "value": 0.544,
           "date": "2026-09-28"
@@ -2446,6 +2680,10 @@
         },
         "critpt": {
           "value": 0.317142857142857,
+          "date": "2026-09-22"
+        },
+        "critpt_v2": {
+          "value": 0.817142857142857,
           "date": "2026-09-22"
         },
         "cursorbench": {
@@ -2605,6 +2843,10 @@
           "value": 0.19428571428571403,
           "date": "2026-09-22"
         },
+        "critpt_v2": {
+          "value": 0.651428571428571,
+          "date": "2026-09-22"
+        },
         "dtbench": {
           "value": 0.9013,
           "date": "2026-09-22"
@@ -2709,6 +2951,10 @@
         },
         "critpt": {
           "value": 0.308571428571429,
+          "date": "2026-09-22"
+        },
+        "critpt_v2": {
+          "value": 0.808571428571429,
           "date": "2026-09-22"
         },
         "dtbench": {
@@ -2833,6 +3079,10 @@
           "value": 0.18,
           "date": "2026-09-21"
         },
+        "critpt_v2": {
+          "value": 0.622857142857143,
+          "date": "2026-09-21"
+        },
         "cursorbench": {
           "value": 0.48600000000000004,
           "date": "2026-09-21"
@@ -2923,6 +3173,10 @@
           "value": 0.12,
           "date": "2026-09-21"
         },
+        "critpt_v2": {
+          "value": 0.502857142857143,
+          "date": "2026-09-21"
+        },
         "proofbench": {
           "value": 0.63,
           "date": "2026-09-21"
@@ -2953,6 +3207,10 @@
           "value": 0.265714285714286,
           "date": "2026-09-21"
         },
+        "critpt_v2": {
+          "value": 0.568571428571429,
+          "date": "2026-09-21"
+        },
         "proofbench": {
           "value": 0.7000000000000001,
           "date": "2026-09-21"
@@ -2973,6 +3231,10 @@
       "scores": {
         "critpt": {
           "value": 0.20857142857142902,
+          "date": "2026-09-18"
+        },
+        "critpt_v2": {
+          "value": 0.545714285714286,
           "date": "2026-09-18"
         },
         "proofbench": {
@@ -3160,6 +3422,10 @@
           "value": 0.317142857142857,
           "date": "2026-09-03"
         },
+        "critpt_v2": {
+          "value": 0.84,
+          "date": "2026-09-03"
+        },
         "dtbench": {
           "value": 0.9733,
           "date": "2026-09-03"
@@ -3316,6 +3582,10 @@
           "value": 0.182857142857143,
           "date": "2026-09-02"
         },
+        "critpt_v2": {
+          "value": 0.651428571428571,
+          "date": "2026-09-02"
+        },
         "dtbench": {
           "value": 0.9572,
           "date": "2026-09-02"
@@ -3418,6 +3688,10 @@
           "value": 0.26,
           "date": "2026-09-02"
         },
+        "critpt_v2": {
+          "value": 0.68,
+          "date": "2026-09-02"
+        },
         "cursorbench": {
           "value": 0.419,
           "date": "2026-09-02"
@@ -3506,6 +3780,10 @@
         },
         "critpt": {
           "value": 0.311428571428571,
+          "date": "2026-09-01"
+        },
+        "critpt_v2": {
+          "value": 0.7771428571428571,
           "date": "2026-09-01"
         },
         "dtbench": {
@@ -3622,6 +3900,10 @@
           "value": 0.177142857142857,
           "date": "2026-09-01"
         },
+        "critpt_v2": {
+          "value": 0.514285714285714,
+          "date": "2026-09-01"
+        },
         "frontiermath_tier_4_v2": {
           "value": 0.34146341463414637,
           "date": "2026-09-02"
@@ -3706,6 +3988,10 @@
           "value": 0.154285714285714,
           "date": "2026-08-20"
         },
+        "critpt_v2": {
+          "value": 0.462857142857143,
+          "date": "2026-08-20"
+        },
         "frontiercode": {
           "value": 0.3183,
           "date": "2026-08-20"
@@ -3770,6 +4056,10 @@
         },
         "critpt": {
           "value": 0.191428571428571,
+          "date": "2026-08-14"
+        },
+        "critpt_v2": {
+          "value": 0.574285714285714,
           "date": "2026-08-14"
         },
         "dtbench": {
@@ -3862,6 +4152,10 @@
           "value": 0.0542857142857143,
           "date": "2026-08-14"
         },
+        "critpt_v2": {
+          "value": 0.24,
+          "date": "2026-08-14"
+        },
         "dtbench": {
           "value": 0.88,
           "date": "2026-08-14"
@@ -3934,6 +4228,10 @@
         },
         "critpt": {
           "value": 0.18571428571428603,
+          "date": "2026-08-13"
+        },
+        "critpt_v2": {
+          "value": 0.511428571428571,
           "date": "2026-08-13"
         },
         "dtbench": {
@@ -4116,6 +4414,10 @@
           "value": 0.197142857142857,
           "date": "2026-08-12"
         },
+        "critpt_v2": {
+          "value": 0.622857142857143,
+          "date": "2026-08-12"
+        },
         "cursorbench": {
           "value": 0.443,
           "date": "2026-08-12"
@@ -4201,6 +4503,10 @@
       "scores": {
         "critpt": {
           "value": 0.0257142857142857,
+          "date": "2026-08-10"
+        },
+        "critpt_v2": {
+          "value": 0.242857142857143,
           "date": "2026-08-10"
         },
         "scicode": {
@@ -4473,6 +4779,10 @@
           "value": 0.291428571428571,
           "date": "2026-07-24"
         },
+        "critpt_v2": {
+          "value": 0.7142857142857141,
+          "date": "2026-07-24"
+        },
         "dtbench": {
           "value": 0.9787,
           "date": "2026-07-24"
@@ -4589,6 +4899,10 @@
         },
         "critpt": {
           "value": 0.0,
+          "date": "2026-07-21"
+        },
+        "critpt_v2": {
+          "value": 0.16,
           "date": "2026-07-21"
         },
         "dtbench": {
@@ -4755,6 +5069,10 @@
           "value": 0.234,
           "date": "2026-07-16"
         },
+        "critpt_v2": {
+          "value": 0.62,
+          "date": "2026-07-16"
+        },
         "dtbench": {
           "value": 0.912,
           "date": "2026-07-16"
@@ -4865,6 +5183,10 @@
           "value": 0.0542857142857143,
           "date": "2026-07-15"
         },
+        "critpt_v2": {
+          "value": 0.294285714285714,
+          "date": "2026-07-15"
+        },
         "dtbench": {
           "value": 0.8747,
           "date": "2026-07-15"
@@ -4939,6 +5261,10 @@
           "value": 0.08285714285714291,
           "date": "2026-07-15"
         },
+        "critpt_v2": {
+          "value": 0.34,
+          "date": "2026-07-15"
+        },
         "frontiermath_tier_4_v2": {
           "value": 0.17073170731707318,
           "date": "2026-08-14"
@@ -5007,6 +5333,10 @@
         },
         "critpt": {
           "value": 0.205714285714286,
+          "date": "2026-07-09"
+        },
+        "critpt_v2": {
+          "value": 0.562857142857143,
           "date": "2026-07-09"
         },
         "dtbench": {
@@ -5105,6 +5435,10 @@
         },
         "critpt": {
           "value": 0.322857142857143,
+          "date": "2026-07-09"
+        },
+        "critpt_v2": {
+          "value": 0.771428571428571,
           "date": "2026-07-09"
         },
         "cursorbench": {
@@ -5289,6 +5623,10 @@
         },
         "critpt": {
           "value": 0.3,
+          "date": "2026-07-09"
+        },
+        "critpt_v2": {
+          "value": 0.697142857142857,
           "date": "2026-07-09"
         },
         "dtbench": {
@@ -5988,6 +6326,10 @@
           "value": 0.0314285714285714,
           "date": "2026-06-04"
         },
+        "critpt_v2": {
+          "value": 0.288571428571429,
+          "date": "2026-06-04"
+        },
         "dtbench": {
           "value": 0.9013,
           "date": "2026-06-04"
@@ -6094,6 +6436,10 @@
         },
         "critpt": {
           "value": 0.0371428571428571,
+          "date": "2026-06-01"
+        },
+        "critpt_v2": {
+          "value": 0.454285714285714,
           "date": "2026-06-01"
         },
         "dtbench": {
@@ -6310,6 +6656,10 @@
       "scores": {
         "critpt": {
           "value": 0.00285714285714286,
+          "date": "2026-05-20"
+        },
+        "critpt_v2": {
+          "value": 0.04,
           "date": "2026-05-20"
         },
         "scicode": {
@@ -6661,6 +7011,10 @@
         },
         "critpt": {
           "value": 0.0,
+          "date": "2026-04-28"
+        },
+        "critpt_v2": {
+          "value": 0.0428571428571429,
           "date": "2026-04-28"
         },
         "dtbench": {
@@ -7561,6 +7915,10 @@
           "value": 0.0,
           "date": "2026-04-02"
         },
+        "critpt_v2": {
+          "value": 0.142857142857143,
+          "date": "2026-04-02"
+        },
         "dtbench": {
           "value": 0.7493000000000001,
           "date": "2026-04-02"
@@ -7595,6 +7953,36 @@
       }
     },
     {
+      "id": "gemma-4-31B-it-self-hosted",
+      "name": "gemma-4-31B-it-self-hosted",
+      "display_name": "gemma-4-31B-it-self-hosted",
+      "creator": "google-deepmind",
+      "creator_name": "Google DeepMind",
+      "release_date": "2026-04-02",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.07,
+          "date": "2026-12-10"
+        },
+        "gpqa_diamond": {
+          "value": 0.865530303030303,
+          "date": "2026-12-11"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.11,
+          "date": "2026-12-10"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 0.8444444444444444,
+          "date": "2026-12-11"
+        },
+        "simpleqa_verified": {
+          "value": 0.109,
+          "date": "2026-12-11"
+        }
+      }
+    },
+    {
       "id": "gemma-4-31b-it",
       "name": "gemma-4-31b-it",
       "display_name": "gemma-4-31b-it",
@@ -7608,6 +7996,10 @@
         },
         "critpt": {
           "value": 0.0142857142857143,
+          "date": "2026-04-02"
+        },
+        "critpt_v2": {
+          "value": 0.117142857142857,
           "date": "2026-04-02"
         },
         "dtbench": {
@@ -8092,6 +8484,10 @@
         },
         "critpt": {
           "value": 0.0114285714285714,
+          "date": "2026-03-03"
+        },
+        "critpt_v2": {
+          "value": 0.12,
           "date": "2026-03-03"
         },
         "dtbench": {
@@ -9962,6 +10358,10 @@
           "value": 0.0,
           "date": "2025-10-15"
         },
+        "critpt_v2": {
+          "value": 0.0257142857142857,
+          "date": "2025-10-15"
+        },
         "dtbench": {
           "value": 0.736,
           "date": "2025-10-15"
@@ -10520,6 +10920,10 @@
           "value": 0.126,
           "date": "2025-08-07"
         },
+        "critpt_v2": {
+          "value": 0.288571428571429,
+          "date": "2025-08-07"
+        },
         "dtbench": {
           "value": 0.9067000000000001,
           "date": "2025-08-07"
@@ -10868,6 +11272,10 @@
       "scores": {
         "critpt": {
           "value": 0.0114285714285714,
+          "date": "2025-08-05"
+        },
+        "critpt_v2": {
+          "value": 0.0771428571428571,
           "date": "2025-08-05"
         },
         "gpqa_diamond": {
