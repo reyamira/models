@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-14T18:18:41.535758837+00:00",
+    "fetched_at": "2026-12-15T06:18:37.700407322+00:00",
     "verified": true
   },
   "metrics": [
@@ -60,7 +60,7 @@
       "label": "Chess Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-12",
       "description": "100 programmatically generated chess positions (in FEN) where the model must name the single best move as judged by Stockfish. Scored as accuracy (% of positions with the correct move); higher is better.",
       "short_label": "Chess"
     },
@@ -97,7 +97,7 @@
       "label": "Ebr Bench",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-10"
+      "last_updated": "2026-12-11"
     },
     {
       "id": "frontiermath_erdos",
@@ -111,7 +111,7 @@
       "label": "Frontiermath Tier 4 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-10"
+      "last_updated": "2026-12-11"
     },
     {
       "id": "frontiermath_tiers_1_3_v2",
@@ -132,7 +132,7 @@
       "label": "Furniture Assembly",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-10"
+      "last_updated": "2026-12-11"
     },
     {
       "id": "gpqa_diamond",
@@ -169,7 +169,7 @@
       "label": "Mystery Game Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11"
+      "last_updated": "2026-12-12"
     },
     {
       "id": "otis_mock_aime_2024_2025",
@@ -265,9 +265,45 @@
       "release_date": "2026-12-11",
       "effort_level": "max",
       "scores": {
+        "chess_puzzles": {
+          "value": 0.85,
+          "date": "2026-12-12"
+        },
+        "ebr_bench": {
+          "value": 1.0,
+          "date": "2026-12-11"
+        },
         "frontiermath_erdos": {
           "value": 0.3088235294117647,
           "date": "2026-12-12"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 1.0,
+          "date": "2026-12-11"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.9438596491228071,
+          "date": "2026-12-11"
+        },
+        "furniture_assembly": {
+          "value": 0.8916666666666667,
+          "date": "2026-12-11"
+        },
+        "gpqa_diamond": {
+          "value": 0.9652777777777778,
+          "date": "2026-12-11"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.97,
+          "date": "2026-12-12"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 1.0,
+          "date": "2026-12-11"
+        },
+        "simpleqa_verified": {
+          "value": 0.764,
+          "date": "2026-12-11"
         }
       }
     },
@@ -2069,6 +2105,10 @@
         "blueprint_bench_2": {
           "value": 0.31670281995661614,
           "date": "2026-10-12"
+        },
+        "chess_puzzles": {
+          "value": 0.52,
+          "date": "2026-10-16"
         },
         "critpt": {
           "value": 0.282857142857143,
