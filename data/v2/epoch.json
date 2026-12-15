@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-15T06:18:37.700407322+00:00",
+    "fetched_at": "2026-12-15T18:18:33.261214585+00:00",
     "verified": true
   },
   "metrics": [
@@ -28,7 +28,7 @@
       "label": "APEX Agents",
       "kind": "percentage",
       "group": "Agentic",
-      "last_updated": "2026-11-20",
+      "last_updated": "2026-12-11",
       "description": "Professional deliverables across investment banking, consulting, law, and primary care that would take practitioners hours, graded against pass/fail rubric criteria. Scored as % of rubric criteria satisfied; higher is better.",
       "short_label": "APEX"
     },
@@ -53,7 +53,7 @@
       "label": "Blueprint Bench 2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-17"
+      "last_updated": "2026-12-11"
     },
     {
       "id": "chess_puzzles",
@@ -76,14 +76,14 @@
       "label": "Critpt V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-11"
     },
     {
       "id": "cursorbench",
       "label": "Cursorbench",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-18"
+      "last_updated": "2026-12-11"
     },
     {
       "id": "dtbench",
@@ -132,7 +132,7 @@
       "label": "Furniture Assembly",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11"
+      "last_updated": "2026-12-14"
     },
     {
       "id": "gpqa_diamond",
@@ -231,7 +231,7 @@
       "label": "Spireclimb Sts1 A20 Heart",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-27"
+      "last_updated": "2026-12-12"
     },
     {
       "id": "spireclimb_sts2_a10",
@@ -258,16 +258,31 @@
   "models": [
     {
       "id": "gpt-6.3-astra",
-      "name": "gpt-6.3-astra_max",
+      "name": "gpt-6.3-astra",
       "display_name": "gpt-6.3-astra",
       "creator": "openai",
       "creator_name": "OpenAI",
       "release_date": "2026-12-11",
-      "effort_level": "max",
       "scores": {
+        "apex_agents": {
+          "value": 0.799,
+          "date": "2026-12-11"
+        },
+        "blueprint_bench_2": {
+          "value": 0.6117136659436008,
+          "date": "2026-12-11"
+        },
         "chess_puzzles": {
           "value": 0.85,
           "date": "2026-12-12"
+        },
+        "critpt_v2": {
+          "value": 0.84,
+          "date": "2026-12-11"
+        },
+        "cursorbench": {
+          "value": 0.677,
+          "date": "2026-12-11"
         },
         "ebr_bench": {
           "value": 1.0,
@@ -304,6 +319,10 @@
         "simpleqa_verified": {
           "value": 0.764,
           "date": "2026-12-11"
+        },
+        "spireclimb_sts1_a20_heart": {
+          "value": 0.6833333333333333,
+          "date": "2026-12-12"
         }
       }
     },
@@ -1863,6 +1882,10 @@
         "frontiermath_tiers_1_3_v2": {
           "value": 0.712280701754386,
           "date": "2026-10-19"
+        },
+        "furniture_assembly": {
+          "value": 0.36666666666666664,
+          "date": "2026-12-14"
         },
         "gpqa_diamond": {
           "value": 0.9318181818181818,
