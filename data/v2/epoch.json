@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-16T06:18:14.022574586+00:00",
+    "fetched_at": "2026-12-16T18:18:35.996859269+00:00",
     "verified": true
   },
   "metrics": [
@@ -224,14 +224,14 @@
       "label": "Spireclimb",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-27"
+      "last_updated": "2026-12-15"
     },
     {
       "id": "spireclimb_sts1_a20_heart",
       "label": "Spireclimb Sts1 A20 Heart",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-12"
+      "last_updated": "2026-12-15"
     },
     {
       "id": "spireclimb_sts2_a10",
@@ -1324,12 +1324,12 @@
           "date": "2026-11-06"
         },
         "spireclimb": {
-          "value": 0.15333333333333332,
-          "date": "2026-11-06"
+          "value": 0.16999999999999998,
+          "date": "2026-12-15"
         },
         "spireclimb_sts1_a20_heart": {
-          "value": 0.13333333333333333,
-          "date": "2026-11-06"
+          "value": 0.16666666666666666,
+          "date": "2026-12-15"
         },
         "spireclimb_sts2_a10": {
           "value": 0.17333333333333334,
@@ -1479,6 +1479,10 @@
         },
         "frontiermath_tier_4_v2": {
           "value": 0.6341463414634146,
+          "date": "2026-12-09"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.8315789473684211,
           "date": "2026-12-09"
         },
         "furniture_assembly": {
@@ -1876,7 +1880,7 @@
           "date": "2026-10-17"
         },
         "frontiermath_tier_4_v2": {
-          "value": 0.4634146341463415,
+          "value": 0.43902439024390244,
           "date": "2026-10-19"
         },
         "frontiermath_tiers_1_3_v2": {
@@ -6229,6 +6233,44 @@
       }
     },
     {
+      "id": "gemma-4-31B-it-qat-w4a16-ct",
+      "name": "gemma-4-31B-it-qat-w4a16-ct",
+      "display_name": "gemma-4-31B-it-qat-w4a16-ct",
+      "creator": "google-deepmind",
+      "creator_name": "Google DeepMind",
+      "release_date": "2026-06-05",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.13,
+          "date": "2026-12-10"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.04878048780487805,
+          "date": "2026-12-11"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.3087719298245614,
+          "date": "2026-12-11"
+        },
+        "gpqa_diamond": {
+          "value": 0.8516414141414141,
+          "date": "2026-12-10"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.13,
+          "date": "2026-12-10"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 0.8166666666666667,
+          "date": "2026-12-10"
+        },
+        "simpleqa_verified": {
+          "value": 0.102,
+          "date": "2026-12-10"
+        }
+      }
+    },
+    {
       "id": "nemotron-3-ultra",
       "name": "nemotron-3-ultra",
       "display_name": "nemotron-3-ultra",
@@ -7822,6 +7864,14 @@
           "value": 0.07,
           "date": "2026-12-10"
         },
+        "frontiermath_tier_4_v2": {
+          "value": 0.04878048780487805,
+          "date": "2026-12-11"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.4,
+          "date": "2026-12-11"
+        },
         "gpqa_diamond": {
           "value": 0.865530303030303,
           "date": "2026-12-11"
@@ -7879,10 +7929,6 @@
         "scicode": {
           "value": 0.454861111111111,
           "date": "2026-04-02"
-        },
-        "simpleqa_verified": {
-          "value": 0.104,
-          "date": "2026-08-27"
         }
       }
     },
