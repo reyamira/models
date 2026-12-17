@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-17T06:18:20.002285756+00:00",
+    "fetched_at": "2026-12-17T18:18:28.145741312+00:00",
     "verified": true
   },
   "metrics": [
@@ -12,7 +12,7 @@
       "label": "ARC-AGI",
       "kind": "percentage",
       "group": "Frontier",
-      "last_updated": "2026-11-20",
+      "last_updated": "2026-12-11",
       "description": "Abstract visual grid puzzles where the model must infer a transformation rule from a few input-output demonstrations and apply it to a novel case. Scored as accuracy (% of tasks solved); higher is better."
     },
     {
@@ -20,7 +20,7 @@
       "label": "ARC-AGI-2",
       "kind": "percentage",
       "group": "Frontier",
-      "last_updated": "2026-11-20",
+      "last_updated": "2026-12-11",
       "description": "A substantially harder successor to ARC-AGI: abstract grid puzzles stressing compositional and symbolic reasoning, two attempts per task (pass@2). Scored as accuracy (% of tasks solved); higher is better."
     },
     {
@@ -37,7 +37,7 @@
       "label": "PostTrainBench",
       "kind": "percentage",
       "group": "Agentic",
-      "last_updated": "2026-11-18",
+      "last_updated": "2026-11-23",
       "description": "AI R&D automation: a CLI agent must post-train a small base LLM on a single GPU within a time budget to raise its downstream scores. Scored as the average improvement across base models and evaluations; higher is better.",
       "short_label": "PTBench"
     },
@@ -46,7 +46,7 @@
       "label": "Ale Bench",
       "kind": "elo",
       "group": "Academic",
-      "last_updated": "2026-11-18"
+      "last_updated": "2026-12-11"
     },
     {
       "id": "blueprint_bench_2",
@@ -192,14 +192,14 @@
       "label": "Proofbench",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-20"
     },
     {
       "id": "rli",
       "label": "Rli",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-10"
+      "last_updated": "2026-11-18"
     },
     {
       "id": "scicode",
@@ -213,7 +213,7 @@
       "label": "SimpleBench",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-18",
+      "last_updated": "2026-12-11",
       "description": "Common-sense reasoning 'trick' questions about space, time, and social cues that are easy for people (84% human baseline) but hard for models. Scored as accuracy (% correct); higher is better.",
       "short_label": "SimpleBnch"
     },
@@ -231,7 +231,7 @@
       "label": "Spireclimb",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-15"
+      "last_updated": "2026-12-16"
     },
     {
       "id": "spireclimb_sts1_a20_heart",
@@ -245,7 +245,7 @@
       "label": "Spireclimb Sts2 A10",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-27"
+      "last_updated": "2026-12-16"
     },
     {
       "id": "vending_bench_2",
@@ -271,8 +271,20 @@
       "creator_name": "OpenAI",
       "release_date": "2026-12-11",
       "scores": {
+        "ale_bench": {
+          "value": 3372.47,
+          "date": "2026-12-11"
+        },
         "apex_agents": {
           "value": 0.799,
+          "date": "2026-12-11"
+        },
+        "arc_agi": {
+          "value": 0.985,
+          "date": "2026-12-11"
+        },
+        "arc_agi_2": {
+          "value": 0.9583333333333335,
           "date": "2026-12-11"
         },
         "blueprint_bench_2": {
@@ -323,13 +335,25 @@
           "value": 1.0,
           "date": "2026-12-11"
         },
+        "simplebench": {
+          "value": 0.866,
+          "date": "2026-12-11"
+        },
         "simpleqa_verified": {
           "value": 0.764,
           "date": "2026-12-11"
         },
+        "spireclimb": {
+          "value": 0.6616666666666666,
+          "date": "2026-12-16"
+        },
         "spireclimb_sts1_a20_heart": {
           "value": 0.6833333333333333,
           "date": "2026-12-12"
+        },
+        "spireclimb_sts2_a10": {
+          "value": 0.64,
+          "date": "2026-12-16"
         }
       }
     },
@@ -345,6 +369,10 @@
         "chess_puzzles": {
           "value": 0.47,
           "date": "2026-12-10"
+        },
+        "critpt_v2": {
+          "value": 0.68,
+          "date": "2026-12-08"
         },
         "frontiermath_tier_4_v2": {
           "value": 0.6585365853658537,
@@ -430,6 +458,10 @@
       "creator_name": "Amazon",
       "release_date": "2026-12-01",
       "scores": {
+        "apex_agents": {
+          "value": 0.5720000000000001,
+          "date": "2026-12-01"
+        },
         "chess_puzzles": {
           "value": 0.4,
           "date": "2026-12-02"
@@ -472,6 +504,10 @@
       "creator_name": "Z.ai (Zhipu AI)",
       "release_date": "2026-11-23",
       "scores": {
+        "apex_agents": {
+          "value": 0.62,
+          "date": "2026-11-23"
+        },
         "chess_puzzles": {
           "value": 0.39,
           "date": "2026-12-03"
@@ -503,6 +539,10 @@
         "otis_mock_aime_2024_2025": {
           "value": 0.9722222222222222,
           "date": "2026-12-03"
+        },
+        "posttrainbench": {
+          "value": 0.3207,
+          "date": "2026-11-23"
         },
         "simpleqa_verified": {
           "value": 0.37,
@@ -557,6 +597,10 @@
         "otis_mock_aime_2024_2025": {
           "value": 0.925,
           "date": "2026-12-08"
+        },
+        "proofbench": {
+          "value": 0.18,
+          "date": "2026-11-20"
         },
         "simpleqa_verified": {
           "value": 0.086,
@@ -654,6 +698,10 @@
         },
         "posttrainbench": {
           "value": 0.4061,
+          "date": "2026-11-18"
+        },
+        "rli": {
+          "value": 0.23329999999999998,
           "date": "2026-11-18"
         },
         "simplebench": {
@@ -1073,6 +1121,10 @@
         "otis_mock_aime_2024_2025": {
           "value": 1.0,
           "date": "2026-11-13"
+        },
+        "rli": {
+          "value": 0.15,
+          "date": "2026-11-12"
         },
         "simplebench": {
           "value": 0.917,
