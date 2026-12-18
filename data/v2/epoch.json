@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-18T06:18:34.541447813+00:00",
+    "fetched_at": "2026-12-18T18:18:29.656630894+00:00",
     "verified": true
   },
   "metrics": [
@@ -76,7 +76,7 @@
       "label": "Critpt V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11"
+      "last_updated": "2026-12-17"
     },
     {
       "id": "cursorbench",
@@ -111,14 +111,14 @@
       "label": "Frontiermath Tier 4 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11"
+      "last_updated": "2026-12-18"
     },
     {
       "id": "frontiermath_tiers_1_3_v2",
       "label": "Frontiermath Tiers 1 3 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11"
+      "last_updated": "2026-12-18"
     },
     {
       "id": "frontierswe",
@@ -139,7 +139,7 @@
       "label": "GPQA Diamond",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-18",
       "description": "198 'Google-proof' graduate-level biology, chemistry, and physics questions that stump non-experts even with web access. Scored as accuracy (% correct); higher is better.",
       "short_label": "GPQA"
     },
@@ -176,14 +176,14 @@
       "label": "Mystery Game Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-12"
+      "last_updated": "2026-12-18"
     },
     {
       "id": "otis_mock_aime_2024_2025",
       "label": "OTIS Mock AIME",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-18",
       "description": "45 competition-style math problems from the 2024-2025 OTIS Mock AIME exams (integer answers 0-999), harder than MATH Level 5 but easier than FrontierMath. Scored as accuracy (% correct); higher is better.",
       "short_label": "OTIS AIME"
     },
@@ -222,7 +222,7 @@
       "label": "SimpleQA Verified",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-18",
       "description": "A cleaned 1,000-prompt factuality benchmark of short fact-seeking questions, measuring parametric knowledge and resistance to hallucination. Scored as accuracy (% answered correctly); higher is better.",
       "short_label": "SimpleQA"
     },
@@ -263,6 +263,60 @@
     }
   ],
   "models": [
+    {
+      "id": "mistral-5-0-flash",
+      "name": "mistral-5-0-flash_max",
+      "display_name": "mistral-5-0-flash",
+      "creator": "mistral-ai",
+      "creator_name": "Mistral AI",
+      "release_date": "2026-12-17",
+      "effort_level": "max",
+      "scores": {
+        "critpt_v2": {
+          "value": 0.72,
+          "date": "2026-12-17"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.5609756097560976,
+          "date": "2026-12-18"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.8210526315789474,
+          "date": "2026-12-18"
+        },
+        "gpqa_diamond": {
+          "value": 0.9362373737373737,
+          "date": "2026-12-18"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.37,
+          "date": "2026-12-18"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 1.0,
+          "date": "2026-12-18"
+        },
+        "simpleqa_verified": {
+          "value": 0.296,
+          "date": "2026-12-18"
+        }
+      }
+    },
+    {
+      "id": "mistral-5-0-nano",
+      "name": "mistral-5-0-nano_max",
+      "display_name": "mistral-5-0-nano",
+      "creator": "mistral-ai",
+      "creator_name": "Mistral AI",
+      "release_date": "2026-12-17",
+      "effort_level": "max",
+      "scores": {
+        "critpt_v2": {
+          "value": 0.628571428571429,
+          "date": "2026-12-17"
+        }
+      }
+    },
     {
       "id": "gpt-6.3-astra",
       "name": "gpt-6.3-astra",
@@ -460,6 +514,14 @@
       "scores": {
         "apex_agents": {
           "value": 0.5720000000000001,
+          "date": "2026-12-01"
+        },
+        "arc_agi": {
+          "value": 0.87,
+          "date": "2026-12-01"
+        },
+        "arc_agi_2": {
+          "value": 0.5541666666666667,
           "date": "2026-12-01"
         },
         "chess_puzzles": {
