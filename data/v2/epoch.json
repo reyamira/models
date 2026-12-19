@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-18T18:18:29.656630894+00:00",
+    "fetched_at": "2026-12-19T06:18:57.757118599+00:00",
     "verified": true
   },
   "metrics": [
@@ -186,6 +186,13 @@
       "last_updated": "2026-12-18",
       "description": "45 competition-style math problems from the 2024-2025 OTIS Mock AIME exams (integer answers 0-999), harder than MATH Level 5 but easier than FrontierMath. Scored as accuracy (% correct); higher is better.",
       "short_label": "OTIS AIME"
+    },
+    {
+      "id": "precision_chess",
+      "label": "Precision Chess",
+      "kind": "index",
+      "group": "Academic",
+      "last_updated": "2026-12-19"
     },
     {
       "id": "proofbench",
@@ -388,6 +395,10 @@
         "otis_mock_aime_2024_2025": {
           "value": 1.0,
           "date": "2026-12-11"
+        },
+        "precision_chess": {
+          "value": 61.0,
+          "date": "2026-12-17"
         },
         "simplebench": {
           "value": 0.866,
@@ -762,6 +773,10 @@
           "value": 0.4061,
           "date": "2026-11-18"
         },
+        "precision_chess": {
+          "value": 63.2,
+          "date": "2026-12-17"
+        },
         "rli": {
           "value": 0.23329999999999998,
           "date": "2026-11-18"
@@ -879,6 +894,10 @@
         "posttrainbench": {
           "value": 0.4349,
           "date": "2026-11-17"
+        },
+        "precision_chess": {
+          "value": 70.1,
+          "date": "2026-12-17"
         },
         "simplebench": {
           "value": 0.773,
@@ -999,6 +1018,10 @@
         "otis_mock_aime_2024_2025": {
           "value": 1.0,
           "date": "2026-11-27"
+        },
+        "precision_chess": {
+          "value": 83.5,
+          "date": "2026-12-17"
         },
         "simplebench": {
           "value": 0.6990000000000001,
@@ -1310,6 +1333,10 @@
           "value": 0.4098,
           "date": "2026-11-10"
         },
+        "precision_chess": {
+          "value": 78.0,
+          "date": "2026-12-17"
+        },
         "rli": {
           "value": 0.2,
           "date": "2026-11-10"
@@ -1447,6 +1474,10 @@
         "posttrainbench": {
           "value": 0.4464,
           "date": "2026-11-09"
+        },
+        "precision_chess": {
+          "value": 81.5,
+          "date": "2026-12-17"
         },
         "proofbench": {
           "value": 1.0,
@@ -1800,6 +1831,10 @@
         "otis_mock_aime_2024_2025": {
           "value": 1.0,
           "date": "2026-10-26"
+        },
+        "precision_chess": {
+          "value": 114.1,
+          "date": "2026-12-17"
         },
         "scicode": {
           "value": 0.550925925925926,
@@ -2718,6 +2753,10 @@
           "value": 0.3879,
           "date": "2026-09-29"
         },
+        "precision_chess": {
+          "value": 99.9,
+          "date": "2026-12-17"
+        },
         "proofbench": {
           "value": 0.99,
           "date": "2026-09-29"
@@ -2989,6 +3028,10 @@
         "posttrainbench": {
           "value": 0.438,
           "date": "2026-09-22"
+        },
+        "precision_chess": {
+          "value": 82.4,
+          "date": "2026-12-17"
         },
         "proofbench": {
           "value": 1.0,
@@ -3706,6 +3749,10 @@
         "posttrainbench": {
           "value": 0.41880000000000006,
           "date": "2026-09-03"
+        },
+        "precision_chess": {
+          "value": 92.6,
+          "date": "2026-12-17"
         },
         "proofbench": {
           "value": 0.99,
@@ -4569,6 +4616,10 @@
           "value": 0.9722222222222222,
           "date": "2026-08-14"
         },
+        "precision_chess": {
+          "value": 91.9,
+          "date": "2026-12-17"
+        },
         "proofbench": {
           "value": 0.58,
           "date": "2026-08-13"
@@ -4674,6 +4725,10 @@
         "otis_mock_aime_2024_2025": {
           "value": 0.9916666666666667,
           "date": "2026-08-14"
+        },
+        "precision_chess": {
+          "value": 210.5,
+          "date": "2026-12-19"
         },
         "proofbench": {
           "value": 0.51,
@@ -5993,6 +6048,10 @@
         "posttrainbench": {
           "value": 0.2262,
           "date": "2026-07-08"
+        },
+        "precision_chess": {
+          "value": 533.4,
+          "date": "2026-12-19"
         },
         "proofbench": {
           "value": 0.31,
