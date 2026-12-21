@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-21T06:18:25.738805897+00:00",
+    "fetched_at": "2026-12-21T18:18:47.548072442+00:00",
     "verified": true
   },
   "metrics": [
@@ -60,7 +60,7 @@
       "label": "Chess Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "description": "100 programmatically generated chess positions (in FEN) where the model must name the single best move as judged by Stockfish. Scored as accuracy (% of positions with the correct move); higher is better.",
       "short_label": "Chess"
     },
@@ -104,7 +104,7 @@
       "label": "Frontiermath Erdos",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-12"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "frontiermath_tier_4_v2",
@@ -118,7 +118,7 @@
       "label": "Frontiermath Tiers 1 3 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-19"
+      "last_updated": "2026-12-20"
     },
     {
       "id": "frontierswe",
@@ -169,14 +169,14 @@
       "label": "Mirrorcode",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-12"
+      "last_updated": "2026-12-14"
     },
     {
       "id": "mystery_game_puzzles",
       "label": "Mystery Game Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-19"
+      "last_updated": "2026-12-20"
     },
     {
       "id": "otis_mock_aime_2024_2025",
@@ -238,21 +238,21 @@
       "label": "Spireclimb",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "spireclimb_sts1_a20_heart",
       "label": "Spireclimb Sts1 A20 Heart",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-15"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "spireclimb_sts2_a10",
       "label": "Spireclimb Sts2 A10",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "vending_bench_2",
@@ -271,6 +271,73 @@
   ],
   "models": [
     {
+      "id": "gpt-ada",
+      "name": "gpt-ada_max",
+      "display_name": "gpt-ada",
+      "creator": "openai",
+      "creator_name": "OpenAI",
+      "release_date": "2026-12-21",
+      "effort_level": "max",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.92,
+          "date": "2026-12-01"
+        },
+        "ebr_bench": {
+          "value": 1.0,
+          "date": "2026-12-02"
+        },
+        "frontiermath_erdos": {
+          "value": 0.368,
+          "date": "2026-12-21"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 1.0,
+          "date": "2026-12-01"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.9438596491228071,
+          "date": "2026-12-01"
+        },
+        "furniture_assembly": {
+          "value": 0.9333333333333333,
+          "date": "2026-12-01"
+        },
+        "gpqa_diamond": {
+          "value": 0.9640151515151515,
+          "date": "2026-12-01"
+        },
+        "mirrorcode": {
+          "value": 0.9111111111111111,
+          "date": "2026-12-01"
+        },
+        "mystery_game_puzzles": {
+          "value": 1.0,
+          "date": "2026-12-01"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 1.0,
+          "date": "2026-12-01"
+        },
+        "simpleqa_verified": {
+          "value": 0.789,
+          "date": "2026-12-01"
+        },
+        "spireclimb": {
+          "value": 0.77,
+          "date": "2026-12-21"
+        },
+        "spireclimb_sts1_a20_heart": {
+          "value": 0.7,
+          "date": "2026-12-21"
+        },
+        "spireclimb_sts2_a10": {
+          "value": 0.84,
+          "date": "2026-12-21"
+        }
+      }
+    },
+    {
       "id": "Muse-Glimmer-1.5-30B",
       "name": "Muse-Glimmer-1.5-30B",
       "display_name": "Muse-Glimmer-1.5-30B",
@@ -279,8 +346,8 @@
       "release_date": "2026-12-18",
       "scores": {
         "chess_puzzles": {
-          "value": 0.35,
-          "date": "2026-12-19"
+          "value": 0.4,
+          "date": "2026-12-20"
         },
         "frontiermath_tier_4_v2": {
           "value": 0.4878048780487805,
@@ -310,13 +377,16 @@
     },
     {
       "id": "Muse-Glimmer-1.5-30B-GGUF",
-      "name": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "name": "Muse-Glimmer-1.5-30B-GGUF",
       "display_name": "Muse-Glimmer-1.5-30B-GGUF",
       "creator": "meta-ai",
       "creator_name": "Meta AI",
       "release_date": "2026-12-18",
-      "effort_level": "xhigh",
       "scores": {
+        "chess_puzzles": {
+          "value": 0.36,
+          "date": "2026-12-20"
+        },
         "frontiermath_tier_4_v2": {
           "value": 0.43902439024390244,
           "date": "2026-12-19"
@@ -332,6 +402,10 @@
         "gpqa_diamond": {
           "value": 0.8901515151515151,
           "date": "2026-12-19"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.16,
+          "date": "2026-12-20"
         },
         "otis_mock_aime_2024_2025": {
           "value": 0.9916666666666667,
@@ -394,6 +468,26 @@
         "critpt_v2": {
           "value": 0.628571428571429,
           "date": "2026-12-17"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.775438596491228,
+          "date": "2026-12-20"
+        },
+        "gpqa_diamond": {
+          "value": 0.9141414141414141,
+          "date": "2026-12-18"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.24,
+          "date": "2026-12-18"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 1.0,
+          "date": "2026-12-18"
+        },
+        "simpleqa_verified": {
+          "value": 0.147,
+          "date": "2026-12-18"
         }
       }
     },
@@ -1279,6 +1373,10 @@
         "mazebench": {
           "value": 0.02,
           "date": "2026-11-12"
+        },
+        "mirrorcode": {
+          "value": 0.5888888888888889,
+          "date": "2026-12-14"
         },
         "mystery_game_puzzles": {
           "value": 0.65,
@@ -5517,6 +5615,21 @@
         "weirdml_v3": {
           "value": 0.07544402727272727,
           "date": "2026-07-16"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-together",
+      "name": "kimi-k3-together_max",
+      "display_name": "kimi-k3-together",
+      "creator": "moonshot",
+      "creator_name": "Moonshot",
+      "release_date": "2026-07-16",
+      "effort_level": "max",
+      "scores": {
+        "mirrorcode": {
+          "value": 0.5,
+          "date": "2026-12-11"
         }
       }
     },
