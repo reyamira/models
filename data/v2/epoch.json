@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-20T18:18:45.504131389+00:00",
+    "fetched_at": "2026-12-21T06:18:25.738805897+00:00",
     "verified": true
   },
   "metrics": [
@@ -60,7 +60,7 @@
       "label": "Chess Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-19",
       "description": "100 programmatically generated chess positions (in FEN) where the model must name the single best move as judged by Stockfish. Scored as accuracy (% of positions with the correct move); higher is better.",
       "short_label": "Chess"
     },
@@ -111,14 +111,14 @@
       "label": "Frontiermath Tier 4 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-18"
+      "last_updated": "2026-12-19"
     },
     {
       "id": "frontiermath_tiers_1_3_v2",
       "label": "Frontiermath Tiers 1 3 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-18"
+      "last_updated": "2026-12-19"
     },
     {
       "id": "frontierswe",
@@ -132,14 +132,14 @@
       "label": "Furniture Assembly",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-14"
+      "last_updated": "2026-12-19"
     },
     {
       "id": "gpqa_diamond",
       "label": "GPQA Diamond",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "description": "198 'Google-proof' graduate-level biology, chemistry, and physics questions that stump non-experts even with web access. Scored as accuracy (% correct); higher is better.",
       "short_label": "GPQA"
     },
@@ -176,14 +176,14 @@
       "label": "Mystery Game Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-18"
+      "last_updated": "2026-12-19"
     },
     {
       "id": "otis_mock_aime_2024_2025",
       "label": "OTIS Mock AIME",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "description": "45 competition-style math problems from the 2024-2025 OTIS Mock AIME exams (integer answers 0-999), harder than MATH Level 5 but easier than FrontierMath. Scored as accuracy (% correct); higher is better.",
       "short_label": "OTIS AIME"
     },
@@ -229,7 +229,7 @@
       "label": "SimpleQA Verified",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "description": "A cleaned 1,000-prompt factuality benchmark of short fact-seeking questions, measuring parametric knowledge and resistance to hallucination. Scored as accuracy (% answered correctly); higher is better.",
       "short_label": "SimpleQA"
     },
@@ -270,6 +270,79 @@
     }
   ],
   "models": [
+    {
+      "id": "Muse-Glimmer-1.5-30B",
+      "name": "Muse-Glimmer-1.5-30B",
+      "display_name": "Muse-Glimmer-1.5-30B",
+      "creator": "meta-ai",
+      "creator_name": "Meta AI",
+      "release_date": "2026-12-18",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.35,
+          "date": "2026-12-19"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.4878048780487805,
+          "date": "2026-12-19"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.7473684210526316,
+          "date": "2026-12-19"
+        },
+        "gpqa_diamond": {
+          "value": 0.9027777777777778,
+          "date": "2026-12-19"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.19,
+          "date": "2026-12-19"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 0.9944444444444445,
+          "date": "2026-12-19"
+        },
+        "simpleqa_verified": {
+          "value": 0.125,
+          "date": "2026-12-19"
+        }
+      }
+    },
+    {
+      "id": "Muse-Glimmer-1.5-30B-GGUF",
+      "name": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "display_name": "Muse-Glimmer-1.5-30B-GGUF",
+      "creator": "meta-ai",
+      "creator_name": "Meta AI",
+      "release_date": "2026-12-18",
+      "effort_level": "xhigh",
+      "scores": {
+        "frontiermath_tier_4_v2": {
+          "value": 0.43902439024390244,
+          "date": "2026-12-19"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.6877192982456141,
+          "date": "2026-12-19"
+        },
+        "furniture_assembly": {
+          "value": 0.325,
+          "date": "2026-12-19"
+        },
+        "gpqa_diamond": {
+          "value": 0.8901515151515151,
+          "date": "2026-12-19"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 0.9916666666666667,
+          "date": "2026-12-19"
+        },
+        "simpleqa_verified": {
+          "value": 0.118,
+          "date": "2026-12-19"
+        }
+      }
+    },
     {
       "id": "mistral-5-0-flash",
       "name": "mistral-5-0-flash_max",
