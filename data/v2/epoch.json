@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-22T06:18:51.128158963+00:00",
+    "fetched_at": "2026-12-22T18:18:43.563728520+00:00",
     "verified": true
   },
   "metrics": [
@@ -111,14 +111,14 @@
       "label": "Frontiermath Tier 4 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-19"
+      "last_updated": "2026-12-22"
     },
     {
       "id": "frontiermath_tiers_1_3_v2",
       "label": "Frontiermath Tiers 1 3 V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-20"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "frontierswe",
@@ -139,7 +139,7 @@
       "label": "GPQA Diamond",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-21",
       "description": "198 'Google-proof' graduate-level biology, chemistry, and physics questions that stump non-experts even with web access. Scored as accuracy (% correct); higher is better.",
       "short_label": "GPQA"
     },
@@ -192,7 +192,7 @@
       "label": "Precision Chess",
       "kind": "index",
       "group": "Academic",
-      "last_updated": "2026-12-19"
+      "last_updated": "2026-12-22"
     },
     {
       "id": "proofbench",
@@ -294,6 +294,10 @@
         "otis_mock_aime_2024_2025": {
           "value": 1.0,
           "date": "2026-12-21"
+        },
+        "precision_chess": {
+          "value": 67.3,
+          "date": "2026-12-22"
         },
         "simpleqa_verified": {
           "value": 0.891,
@@ -480,6 +484,49 @@
       }
     },
     {
+      "id": "gemini-helium",
+      "name": "gemini-helium_xhigh",
+      "display_name": "gemini-helium",
+      "creator": "google-deepmind",
+      "creator_name": "Google DeepMind",
+      "release_date": "2026-12-18",
+      "effort_level": "xhigh",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.76,
+          "date": "2026-12-21"
+        },
+        "ebr_bench": {
+          "value": 0.6095238095238095,
+          "date": "2026-12-21"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.8780487804878049,
+          "date": "2026-12-21"
+        },
+        "frontiermath_tiers_1_3_v2": {
+          "value": 0.887719298245614,
+          "date": "2026-12-21"
+        },
+        "furniture_assembly": {
+          "value": 0.7666666666666667,
+          "date": "2026-12-21"
+        },
+        "gpqa_diamond": {
+          "value": 0.9362373737373737,
+          "date": "2026-12-21"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 1.0,
+          "date": "2026-12-21"
+        },
+        "simpleqa_verified": {
+          "value": 0.727,
+          "date": "2026-12-21"
+        }
+      }
+    },
+    {
       "id": "mistral-5-0-flash",
       "name": "mistral-5-0-flash_max",
       "display_name": "mistral-5-0-flash",
@@ -534,6 +581,10 @@
         "critpt_v2": {
           "value": 0.628571428571429,
           "date": "2026-12-17"
+        },
+        "frontiermath_tier_4_v2": {
+          "value": 0.4634146341463415,
+          "date": "2026-12-22"
         },
         "frontiermath_tiers_1_3_v2": {
           "value": 0.775438596491228,
@@ -10479,6 +10530,10 @@
         "lmca": {
           "value": 44.46,
           "date": "2025-11-24"
+        },
+        "mirrorcode": {
+          "value": 0.18888888888888888,
+          "date": "2026-12-09"
         },
         "mystery_game_puzzles": {
           "value": 0.22,
