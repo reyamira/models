@@ -3,7 +3,7 @@
     "id": "llmstats",
     "name": "LLM Stats",
     "url": "https://llm-stats.com",
-    "fetched_at": "2026-12-22T00:18:16.719873212+00:00",
+    "fetched_at": "2026-12-22T00:48:25.780583335+00:00",
     "verified": true
   },
   "metrics": [
@@ -12,7 +12,7 @@
       "label": "Agents",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2026-12-22T00:17:28.662208Z",
+      "last_updated": "2026-12-22T00:47:29.762658Z",
       "description": "Capability on agentic, multi-step tool-using tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -20,7 +20,7 @@
       "label": "Code",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2026-12-22T00:17:28.985276Z",
+      "last_updated": "2026-12-22T00:47:30.264708Z",
       "description": "Capability on programming and code-generation tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -28,7 +28,7 @@
       "label": "Finance",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2026-12-22T00:17:29.309722Z",
+      "last_updated": "2026-12-22T00:47:30.822303Z",
       "description": "Capability on finance-domain tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -36,7 +36,7 @@
       "label": "Frontend Dev",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2026-12-22T00:17:29.643644Z",
+      "last_updated": "2026-12-22T00:47:31.140004Z",
       "description": "Capability on front-end / web-UI development tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better.",
       "short_label": "Front. Dev"
     },
@@ -45,7 +45,7 @@
       "label": "General",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2026-12-22T00:17:29.992456Z",
+      "last_updated": "2026-12-22T00:47:31.627506Z",
       "description": "Overall general-capability rating across all tracked benchmarks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -53,7 +53,7 @@
       "label": "Healthcare",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2026-12-22T00:17:30.312037Z",
+      "last_updated": "2026-12-22T00:47:32.180899Z",
       "description": "Capability on healthcare and medical-domain tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -61,7 +61,7 @@
       "label": "Legal",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2026-12-22T00:17:30.652899Z",
+      "last_updated": "2026-12-22T00:47:32.427631Z",
       "description": "Capability on legal-domain tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -69,7 +69,7 @@
       "label": "Math",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2026-12-22T00:17:30.957440Z",
+      "last_updated": "2026-12-22T00:47:32.861854Z",
       "description": "Capability on mathematical problem-solving tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -77,7 +77,7 @@
       "label": "Multimodal",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2026-12-22T00:17:31.207858Z",
+      "last_updated": "2026-12-22T00:47:33.116305Z",
       "description": "Capability on multimodal tasks spanning more than one input modality. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -85,7 +85,7 @@
       "label": "Reasoning",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2026-12-22T00:17:31.388953Z",
+      "last_updated": "2026-12-22T00:47:33.585350Z",
       "description": "Capability on logical and multi-step reasoning tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -93,11 +93,38 @@
       "label": "Vision",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2026-12-22T00:17:31.679727Z",
+      "last_updated": "2026-12-22T00:47:33.838038Z",
       "description": "Capability on visual understanding tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     }
   ],
   "models": [
+    {
+      "id": "gpt-ada",
+      "name": "GPT-Ada",
+      "display_name": "GPT-Ada",
+      "creator": "openai",
+      "creator_name": "OpenAI",
+      "release_date": "2026-12-21",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 45.88,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 45.85,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 57.77,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "reasoning": {
+          "value": 51.03,
+          "date": "2026-12-22T00:47:33.585350Z"
+        }
+      }
+    },
     {
       "id": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
@@ -108,36 +135,118 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 44.48,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 44.31,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 45.97,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 45.17,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 59.21,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 58.25,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "healthcare": {
-          "value": 32.45,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 30.59,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "math": {
-          "value": 46.98,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 47.0,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 41.03,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 37.29,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 58.98,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 58.22,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 45.15,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 42.57,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "display_name": "Claude Opus 5.6",
+      "creator": "anthropic",
+      "creator_name": "Anthropic",
+      "release_date": "2026-12-21",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 44.01,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 42.9,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 59.97,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "healthcare": {
+          "value": 35.54,
+          "date": "2026-12-22T00:47:32.180899Z"
+        },
+        "math": {
+          "value": 37.43,
+          "date": "2026-12-22T00:47:32.861854Z"
+        },
+        "multimodal": {
+          "value": 41.93,
+          "date": "2026-12-22T00:47:33.116305Z"
+        },
+        "reasoning": {
+          "value": 57.44,
+          "date": "2026-12-22T00:47:33.585350Z"
+        },
+        "vision": {
+          "value": 45.25,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "display_name": "Claude Sonnet 5.6",
+      "creator": "anthropic",
+      "creator_name": "Anthropic",
+      "release_date": "2026-12-21",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 42.87,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 40.3,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 55.6,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "healthcare": {
+          "value": 32.11,
+          "date": "2026-12-22T00:47:32.180899Z"
+        },
+        "multimodal": {
+          "value": 36.5,
+          "date": "2026-12-22T00:47:33.116305Z"
+        },
+        "reasoning": {
+          "value": 52.88,
+          "date": "2026-12-22T00:47:33.585350Z"
+        },
+        "vision": {
+          "value": 39.23,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -151,24 +260,24 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 44.39,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 42.44,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 44.93,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 42.15,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 57.21,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 55.78,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 31.05,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 31.25,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 54.41,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 52.2,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
@@ -182,28 +291,28 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 43.1,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 41.83,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 40.48,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 37.98,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 56.87,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 55.37,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 35.68,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 33.08,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 55.99,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 54.49,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 35.76,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 33.51,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -217,82 +326,28 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 41.64,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 41.02,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 39.89,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 39.6,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 57.01,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 56.91,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 30.35,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 32.44,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 51.58,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 50.92,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 30.57,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "gpt-6.2-astra",
-      "name": "GPT-6.2 Astra",
-      "display_name": "GPT-6.2 Astra",
-      "creator": "openai",
-      "creator_name": "OpenAI",
-      "release_date": "2026-11-17",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 41.63,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 41.89,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "general": {
-          "value": 55.72,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "reasoning": {
-          "value": 54.1,
-          "date": "2026-12-22T00:17:31.388953Z"
-        }
-      }
-    },
-    {
-      "id": "gpt-6.2-cyber",
-      "name": "GPT-6.2 Cyber",
-      "display_name": "GPT-6.2 Cyber",
-      "creator": "openai",
-      "creator_name": "OpenAI",
-      "release_date": "2026-12-21",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 41.27,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 42.43,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "general": {
-          "value": 53.85,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "reasoning": {
-          "value": 48.3,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 34.13,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -307,35 +362,58 @@
       "scores": {
         "agents": {
           "value": 40.97,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 43.26,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 43.15,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 56.49,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "healthcare": {
-          "value": 27.05,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 55.88,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
-          "value": 42.18,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 40.74,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 39.6,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 37.79,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 55.95,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 55.38,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 40.52,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 39.13,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "display_name": "GPT-6.2 Astra",
+      "creator": "openai",
+      "creator_name": "OpenAI",
+      "release_date": "2026-11-17",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 40.2,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 39.85,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 54.18,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "reasoning": {
+          "value": 52.37,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
@@ -349,28 +427,55 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 40.55,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 39.9,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 40.49,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 40.11,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 54.8,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 53.98,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 33.6,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 30.9,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 52.59,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 52.01,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 32.42,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 29.93,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "gpt-6.2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "display_name": "GPT-6.2 Cyber",
+      "creator": "openai",
+      "creator_name": "OpenAI",
+      "release_date": "2026-12-21",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 39.72,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 40.09,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 52.35,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "reasoning": {
+          "value": 46.59,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
@@ -384,28 +489,28 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 39.66,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 39.41,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 39.02,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 38.66,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 54.2,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 53.78,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 37.42,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 36.89,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 53.6,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 53.28,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 40.35,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 40.01,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -419,67 +524,36 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 39.21,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 39.28,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 41.47,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 41.33,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 54.78,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 55.07,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "healthcare": {
-          "value": 34.31,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 37.96,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "math": {
-          "value": 37.97,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 37.63,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 36.12,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 34.56,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 53.95,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 53.76,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 36.86,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "muse-wonder-full-1.0",
-      "name": "Muse Wonder Full",
-      "display_name": "Muse Wonder Full",
-      "creator": "meta",
-      "creator_name": "Meta",
-      "release_date": "2026-10-12",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 37.77,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 38.46,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "general": {
-          "value": 50.74,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "multimodal": {
-          "value": 29.27,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "vision": {
-          "value": 29.59,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 36.14,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -493,37 +567,64 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 37.66,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 37.47,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 36.68,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 36.61,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 52.76,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 52.25,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
-          "value": 38.37,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 38.41,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 38.79,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 38.21,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 52.3,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 51.75,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 38.84,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 38.38,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
     {
-      "id": "muse-wonder-full",
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "display_name": "Gemini Helium",
+      "creator": "google",
+      "creator_name": "Google",
+      "release_date": "2026-12-18",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 37.21,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 31.88,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 50.08,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "reasoning": {
+          "value": 50.35,
+          "date": "2026-12-22T00:47:33.585350Z"
+        }
+      }
+    },
+    {
+      "id": "muse-wonder-full-1.0",
       "name": "Muse Wonder Full",
       "display_name": "Muse Wonder Full",
       "creator": "meta",
@@ -532,24 +633,24 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 37.35,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 37.05,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 37.35,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 38.31,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 50.16,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 50.05,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 29.25,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 28.1,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "vision": {
-          "value": 29.56,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 29.02,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -563,28 +664,59 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 37.23,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 37.01,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 37.64,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 37.49,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 51.57,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 50.89,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 34.47,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 33.1,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 49.57,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 48.83,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 34.9,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 33.8,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "muse-wonder-full",
+      "name": "Muse Wonder Full",
+      "display_name": "Muse Wonder Full",
+      "creator": "meta",
+      "creator_name": "Meta",
+      "release_date": "2026-10-12",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 36.57,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 37.12,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 49.43,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "multimodal": {
+          "value": 28.08,
+          "date": "2026-12-22T00:47:33.116305Z"
+        },
+        "vision": {
+          "value": 28.99,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -598,20 +730,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 37.21,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 36.24,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 37.47,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 36.21,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 51.85,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 50.6,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "reasoning": {
-          "value": 48.34,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 47.16,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
@@ -625,51 +757,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 35.48,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 35.33,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 32.98,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 33.22,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 49.77,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 49.29,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "reasoning": {
-          "value": 48.62,
-          "date": "2026-12-22T00:17:31.388953Z"
-        }
-      }
-    },
-    {
-      "id": "qwen4-max",
-      "name": "Qwen4-Max",
-      "display_name": "Qwen4-Max",
-      "creator": "qwen",
-      "creator_name": "Alibaba Cloud / Qwen Team",
-      "release_date": "2026-11-16",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 35.27,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 33.08,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "general": {
-          "value": 48.95,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "math": {
-          "value": 35.35,
-          "date": "2026-12-22T00:17:30.957440Z"
-        },
-        "reasoning": {
-          "value": 48.45,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 48.12,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
@@ -683,28 +784,59 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 35.17,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 35.15,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 34.55,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 34.63,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 48.68,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 48.28,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 33.72,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 32.92,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 46.55,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 46.14,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 31.9,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 31.54,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "qwen4-max",
+      "name": "Qwen4-Max",
+      "display_name": "Qwen4-Max",
+      "creator": "qwen",
+      "creator_name": "Alibaba Cloud / Qwen Team",
+      "release_date": "2026-11-16",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 35.1,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 32.74,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 48.37,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "math": {
+          "value": 35.35,
+          "date": "2026-12-22T00:47:32.861854Z"
+        },
+        "reasoning": {
+          "value": 47.81,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
@@ -718,71 +850,28 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.97,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 30.95,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 34.85,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "general": {
-          "value": 50.6,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 50.2,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
           "value": 44.1,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 31.2,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 31.18,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 48.9,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 48.52,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 40.84,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "gpt-5.6-sol",
-      "name": "GPT-5.6 Sol",
-      "display_name": "GPT-5.6 Sol",
-      "creator": "openai",
-      "creator_name": "OpenAI",
-      "release_date": "2026-07-09",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 34.65,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 35.66,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "general": {
-          "value": 50.19,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "healthcare": {
-          "value": 27.71,
-          "date": "2026-12-22T00:17:30.312037Z"
-        },
-        "multimodal": {
-          "value": 33.38,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "reasoning": {
-          "value": 49.96,
-          "date": "2026-12-22T00:17:31.388953Z"
-        },
-        "vision": {
-          "value": 33.28,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 40.83,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -796,51 +885,63 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.48,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 34.53,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 33.32,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 33.62,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 50.93,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 50.54,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
           "value": 43.26,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "reasoning": {
-          "value": 51.59,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 51.15,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 37.65,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 37.63,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
     {
-      "id": "muse-wonder-1.0",
-      "name": "Muse Wonder",
-      "display_name": "Muse Wonder",
-      "creator": "meta",
-      "creator_name": "Meta",
-      "release_date": "2026-10-12",
+      "id": "gpt-5.6-sol",
+      "name": "GPT-5.6 Sol",
+      "display_name": "GPT-5.6 Sol",
+      "creator": "openai",
+      "creator_name": "OpenAI",
+      "release_date": "2026-07-09",
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.43,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 34.51,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 35.93,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 35.45,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 47.5,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 49.72,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "multimodal": {
+          "value": 33.0,
+          "date": "2026-12-22T00:47:33.116305Z"
+        },
+        "reasoning": {
+          "value": 49.51,
+          "date": "2026-12-22T00:47:33.585350Z"
+        },
+        "vision": {
+          "value": 33.03,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -854,90 +955,40 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.35,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 34.24,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 37.75,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 37.78,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "finance": {
           "value": 27.76,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 36.66,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 36.79,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "general": {
-          "value": 50.36,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 49.92,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
           "value": 42.01,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 31.44,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 31.21,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 48.89,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 48.59,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 35.7,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "gpt-6.1-terra",
-      "name": "GPT-6.1 Terra",
-      "display_name": "GPT-6.1 Terra",
-      "creator": "openai",
-      "creator_name": "OpenAI",
-      "release_date": "2026-10-26",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 34.03,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 31.59,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "reasoning": {
-          "value": 45.96,
-          "date": "2026-12-22T00:17:31.388953Z"
-        }
-      }
-    },
-    {
-      "id": "muse-spark-1.3",
-      "name": "Muse Spark 1.3",
-      "display_name": "Muse Spark 1.3",
-      "creator": "meta",
-      "creator_name": "Meta",
-      "release_date": "2026-09-02",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 34.01,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 33.74,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "general": {
-          "value": 49.68,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "reasoning": {
-          "value": 48.71,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 35.75,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -951,32 +1002,105 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 33.95,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 33.96,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 34.48,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 34.57,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 47.33,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 46.96,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
-          "value": 35.06,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 35.2,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 31.42,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 30.8,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 46.1,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 45.73,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 30.47,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 30.01,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "muse-wonder-1.0",
+      "name": "Muse Wonder",
+      "display_name": "Muse Wonder",
+      "creator": "meta",
+      "creator_name": "Meta",
+      "release_date": "2026-10-12",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 33.86,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 35.87,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 46.92,
+          "date": "2026-12-22T00:47:31.627506Z"
+        }
+      }
+    },
+    {
+      "id": "muse-spark-1.3",
+      "name": "Muse Spark 1.3",
+      "display_name": "Muse Spark 1.3",
+      "creator": "meta",
+      "creator_name": "Meta",
+      "release_date": "2026-09-02",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 33.79,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 33.33,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 49.12,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "reasoning": {
+          "value": 48.22,
+          "date": "2026-12-22T00:47:33.585350Z"
+        }
+      }
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "display_name": "GPT-6.1 Terra",
+      "creator": "openai",
+      "creator_name": "OpenAI",
+      "release_date": "2026-10-26",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 33.77,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "code": {
+          "value": 31.2,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "reasoning": {
+          "value": 45.27,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
@@ -990,16 +1114,16 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 33.91,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 33.3,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 34.59,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 34.47,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 46.95,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 46.35,
+          "date": "2026-12-22T00:47:31.627506Z"
         }
       }
     },
@@ -1013,36 +1137,36 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 33.64,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 33.2,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 33.5,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 33.45,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 51.17,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 50.49,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "healthcare": {
-          "value": 30.45,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 29.59,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "math": {
-          "value": 34.84,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 35.04,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 35.37,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 35.43,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 48.68,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 48.02,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 35.81,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 35.89,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -1056,55 +1180,47 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 33.36,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 33.17,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 34.75,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 34.72,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 48.88,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 48.45,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
           "value": 42.16,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 35.21,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 35.05,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 48.98,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 48.55,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 34.74,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 34.64,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
     {
-      "id": "gemini-4-hydrogen",
-      "name": "Gemini 4 Hydrogen",
-      "display_name": "Gemini 4 Hydrogen",
-      "creator": "google",
-      "creator_name": "Google",
-      "release_date": "2026-11-12",
+      "id": "subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "display_name": "SubQ Savant 1.5",
+      "creator": "subquadratic",
+      "creator_name": "Subquadratic",
+      "release_date": "2026-12-21",
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 33.02,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "general": {
-          "value": 46.4,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "reasoning": {
-          "value": 45.07,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 32.97,
+          "date": "2026-12-22T00:47:29.762658Z"
         }
       }
     },
@@ -1117,36 +1233,36 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 32.92,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 32.93,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 39.25,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 39.29,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "frontend_development": {
-          "value": 35.46,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 35.59,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "general": {
-          "value": 52.26,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 51.92,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
           "value": 47.49,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 36.21,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 35.5,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 53.64,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 53.28,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 39.36,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 38.94,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -1160,28 +1276,47 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 32.83,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 32.77,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 33.79,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 33.9,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 48.15,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 47.81,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
           "value": 41.97,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "reasoning": {
-          "value": 48.66,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 48.28,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
           "value": 34.65,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "display_name": "Gemini 4 Hydrogen",
+      "creator": "google",
+      "creator_name": "Google",
+      "release_date": "2026-11-12",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 32.55,
+          "date": "2026-12-22T00:47:29.762658Z"
+        },
+        "general": {
+          "value": 45.62,
+          "date": "2026-12-22T00:47:31.627506Z"
         }
       }
     },
@@ -1195,32 +1330,32 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 32.66,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 32.48,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 33.21,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 33.23,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 47.92,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 47.49,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
-          "value": 37.08,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 37.15,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 34.64,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 34.58,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 47.21,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 46.81,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 32.22,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 32.15,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -1234,70 +1369,16 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 32.61,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 32.31,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 32.85,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 32.9,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 46.36,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "multimodal": {
-          "value": 27.76,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "reasoning": {
-          "value": 44.79,
-          "date": "2026-12-22T00:17:31.388953Z"
-        }
-      }
-    },
-    {
-      "id": "minimax-m3.1-flash",
-      "name": "MiniMax M3.1 Flash",
-      "display_name": "MiniMax M3.1 Flash",
-      "creator": "minimax",
-      "creator_name": "MiniMax",
-      "release_date": "2026-10-19",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 32.37,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 32.68,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "general": {
-          "value": 46.31,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "multimodal": {
-          "value": 29.46,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "vision": {
-          "value": 28.4,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "muse-ember-1.1",
-      "name": "Muse Ember 1.1",
-      "display_name": "Muse Ember 1.1",
-      "creator": "meta",
-      "creator_name": "Meta",
-      "release_date": "2026-12-08",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 32.12,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 45.76,
+          "date": "2026-12-22T00:47:31.627506Z"
         }
       }
     },
@@ -1311,20 +1392,43 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 32.05,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 32.24,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 32.76,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 33.08,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 45.62,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 45.42,
+          "date": "2026-12-22T00:47:31.627506Z"
+        }
+      }
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "display_name": "MiniMax M3.1 Flash",
+      "creator": "minimax",
+      "creator_name": "MiniMax",
+      "release_date": "2026-10-19",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 32.02,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
-        "reasoning": {
-          "value": 44.49,
-          "date": "2026-12-22T00:17:31.388953Z"
+        "code": {
+          "value": 32.88,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 45.67,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "multimodal": {
+          "value": 29.38,
+          "date": "2026-12-22T00:47:33.116305Z"
         }
       }
     },
@@ -1338,12 +1442,12 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 31.96,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 32.02,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 32.03,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 32.19,
+          "date": "2026-12-22T00:47:30.264708Z"
         }
       }
     },
@@ -1357,8 +1461,8 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 31.93,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 31.68,
+          "date": "2026-12-22T00:47:29.762658Z"
         }
       }
     },
@@ -1372,28 +1476,28 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 31.78,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 31.68,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 31.98,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 32.06,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 48.32,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 47.81,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 37.07,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 37.04,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 47.85,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 47.27,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 36.68,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 36.37,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -1407,12 +1511,8 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 31.49,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 30.19,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 31.5,
+          "date": "2026-12-22T00:47:29.762658Z"
         }
       }
     },
@@ -1426,94 +1526,35 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 31.43,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 31.35,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 32.42,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 32.31,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 46.54,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 46.09,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "reasoning": {
-          "value": 45.52,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 45.03,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
     {
-      "id": "inkling-2-small",
-      "name": "Inkling 2 Small",
-      "display_name": "Inkling 2 Small",
-      "creator": "thinking-machines",
-      "creator_name": "Thinking Machines Lab",
-      "release_date": "2026-11-05",
-      "open_weights": true,
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "display_name": "Muse Ember 1.1",
+      "creator": "meta",
+      "creator_name": "Meta",
+      "release_date": "2026-12-08",
+      "open_weights": false,
       "scores": {
         "agents": {
-          "value": 31.07,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 34.83,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "frontend_development": {
-          "value": 31.33,
-          "date": "2026-12-22T00:17:29.643644Z"
-        },
-        "general": {
-          "value": 46.16,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "multimodal": {
-          "value": 28.89,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "reasoning": {
-          "value": 47.16,
-          "date": "2026-12-22T00:17:31.388953Z"
-        },
-        "vision": {
-          "value": 29.03,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "deepseek-v4-pro-0813",
-      "name": "DeepSeek-V4-Pro-0813",
-      "display_name": "DeepSeek-V4-Pro-0813",
-      "creator": "deepseek",
-      "creator_name": "DeepSeek",
-      "release_date": "2026-08-13",
-      "open_weights": true,
-      "scores": {
-        "agents": {
-          "value": 30.9,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 33.26,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "general": {
-          "value": 47.39,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "math": {
-          "value": 38.15,
-          "date": "2026-12-22T00:17:30.957440Z"
-        },
-        "reasoning": {
-          "value": 46.19,
-          "date": "2026-12-22T00:17:31.388953Z"
-        },
-        "vision": {
-          "value": 33.41,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 31.23,
+          "date": "2026-12-22T00:47:29.762658Z"
         }
       }
     },
@@ -1527,167 +1568,90 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 30.89,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "code": {
-          "value": 30.94,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 31.18,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "finance": {
           "value": 26.93,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "math": {
           "value": 35.53,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
     {
-      "id": "hy4-preview",
-      "name": "Hy4 preview",
-      "display_name": "Hy4 preview",
-      "creator": "tencent",
-      "creator_name": "Tencent",
-      "release_date": "2026-08-28",
+      "id": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "display_name": "Inkling 2 Small",
+      "creator": "thinking-machines",
+      "creator_name": "Thinking Machines Lab",
+      "release_date": "2026-11-05",
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 30.63,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 30.97,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 32.07,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 34.89,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "frontend_development": {
+          "value": 31.47,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "general": {
-          "value": 46.7,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 45.85,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
-        "math": {
-          "value": 37.79,
-          "date": "2026-12-22T00:17:30.957440Z"
+        "multimodal": {
+          "value": 28.96,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 47.29,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 46.91,
+          "date": "2026-12-22T00:47:33.585350Z"
+        },
+        "vision": {
+          "value": 29.1,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
     {
-      "id": "glm-5.3-flash",
-      "name": "GLM-5.3-Flash",
-      "display_name": "GLM-5.3-Flash",
-      "creator": "zai-org",
-      "creator_name": "Zhipu AI",
-      "release_date": "2026-08-26",
+      "id": "deepseek-v4-pro-0813",
+      "name": "DeepSeek-V4-Pro-0813",
+      "display_name": "DeepSeek-V4-Pro-0813",
+      "creator": "deepseek",
+      "creator_name": "DeepSeek",
+      "release_date": "2026-08-13",
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 30.38,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "general": {
-          "value": 46.53,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "math": {
-          "value": 37.61,
-          "date": "2026-12-22T00:17:30.957440Z"
-        },
-        "multimodal": {
-          "value": 30.0,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "reasoning": {
-          "value": 46.37,
-          "date": "2026-12-22T00:17:31.388953Z"
-        },
-        "vision": {
-          "value": 31.5,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "gpt-6-sol",
-      "name": "GPT-6 Sol",
-      "display_name": "GPT-6 Sol",
-      "creator": "openai",
-      "creator_name": "OpenAI",
-      "release_date": "2026-09-22",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 30.36,
-          "date": "2026-12-22T00:17:28.662208Z"
-        }
-      }
-    },
-    {
-      "id": "claude-haiku-5-5",
-      "name": "Claude Haiku 5.5",
-      "display_name": "Claude Haiku 5.5",
-      "creator": "anthropic",
-      "creator_name": "Anthropic",
-      "release_date": "2026-10-07",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 30.26,
-          "date": "2026-12-22T00:17:28.662208Z"
+          "value": 30.86,
+          "date": "2026-12-22T00:47:29.762658Z"
         },
         "code": {
-          "value": 33.14,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 33.45,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "general": {
-          "value": 46.96,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 47.04,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
-        "multimodal": {
-          "value": 29.87,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "reasoning": {
-          "value": 44.77,
-          "date": "2026-12-22T00:17:31.388953Z"
-        },
-        "vision": {
-          "value": 29.93,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "gemini-3.8-flash",
-      "name": "Gemini 3.8 Flash",
-      "display_name": "Gemini 3.8 Flash",
-      "creator": "google",
-      "creator_name": "Google",
-      "release_date": "2026-09-02",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 30.16,
-          "date": "2026-12-22T00:17:28.662208Z"
-        },
-        "general": {
-          "value": 46.39,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "multimodal": {
-          "value": 33.53,
-          "date": "2026-12-22T00:17:31.207858Z"
+        "math": {
+          "value": 38.36,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "reasoning": {
-          "value": 44.59,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 45.83,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 32.66,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 33.41,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -1701,32 +1665,63 @@
       "open_weights": false,
       "scores": {
         "code": {
-          "value": 33.8,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 33.97,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "frontend_development": {
-          "value": 33.51,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 33.65,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "general": {
-          "value": 47.58,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 47.29,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
           "value": 40.0,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 35.52,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 35.22,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 48.24,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 47.94,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 36.77,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 36.6,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "display_name": "Claude Haiku 5.5",
+      "creator": "anthropic",
+      "creator_name": "Anthropic",
+      "release_date": "2026-10-07",
+      "open_weights": false,
+      "scores": {
+        "code": {
+          "value": 33.4,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 46.74,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "multimodal": {
+          "value": 28.76,
+          "date": "2026-12-22T00:47:33.116305Z"
+        },
+        "reasoning": {
+          "value": 44.51,
+          "date": "2026-12-22T00:47:33.585350Z"
+        },
+        "vision": {
+          "value": 29.43,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -1740,12 +1735,39 @@
       "open_weights": false,
       "scores": {
         "code": {
-          "value": 32.77,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 32.83,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "frontend_development": {
-          "value": 34.41,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 34.54,
+          "date": "2026-12-22T00:47:31.140004Z"
+        }
+      }
+    },
+    {
+      "id": "hy4-preview",
+      "name": "Hy4 preview",
+      "display_name": "Hy4 preview",
+      "creator": "tencent",
+      "creator_name": "Tencent",
+      "release_date": "2026-08-28",
+      "open_weights": true,
+      "scores": {
+        "code": {
+          "value": 32.2,
+          "date": "2026-12-22T00:47:30.264708Z"
+        },
+        "general": {
+          "value": 46.32,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "math": {
+          "value": 37.43,
+          "date": "2026-12-22T00:47:32.861854Z"
+        },
+        "reasoning": {
+          "value": 46.87,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
@@ -1759,28 +1781,28 @@
       "open_weights": false,
       "scores": {
         "code": {
-          "value": 31.22,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 31.2,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "finance": {
           "value": 31.01,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 32.72,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 32.86,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "math": {
           "value": 39.59,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 31.25,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 31.22,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "vision": {
           "value": 33.53,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -1794,32 +1816,32 @@
       "open_weights": false,
       "scores": {
         "code": {
-          "value": 31.03,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 31.01,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "finance": {
           "value": 40.82,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 28.04,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 28.19,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 44.97,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 44.68,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
-          "value": 42.69,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 42.7,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "reasoning": {
-          "value": 44.75,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 44.49,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     },
@@ -1833,63 +1855,28 @@
       "open_weights": false,
       "scores": {
         "code": {
-          "value": 30.71,
-          "date": "2026-12-22T00:17:28.985276Z"
+          "value": 30.87,
+          "date": "2026-12-22T00:47:30.264708Z"
         },
         "finance": {
           "value": 28.92,
-          "date": "2026-12-22T00:17:29.309722Z"
-        },
-        "general": {
-          "value": 45.38,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "math": {
           "value": 38.6,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 31.53,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 31.6,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 45.74,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 45.45,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 35.41,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "kimi-k2.6",
-      "name": "Kimi K2.6",
-      "display_name": "Kimi K2.6",
-      "creator": "moonshotai",
-      "creator_name": "Moonshot AI",
-      "release_date": "2026-04-20",
-      "open_weights": true,
-      "scores": {
-        "code": {
-          "value": 30.13,
-          "date": "2026-12-22T00:17:28.985276Z"
-        },
-        "frontend_development": {
-          "value": 27.67,
-          "date": "2026-12-22T00:17:29.643644Z"
-        },
-        "math": {
-          "value": 36.5,
-          "date": "2026-12-22T00:17:30.957440Z"
-        },
-        "multimodal": {
-          "value": 30.89,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "vision": {
-          "value": 28.62,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 35.45,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -1904,23 +1891,23 @@
       "scores": {
         "finance": {
           "value": 39.04,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 21.0,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 21.18,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 39.34,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 39.04,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
-          "value": 36.48,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 36.43,
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -1935,27 +1922,27 @@
       "scores": {
         "finance": {
           "value": 37.11,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 25.07,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 25.23,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 42.04,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 41.12,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
           "value": 38.93,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 30.62,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 30.47,
+          "date": "2026-12-22T00:47:33.116305Z"
         }
       }
     },
@@ -1970,31 +1957,31 @@
       "scores": {
         "finance": {
           "value": 37.06,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 23.69,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 23.86,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 42.19,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 41.49,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
           "value": 39.43,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 34.17,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 34.07,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "vision": {
-          "value": 31.91,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 31.81,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -2009,19 +1996,19 @@
       "scores": {
         "finance": {
           "value": 36.54,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 36.54,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 36.54,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
-          "value": 37.93,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 37.99,
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -2036,31 +2023,31 @@
       "scores": {
         "finance": {
           "value": 35.53,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 32.34,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 35.65,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
-          "value": 39.72,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 39.71,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 36.46,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 36.35,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 45.53,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 45.1,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 33.84,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 33.73,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -2075,7 +2062,7 @@
       "scores": {
         "finance": {
           "value": 35.48,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         }
       }
     },
@@ -2090,23 +2077,19 @@
       "scores": {
         "finance": {
           "value": 35.29,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
-          "value": 38.04,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 38.03,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 35.29,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
           "value": 35.96,
-          "date": "2026-12-22T00:17:30.957440Z"
-        },
-        "multimodal": {
-          "value": 28.24,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -2121,19 +2104,15 @@
       "scores": {
         "finance": {
           "value": 33.98,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
-          "value": 34.76,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 34.73,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 33.98,
-          "date": "2026-12-22T00:17:30.652899Z"
-        },
-        "math": {
-          "value": 35.03,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2148,15 +2127,15 @@
       "scores": {
         "finance": {
           "value": 33.59,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 33.59,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 33.59,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2172,15 +2151,15 @@
       "scores": {
         "finance": {
           "value": 33.36,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 32.31,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 33.48,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2196,19 +2175,19 @@
       "scores": {
         "finance": {
           "value": 32.92,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 19.79,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 19.58,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 33.14,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 32.92,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2223,19 +2202,19 @@
       "scores": {
         "finance": {
           "value": 32.53,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 22.62,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 22.8,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 36.12,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 32.53,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2250,15 +2229,15 @@
       "scores": {
         "finance": {
           "value": 32.43,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 34.76,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 32.43,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2273,23 +2252,23 @@
       "scores": {
         "finance": {
           "value": 32.2,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 28.96,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 29.11,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 32.2,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 32.2,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
           "value": 40.26,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -2305,15 +2284,15 @@
       "scores": {
         "finance": {
           "value": 32.09,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 31.89,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 31.88,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2328,27 +2307,27 @@
       "scores": {
         "finance": {
           "value": 31.58,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 22.21,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 22.39,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
-          "value": 34.57,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 34.5,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 31.58,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
           "value": 36.65,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 28.46,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 28.32,
+          "date": "2026-12-22T00:47:33.116305Z"
         }
       }
     },
@@ -2363,11 +2342,11 @@
       "scores": {
         "finance": {
           "value": 31.56,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "legal": {
           "value": 26.24,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2382,15 +2361,15 @@
       "scores": {
         "finance": {
           "value": 31.38,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
-          "value": 31.96,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 31.95,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 31.38,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2405,15 +2384,15 @@
       "scores": {
         "finance": {
           "value": 30.99,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 30.99,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 30.99,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2428,27 +2407,27 @@
       "scores": {
         "finance": {
           "value": 30.72,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 30.33,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 32.49,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
-          "value": 38.98,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 38.97,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 32.13,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 32.02,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "vision": {
-          "value": 29.68,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 29.58,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -2463,15 +2442,15 @@
       "scores": {
         "finance": {
           "value": 29.52,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "multimodal": {
-          "value": 31.21,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 31.11,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "vision": {
-          "value": 31.22,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 31.25,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -2486,15 +2465,15 @@
       "scores": {
         "finance": {
           "value": 29.5,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 33.41,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 29.5,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2509,11 +2488,11 @@
       "scores": {
         "finance": {
           "value": 29.41,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 26.87,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 27.03,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -2529,11 +2508,11 @@
       "scores": {
         "finance": {
           "value": 29.4,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "legal": {
           "value": 26.95,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2548,23 +2527,23 @@
       "scores": {
         "finance": {
           "value": 29.34,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 24.63,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 24.8,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 29.34,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 29.34,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
           "value": 36.77,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -2580,19 +2559,19 @@
       "scores": {
         "finance": {
           "value": 28.84,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 34.73,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 33.75,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
           "value": 35.92,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -2607,15 +2586,15 @@
       "scores": {
         "finance": {
           "value": 28.82,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 28.82,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 28.82,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2630,27 +2609,27 @@
       "scores": {
         "finance": {
           "value": 28.67,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "general": {
-          "value": 46.11,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 45.62,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "math": {
           "value": 41.41,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 32.05,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 31.91,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 47.8,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 47.36,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 34.61,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 34.53,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -2665,23 +2644,23 @@
       "scores": {
         "finance": {
           "value": 28.32,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 25.96,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 26.12,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 28.32,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 28.32,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         },
         "math": {
           "value": 39.27,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -2696,15 +2675,15 @@
       "scores": {
         "finance": {
           "value": 28.29,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 28.57,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 27.92,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2719,19 +2698,19 @@
       "scores": {
         "finance": {
           "value": 28.08,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "frontend_development": {
-          "value": 19.39,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 19.19,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
-          "value": 31.53,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 31.5,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 28.08,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2747,15 +2726,15 @@
       "scores": {
         "finance": {
           "value": 27.96,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 27.05,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 26.34,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2771,15 +2750,15 @@
       "scores": {
         "finance": {
           "value": 27.92,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 27.45,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 27.17,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2795,7 +2774,7 @@
       "scores": {
         "finance": {
           "value": 27.59,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         }
       }
     },
@@ -2811,15 +2790,15 @@
       "scores": {
         "finance": {
           "value": 27.36,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 27.43,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 27.36,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2834,15 +2813,15 @@
       "scores": {
         "finance": {
           "value": 27.32,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "healthcare": {
           "value": 27.32,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 27.32,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2857,7 +2836,7 @@
       "scores": {
         "finance": {
           "value": 26.78,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         }
       }
     },
@@ -2872,11 +2851,11 @@
       "scores": {
         "finance": {
           "value": 26.75,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "legal": {
           "value": 26.75,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2891,11 +2870,11 @@
       "scores": {
         "finance": {
           "value": 26.71,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "legal": {
           "value": 26.71,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2910,11 +2889,11 @@
       "scores": {
         "finance": {
           "value": 26.58,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "legal": {
           "value": 26.58,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2929,30 +2908,11 @@
       "scores": {
         "finance": {
           "value": 26.56,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "legal": {
           "value": 26.56,
-          "date": "2026-12-22T00:17:30.652899Z"
-        }
-      }
-    },
-    {
-      "id": "mimo-v2-flash",
-      "name": "MiMo-V2-Flash",
-      "display_name": "MiMo-V2-Flash",
-      "creator": "xiaomi",
-      "creator_name": "Xiaomi",
-      "release_date": "2025-12-16",
-      "open_weights": true,
-      "scores": {
-        "finance": {
-          "value": 26.49,
-          "date": "2026-12-22T00:17:29.309722Z"
-        },
-        "legal": {
-          "value": 26.49,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -2967,26 +2927,30 @@
       "scores": {
         "finance": {
           "value": 26.49,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "legal": {
           "value": 26.49,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
     {
-      "id": "minimax-m4",
-      "name": "MiniMax M4",
-      "display_name": "MiniMax M4",
-      "creator": "minimax",
-      "creator_name": "MiniMax",
-      "release_date": "2026-12-03",
-      "open_weights": false,
+      "id": "mimo-v2-flash",
+      "name": "MiMo-V2-Flash",
+      "display_name": "MiMo-V2-Flash",
+      "creator": "xiaomi",
+      "creator_name": "Xiaomi",
+      "release_date": "2025-12-16",
+      "open_weights": true,
       "scores": {
         "finance": {
-          "value": 26.42,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "value": 26.49,
+          "date": "2026-12-22T00:47:30.822303Z"
+        },
+        "legal": {
+          "value": 26.49,
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3002,11 +2966,26 @@
       "scores": {
         "finance": {
           "value": 26.42,
-          "date": "2026-12-22T00:17:29.309722Z"
+          "date": "2026-12-22T00:47:30.822303Z"
         },
         "legal": {
           "value": 26.42,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
+        }
+      }
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "display_name": "MiniMax M4",
+      "creator": "minimax",
+      "creator_name": "MiniMax",
+      "release_date": "2026-12-03",
+      "open_weights": false,
+      "scores": {
+        "finance": {
+          "value": 26.42,
+          "date": "2026-12-22T00:47:30.822303Z"
         }
       }
     },
@@ -3020,28 +2999,24 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 32.0,
-          "date": "2026-12-22T00:17:29.643644Z"
-        },
-        "general": {
-          "value": 44.8,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 32.14,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "math": {
-          "value": 37.78,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 36.63,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 31.35,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 31.01,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 45.23,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 44.93,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 33.37,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 33.19,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -3055,8 +3030,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 30.69,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 30.84,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3070,8 +3045,8 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 30.09,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 30.24,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3085,12 +3060,12 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 29.52,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 29.67,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "math": {
           "value": 40.63,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -3104,16 +3079,16 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 29.07,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 29.22,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "math": {
           "value": 42.6,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "vision": {
-          "value": 31.43,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 31.53,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -3127,16 +3102,16 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 28.55,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 28.7,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 29.28,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "multimodal": {
-          "value": 28.34,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 28.19,
+          "date": "2026-12-22T00:47:33.116305Z"
         }
       }
     },
@@ -3150,8 +3125,31 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 27.81,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 27.97,
+          "date": "2026-12-22T00:47:31.140004Z"
+        }
+      }
+    },
+    {
+      "id": "kimi-k2.6",
+      "name": "Kimi K2.6",
+      "display_name": "Kimi K2.6",
+      "creator": "moonshotai",
+      "creator_name": "Moonshot AI",
+      "release_date": "2026-04-20",
+      "open_weights": true,
+      "scores": {
+        "frontend_development": {
+          "value": 27.83,
+          "date": "2026-12-22T00:47:31.140004Z"
+        },
+        "math": {
+          "value": 36.51,
+          "date": "2026-12-22T00:47:32.861854Z"
+        },
+        "multimodal": {
+          "value": 30.83,
+          "date": "2026-12-22T00:47:33.116305Z"
         }
       }
     },
@@ -3165,8 +3163,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 27.54,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 27.7,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3180,20 +3178,20 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 27.34,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 27.49,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 31.85,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "math": {
           "value": 37.8,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 30.25,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 30.17,
+          "date": "2026-12-22T00:47:33.116305Z"
         }
       }
     },
@@ -3207,8 +3205,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 26.41,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 26.57,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3222,8 +3220,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 25.51,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 25.68,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3237,8 +3235,8 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 24.53,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 24.7,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3252,8 +3250,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 24.36,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 24.53,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3267,16 +3265,16 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 24.2,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 24.36,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
-          "value": 29.76,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 29.65,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "math": {
           "value": 37.23,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -3290,8 +3288,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 24.11,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 24.28,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3305,8 +3303,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 23.45,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 23.62,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3320,8 +3318,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 23.27,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 23.44,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3335,24 +3333,24 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 23.04,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 23.21,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
-          "value": 34.32,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "value": 34.16,
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "math": {
           "value": 40.36,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "multimodal": {
-          "value": 31.34,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 31.37,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "vision": {
-          "value": 31.06,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 31.08,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -3366,8 +3364,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 21.81,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 21.99,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3381,8 +3379,8 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 21.4,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 21.58,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3397,12 +3395,12 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 20.98,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 21.16,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 31.17,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         }
       }
     },
@@ -3416,12 +3414,12 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 20.79,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 20.97,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 31.13,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         }
       }
     },
@@ -3435,12 +3433,12 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 20.6,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 20.78,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 31.11,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         }
       }
     },
@@ -3454,16 +3452,16 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 20.58,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 20.77,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "healthcare": {
           "value": 35.18,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "math": {
-          "value": 37.36,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 37.37,
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -3477,8 +3475,24 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 20.18,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 20.37,
+          "date": "2026-12-22T00:47:31.140004Z"
+        }
+      }
+    },
+    {
+      "id": "nemotron-labs-cascade-3-30b-a3b",
+      "name": "Nemotron Labs Cascade-3 (30B A3B)",
+      "display_name": "Nemotron Labs Cascade-3",
+      "creator": "nvidia",
+      "creator_name": "NVIDIA",
+      "release_date": "2026-12-18",
+      "variant_tag": "30B A3B",
+      "open_weights": true,
+      "scores": {
+        "frontend_development": {
+          "value": 19.98,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3492,8 +3506,8 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 19.0,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 18.8,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3507,8 +3521,8 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 18.81,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 18.61,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3522,8 +3536,8 @@
       "open_weights": false,
       "scores": {
         "frontend_development": {
-          "value": 18.61,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 18.41,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3537,8 +3551,8 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 18.42,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 18.22,
+          "date": "2026-12-22T00:47:31.140004Z"
         }
       }
     },
@@ -3552,27 +3566,70 @@
       "open_weights": true,
       "scores": {
         "frontend_development": {
-          "value": 18.02,
-          "date": "2026-12-22T00:17:29.643644Z"
+          "value": 17.83,
+          "date": "2026-12-22T00:47:31.140004Z"
         },
         "legal": {
           "value": 25.6,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
     {
-      "id": "gpt-5.1-codex",
-      "name": "GPT-5.1 Codex",
-      "display_name": "GPT-5.1 Codex",
-      "creator": "openai",
-      "creator_name": "OpenAI",
-      "release_date": "2025-11-19",
+      "id": "glm-5.3-flash",
+      "name": "GLM-5.3-Flash",
+      "display_name": "GLM-5.3-Flash",
+      "creator": "zai-org",
+      "creator_name": "Zhipu AI",
+      "release_date": "2026-08-26",
+      "open_weights": true,
+      "scores": {
+        "general": {
+          "value": 46.12,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "math": {
+          "value": 37.61,
+          "date": "2026-12-22T00:47:32.861854Z"
+        },
+        "multimodal": {
+          "value": 29.77,
+          "date": "2026-12-22T00:47:33.116305Z"
+        },
+        "reasoning": {
+          "value": 45.88,
+          "date": "2026-12-22T00:47:33.585350Z"
+        },
+        "vision": {
+          "value": 31.3,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "display_name": "Gemini 3.8 Flash",
+      "creator": "google",
+      "creator_name": "Google",
+      "release_date": "2026-09-02",
       "open_weights": false,
       "scores": {
-        "frontend_development": {
-          "value": 17.63,
-          "date": "2026-12-22T00:17:29.643644Z"
+        "general": {
+          "value": 46.07,
+          "date": "2026-12-22T00:47:31.627506Z"
+        },
+        "multimodal": {
+          "value": 33.48,
+          "date": "2026-12-22T00:47:33.116305Z"
+        },
+        "reasoning": {
+          "value": 44.32,
+          "date": "2026-12-22T00:47:33.585350Z"
+        },
+        "vision": {
+          "value": 32.65,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -3586,70 +3643,20 @@
       "open_weights": true,
       "scores": {
         "general": {
-          "value": 45.79,
-          "date": "2026-12-22T00:17:29.992456Z"
+          "value": 45.33,
+          "date": "2026-12-22T00:47:31.627506Z"
         },
         "multimodal": {
-          "value": 34.35,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 34.25,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "reasoning": {
-          "value": 47.05,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 46.5,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
-          "value": 33.36,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "qwen3.8-flash",
-      "name": "Qwen3.8 Flash",
-      "display_name": "Qwen3.8 Flash",
-      "creator": "qwen",
-      "creator_name": "Alibaba Cloud / Qwen Team",
-      "release_date": "2026-08-26",
-      "open_weights": false,
-      "scores": {
-        "general": {
-          "value": 45.72,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "multimodal": {
-          "value": 34.33,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "reasoning": {
-          "value": 46.96,
-          "date": "2026-12-22T00:17:31.388953Z"
-        },
-        "vision": {
-          "value": 33.33,
-          "date": "2026-12-22T00:17:31.679727Z"
-        }
-      }
-    },
-    {
-      "id": "gemini-3.7-flash",
-      "name": "Gemini 3.7 Flash",
-      "display_name": "Gemini 3.7 Flash",
-      "creator": "google",
-      "creator_name": "Google",
-      "release_date": "2026-08-13",
-      "open_weights": false,
-      "scores": {
-        "general": {
-          "value": 44.87,
-          "date": "2026-12-22T00:17:29.992456Z"
-        },
-        "multimodal": {
-          "value": 32.15,
-          "date": "2026-12-22T00:17:31.207858Z"
-        },
-        "vision": {
-          "value": 31.24,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 33.14,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -3664,7 +3671,7 @@
       "scores": {
         "healthcare": {
           "value": 30.98,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         }
       }
     },
@@ -3679,42 +3686,7 @@
       "scores": {
         "healthcare": {
           "value": 30.69,
-          "date": "2026-12-22T00:17:30.312037Z"
-        }
-      }
-    },
-    {
-      "id": "kimi-k2-thinking-0905",
-      "name": "Kimi K2-Thinking-0905",
-      "display_name": "Kimi K2-Thinking-0905",
-      "creator": "moonshotai",
-      "creator_name": "Moonshot AI",
-      "release_date": "2025-09-05",
-      "reasoning_status": "Reasoning",
-      "open_weights": true,
-      "scores": {
-        "healthcare": {
-          "value": 27.77,
-          "date": "2026-12-22T00:17:30.312037Z"
-        },
-        "math": {
-          "value": 37.83,
-          "date": "2026-12-22T00:17:30.957440Z"
-        }
-      }
-    },
-    {
-      "id": "gpt-oss-120b",
-      "name": "GPT OSS 120B",
-      "display_name": "GPT OSS 120B",
-      "creator": "openai",
-      "creator_name": "OpenAI",
-      "release_date": "2025-08-05",
-      "open_weights": true,
-      "scores": {
-        "healthcare": {
-          "value": 27.62,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         }
       }
     },
@@ -3729,26 +3701,11 @@
       "scores": {
         "healthcare": {
           "value": 27.51,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
         },
         "legal": {
           "value": 26.11,
-          "date": "2026-12-22T00:17:30.652899Z"
-        }
-      }
-    },
-    {
-      "id": "gemini-3.1-flash-lite-preview",
-      "name": "Gemini 3.1 Flash-Lite",
-      "display_name": "Gemini 3.1 Flash-Lite",
-      "creator": "google",
-      "creator_name": "Google",
-      "release_date": "2026-03-03",
-      "open_weights": false,
-      "scores": {
-        "healthcare": {
-          "value": 27.33,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3763,7 +3720,57 @@
       "scores": {
         "healthcare": {
           "value": 27.23,
-          "date": "2026-12-22T00:17:30.312037Z"
+          "date": "2026-12-22T00:47:32.180899Z"
+        }
+      }
+    },
+    {
+      "id": "gemini-3.1-flash-lite-preview",
+      "name": "Gemini 3.1 Flash-Lite",
+      "display_name": "Gemini 3.1 Flash-Lite",
+      "creator": "google",
+      "creator_name": "Google",
+      "release_date": "2026-03-03",
+      "open_weights": false,
+      "scores": {
+        "healthcare": {
+          "value": 27.23,
+          "date": "2026-12-22T00:47:32.180899Z"
+        }
+      }
+    },
+    {
+      "id": "kimi-k2-thinking-0905",
+      "name": "Kimi K2-Thinking-0905",
+      "display_name": "Kimi K2-Thinking-0905",
+      "creator": "moonshotai",
+      "creator_name": "Moonshot AI",
+      "release_date": "2025-09-05",
+      "reasoning_status": "Reasoning",
+      "open_weights": true,
+      "scores": {
+        "healthcare": {
+          "value": 27.18,
+          "date": "2026-12-22T00:47:32.180899Z"
+        },
+        "math": {
+          "value": 37.82,
+          "date": "2026-12-22T00:47:32.861854Z"
+        }
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "name": "GPT OSS 120B",
+      "display_name": "GPT OSS 120B",
+      "creator": "openai",
+      "creator_name": "OpenAI",
+      "release_date": "2025-08-05",
+      "open_weights": true,
+      "scores": {
+        "healthcare": {
+          "value": 27.16,
+          "date": "2026-12-22T00:47:32.180899Z"
         }
       }
     },
@@ -3778,7 +3785,7 @@
       "scores": {
         "legal": {
           "value": 27.02,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3793,7 +3800,7 @@
       "scores": {
         "legal": {
           "value": 26.41,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3808,7 +3815,7 @@
       "scores": {
         "legal": {
           "value": 26.39,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3823,7 +3830,7 @@
       "scores": {
         "legal": {
           "value": 26.26,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3838,7 +3845,7 @@
       "scores": {
         "legal": {
           "value": 25.98,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3853,7 +3860,7 @@
       "scores": {
         "legal": {
           "value": 25.92,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3868,7 +3875,7 @@
       "scores": {
         "legal": {
           "value": 25.3,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3883,7 +3890,7 @@
       "scores": {
         "legal": {
           "value": 25.24,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3898,7 +3905,7 @@
       "scores": {
         "legal": {
           "value": 25.19,
-          "date": "2026-12-22T00:17:30.652899Z"
+          "date": "2026-12-22T00:47:32.427631Z"
         }
       }
     },
@@ -3912,7 +3919,7 @@
       "scores": {
         "math": {
           "value": 41.68,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -3926,12 +3933,12 @@
       "open_weights": true,
       "scores": {
         "math": {
-          "value": 41.21,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 41.22,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "vision": {
           "value": 29.45,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -3946,7 +3953,7 @@
       "scores": {
         "math": {
           "value": 38.55,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         }
       }
     },
@@ -3960,16 +3967,16 @@
       "open_weights": false,
       "scores": {
         "math": {
-          "value": 37.93,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "value": 37.92,
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "reasoning": {
-          "value": 44.75,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 44.52,
+          "date": "2026-12-22T00:47:33.585350Z"
         },
         "vision": {
           "value": 31.24,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -3984,11 +3991,11 @@
       "scores": {
         "math": {
           "value": 36.3,
-          "date": "2026-12-22T00:17:30.957440Z"
+          "date": "2026-12-22T00:47:32.861854Z"
         },
         "vision": {
-          "value": 29.25,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 29.27,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -4002,12 +4009,35 @@
       "open_weights": true,
       "scores": {
         "multimodal": {
-          "value": 35.62,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 35.31,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "vision": {
-          "value": 32.53,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 32.31,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "qwen3.8-flash",
+      "name": "Qwen3.8 Flash",
+      "display_name": "Qwen3.8 Flash",
+      "creator": "qwen",
+      "creator_name": "Alibaba Cloud / Qwen Team",
+      "release_date": "2026-08-26",
+      "open_weights": false,
+      "scores": {
+        "multimodal": {
+          "value": 34.23,
+          "date": "2026-12-22T00:47:33.116305Z"
+        },
+        "reasoning": {
+          "value": 46.4,
+          "date": "2026-12-22T00:47:33.585350Z"
+        },
+        "vision": {
+          "value": 33.1,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -4021,12 +4051,12 @@
       "open_weights": false,
       "scores": {
         "multimodal": {
-          "value": 33.27,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 33.25,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "vision": {
-          "value": 32.42,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 32.4,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -4040,12 +4070,31 @@
       "open_weights": true,
       "scores": {
         "multimodal": {
-          "value": 32.55,
-          "date": "2026-12-22T00:17:31.207858Z"
+          "value": 32.38,
+          "date": "2026-12-22T00:47:33.116305Z"
         },
         "vision": {
-          "value": 31.02,
-          "date": "2026-12-22T00:17:31.679727Z"
+          "value": 30.79,
+          "date": "2026-12-22T00:47:33.838038Z"
+        }
+      }
+    },
+    {
+      "id": "gemini-3.7-flash",
+      "name": "Gemini 3.7 Flash",
+      "display_name": "Gemini 3.7 Flash",
+      "creator": "google",
+      "creator_name": "Google",
+      "release_date": "2026-08-13",
+      "open_weights": false,
+      "scores": {
+        "multimodal": {
+          "value": 32.11,
+          "date": "2026-12-22T00:47:33.116305Z"
+        },
+        "vision": {
+          "value": 31.22,
+          "date": "2026-12-22T00:47:33.838038Z"
         }
       }
     },
@@ -4059,23 +4108,8 @@
       "open_weights": false,
       "scores": {
         "reasoning": {
-          "value": 45.41,
-          "date": "2026-12-22T00:17:31.388953Z"
-        }
-      }
-    },
-    {
-      "id": "grok-4.6",
-      "name": "Grok 4.6",
-      "display_name": "Grok 4.6",
-      "creator": "xai",
-      "creator_name": "xAI",
-      "release_date": "2026-08-12",
-      "open_weights": false,
-      "scores": {
-        "reasoning": {
-          "value": 44.31,
-          "date": "2026-12-22T00:17:31.388953Z"
+          "value": 44.96,
+          "date": "2026-12-22T00:47:33.585350Z"
         }
       }
     }
