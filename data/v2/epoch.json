@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-21T18:18:47.548072442+00:00",
+    "fetched_at": "2026-12-22T06:18:51.128158963+00:00",
     "verified": true
   },
   "metrics": [
@@ -60,7 +60,7 @@
       "label": "Chess Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-21",
       "description": "100 programmatically generated chess positions (in FEN) where the model must name the single best move as judged by Stockfish. Scored as accuracy (% of positions with the correct move); higher is better.",
       "short_label": "Chess"
     },
@@ -97,7 +97,7 @@
       "label": "Ebr Bench",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "frontiermath_erdos",
@@ -132,7 +132,7 @@
       "label": "Furniture Assembly",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-19"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "gpqa_diamond",
@@ -176,14 +176,14 @@
       "label": "Mystery Game Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-20"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "otis_mock_aime_2024_2025",
       "label": "OTIS Mock AIME",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-21",
       "description": "45 competition-style math problems from the 2024-2025 OTIS Mock AIME exams (integer answers 0-999), harder than MATH Level 5 but easier than FrontierMath. Scored as accuracy (% correct); higher is better.",
       "short_label": "OTIS AIME"
     },
@@ -229,7 +229,7 @@
       "label": "SimpleQA Verified",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-21",
       "description": "A cleaned 1,000-prompt factuality benchmark of short fact-seeking questions, measuring parametric knowledge and resistance to hallucination. Scored as accuracy (% answered correctly); higher is better.",
       "short_label": "SimpleQA"
     },
@@ -270,6 +270,68 @@
     }
   ],
   "models": [
+    {
+      "id": "claude-opus-5-6",
+      "name": "claude-opus-5-6_max",
+      "display_name": "claude-opus-5-6",
+      "creator": "anthropic",
+      "creator_name": "Anthropic",
+      "release_date": "2026-12-21",
+      "effort_level": "max",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.8,
+          "date": "2026-12-21"
+        },
+        "furniture_assembly": {
+          "value": 0.9416666666666667,
+          "date": "2026-12-21"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.98,
+          "date": "2026-12-21"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 1.0,
+          "date": "2026-12-21"
+        },
+        "simpleqa_verified": {
+          "value": 0.891,
+          "date": "2026-12-21"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6_max",
+      "display_name": "claude-sonnet-5-6",
+      "creator": "anthropic",
+      "creator_name": "Anthropic",
+      "release_date": "2026-12-21",
+      "effort_level": "max",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.57,
+          "date": "2026-12-21"
+        },
+        "furniture_assembly": {
+          "value": 0.875,
+          "date": "2026-12-21"
+        },
+        "mystery_game_puzzles": {
+          "value": 0.86,
+          "date": "2026-12-21"
+        },
+        "otis_mock_aime_2024_2025": {
+          "value": 1.0,
+          "date": "2026-12-21"
+        },
+        "simpleqa_verified": {
+          "value": 0.724,
+          "date": "2026-12-21"
+        }
+      }
+    },
     {
       "id": "gpt-ada",
       "name": "gpt-ada_max",
@@ -429,6 +491,10 @@
         "critpt_v2": {
           "value": 0.72,
           "date": "2026-12-17"
+        },
+        "ebr_bench": {
+          "value": 0.32380952380952377,
+          "date": "2026-12-21"
         },
         "frontiermath_tier_4_v2": {
           "value": 0.5609756097560976,
