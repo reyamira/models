@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-22T18:18:43.563728520+00:00",
+    "fetched_at": "2026-12-23T06:18:26.526413226+00:00",
     "verified": true
   },
   "metrics": [
@@ -12,7 +12,7 @@
       "label": "ARC-AGI",
       "kind": "percentage",
       "group": "Frontier",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-21",
       "description": "Abstract visual grid puzzles where the model must infer a transformation rule from a few input-output demonstrations and apply it to a novel case. Scored as accuracy (% of tasks solved); higher is better."
     },
     {
@@ -20,7 +20,7 @@
       "label": "ARC-AGI-2",
       "kind": "percentage",
       "group": "Frontier",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-21",
       "description": "A substantially harder successor to ARC-AGI: abstract grid puzzles stressing compositional and symbolic reasoning, two attempts per task (pass@2). Scored as accuracy (% of tasks solved); higher is better."
     },
     {
@@ -46,7 +46,7 @@
       "label": "Ale Bench",
       "kind": "elo",
       "group": "Academic",
-      "last_updated": "2026-12-11"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "blueprint_bench_2",
@@ -76,14 +76,14 @@
       "label": "Critpt V2",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-17"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "cursorbench",
       "label": "Cursorbench",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11"
+      "last_updated": "2026-12-21"
     },
     {
       "id": "dtbench",
@@ -220,7 +220,7 @@
       "label": "SimpleBench",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-21",
       "description": "Common-sense reasoning 'trick' questions about space, time, and social cues that are easy for people (84% human baseline) but hard for models. Scored as accuracy (% correct); higher is better.",
       "short_label": "SimpleBnch"
     },
@@ -272,15 +272,30 @@
   "models": [
     {
       "id": "claude-opus-5-6",
-      "name": "claude-opus-5-6_max",
+      "name": "claude-opus-5-6",
       "display_name": "claude-opus-5-6",
       "creator": "anthropic",
       "creator_name": "Anthropic",
       "release_date": "2026-12-21",
-      "effort_level": "max",
       "scores": {
+        "arc_agi": {
+          "value": 0.985,
+          "date": "2026-12-21"
+        },
+        "arc_agi_2": {
+          "value": 0.9541666666666667,
+          "date": "2026-12-21"
+        },
         "chess_puzzles": {
           "value": 0.8,
+          "date": "2026-12-21"
+        },
+        "critpt_v2": {
+          "value": 0.8485714285714291,
+          "date": "2026-12-21"
+        },
+        "cursorbench": {
+          "value": 0.639,
           "date": "2026-12-21"
         },
         "furniture_assembly": {
@@ -299,6 +314,10 @@
           "value": 67.3,
           "date": "2026-12-22"
         },
+        "simplebench": {
+          "value": 0.9309999999999999,
+          "date": "2026-12-21"
+        },
         "simpleqa_verified": {
           "value": 0.891,
           "date": "2026-12-21"
@@ -307,15 +326,34 @@
     },
     {
       "id": "claude-sonnet-5-6",
-      "name": "claude-sonnet-5-6_max",
+      "name": "claude-sonnet-5-6",
       "display_name": "claude-sonnet-5-6",
       "creator": "anthropic",
       "creator_name": "Anthropic",
       "release_date": "2026-12-21",
-      "effort_level": "max",
       "scores": {
+        "ale_bench": {
+          "value": 2598.9,
+          "date": "2026-12-21"
+        },
+        "arc_agi": {
+          "value": 0.975,
+          "date": "2026-12-21"
+        },
+        "arc_agi_2": {
+          "value": 0.9208333333333333,
+          "date": "2026-12-21"
+        },
         "chess_puzzles": {
           "value": 0.57,
+          "date": "2026-12-21"
+        },
+        "critpt_v2": {
+          "value": 0.8057142857142862,
+          "date": "2026-12-21"
+        },
+        "cursorbench": {
+          "value": 0.589,
           "date": "2026-12-21"
         },
         "furniture_assembly": {
@@ -328,6 +366,10 @@
         },
         "otis_mock_aime_2024_2025": {
           "value": 1.0,
+          "date": "2026-12-21"
+        },
+        "simplebench": {
+          "value": 0.8890000000000001,
           "date": "2026-12-21"
         },
         "simpleqa_verified": {
@@ -415,6 +457,10 @@
           "value": 0.4,
           "date": "2026-12-20"
         },
+        "critpt_v2": {
+          "value": 0.62,
+          "date": "2026-12-18"
+        },
         "frontiermath_tier_4_v2": {
           "value": 0.4878048780487805,
           "date": "2026-12-19"
@@ -485,16 +531,19 @@
     },
     {
       "id": "gemini-helium",
-      "name": "gemini-helium_xhigh",
+      "name": "gemini-helium",
       "display_name": "gemini-helium",
       "creator": "google-deepmind",
       "creator_name": "Google DeepMind",
       "release_date": "2026-12-18",
-      "effort_level": "xhigh",
       "scores": {
         "chess_puzzles": {
           "value": 0.76,
           "date": "2026-12-21"
+        },
+        "critpt_v2": {
+          "value": 0.7914285714285711,
+          "date": "2026-12-18"
         },
         "ebr_bench": {
           "value": 0.6095238095238095,
@@ -825,6 +874,10 @@
         },
         "critpt_v2": {
           "value": 0.617142857142857,
+          "date": "2026-12-01"
+        },
+        "cursorbench": {
+          "value": 0.466,
           "date": "2026-12-01"
         },
         "frontiermath_tier_4_v2": {
