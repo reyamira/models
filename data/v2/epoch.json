@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-23T18:18:40.789047288+00:00",
+    "fetched_at": "2026-12-24T06:18:31.834213133+00:00",
     "verified": true
   },
   "metrics": [
@@ -10395,6 +10395,24 @@
       }
     },
     {
+      "id": "ministral-3b-2512",
+      "name": "ministral-3b-2512",
+      "display_name": "ministral-3b-2512",
+      "creator": "mistral-ai",
+      "creator_name": "Mistral AI",
+      "release_date": "2025-12-02",
+      "scores": {
+        "dtbench": {
+          "value": 0.5173,
+          "date": "2025-12-02"
+        },
+        "lmca": {
+          "value": 5.48,
+          "date": "2025-12-02"
+        }
+      }
+    },
+    {
       "id": "mistral-large-2512",
       "name": "mistral-large-2512",
       "display_name": "mistral-large-2512",
@@ -10468,17 +10486,9 @@
       "creator_name": "DeepSeek",
       "release_date": "2025-12-01",
       "scores": {
-        "dtbench": {
-          "value": 0.6267,
-          "date": "2025-12-01"
-        },
         "gpqa_diamond": {
           "value": 0.7121212121212122,
           "date": "2026-07-16"
-        },
-        "lmca": {
-          "value": 15.24,
-          "date": "2025-12-01"
         },
         "otis_mock_aime_2024_2025": {
           "value": 0.4888888888888889,
@@ -14110,9 +14120,17 @@
           "value": 0.0,
           "date": "2024-12-26"
         },
+        "dtbench": {
+          "value": 0.6267,
+          "date": "2024-12-26"
+        },
         "gpqa_diamond": {
           "value": 0.5653409090909091,
           "date": "2025-01-27"
+        },
+        "lmca": {
+          "value": 15.24,
+          "date": "2024-12-26"
         },
         "otis_mock_aime_2024_2025": {
           "value": 0.15833333333333333,
@@ -14468,17 +14486,9 @@
       "creator_name": "Mistral AI",
       "release_date": "2024-10-16",
       "scores": {
-        "dtbench": {
-          "value": 0.5173,
-          "date": "2024-10-16"
-        },
         "gpqa_diamond": {
           "value": 0.25252525252525254,
           "date": "2025-01-27"
-        },
-        "lmca": {
-          "value": 5.48,
-          "date": "2024-10-16"
         }
       }
     },
@@ -15336,6 +15346,10 @@
       "creator_name": "OpenAI",
       "release_date": "2024-04-09",
       "scores": {
+        "dtbench": {
+          "value": 0.616,
+          "date": "2024-04-09"
+        },
         "frontiermath_tiers_1_3_v2": {
           "value": 0.007017543859649123,
           "date": "2026-08-27"
@@ -15343,6 +15357,10 @@
         "gpqa_diamond": {
           "value": 0.4659090909090909,
           "date": "2025-02-27"
+        },
+        "lmca": {
+          "value": 9.78,
+          "date": "2024-04-09"
         },
         "otis_mock_aime_2024_2025": {
           "value": 0.06666666666666667,
@@ -15526,10 +15544,6 @@
       "creator_name": "OpenAI",
       "release_date": "2024-01-25",
       "scores": {
-        "dtbench": {
-          "value": 0.4853,
-          "date": "2024-01-25"
-        },
         "frontiermath_tiers_1_3_v2": {
           "value": 0.0,
           "date": "2026-08-27"
@@ -15537,10 +15551,6 @@
         "gpqa_diamond": {
           "value": 0.27178030303030304,
           "date": "2025-01-27"
-        },
-        "lmca": {
-          "value": 9.65,
-          "date": "2024-01-25"
         },
         "mystery_game_puzzles": {
           "value": 0.03,
@@ -15696,9 +15706,17 @@
       "creator_name": "OpenAI",
       "release_date": "2023-11-06",
       "scores": {
+        "dtbench": {
+          "value": 0.4853,
+          "date": "2023-11-06"
+        },
         "gpqa_diamond": {
           "value": 0.2803030303030303,
           "date": "2025-01-27"
+        },
+        "lmca": {
+          "value": 9.65,
+          "date": "2023-11-06"
         }
       }
     },
@@ -15713,24 +15731,6 @@
         "gpqa_diamond": {
           "value": 0.4236111111111111,
           "date": "2025-01-27"
-        }
-      }
-    },
-    {
-      "id": "gpt-4-turbo",
-      "name": "gpt-4-turbo",
-      "display_name": "gpt-4-turbo",
-      "creator": "openai",
-      "creator_name": "OpenAI",
-      "release_date": "2023-11-06",
-      "scores": {
-        "dtbench": {
-          "value": 0.616,
-          "date": "2023-11-06"
-        },
-        "lmca": {
-          "value": 9.78,
-          "date": "2023-11-06"
         }
       }
     },
