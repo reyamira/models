@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-29T06:18:52.796631082+00:00",
+    "fetched_at": "2026-12-29T18:18:07.186824673+00:00",
     "verified": true
   },
   "metrics": [
@@ -42,6 +42,13 @@
       "short_label": "PTBench"
     },
     {
+      "id": "aa_omniscience",
+      "label": "Aa Omniscience",
+      "kind": "percentage",
+      "group": "Academic",
+      "last_updated": "2026-12-21"
+    },
+    {
       "id": "ale_bench",
       "label": "Ale Bench",
       "kind": "elo",
@@ -60,7 +67,7 @@
       "label": "Chess Puzzles",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-29",
       "description": "100 programmatically generated chess positions (in FEN) where the model must name the single best move as judged by Stockfish. Scored as accuracy (% of positions with the correct move); higher is better.",
       "short_label": "Chess"
     },
@@ -139,7 +146,7 @@
       "label": "GPQA Diamond",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-29",
       "description": "198 'Google-proof' graduate-level biology, chemistry, and physics questions that stump non-experts even with web access. Scored as accuracy (% correct); higher is better.",
       "short_label": "GPQA"
     },
@@ -229,7 +236,7 @@
       "label": "SimpleQA Verified",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-29",
       "description": "A cleaned 1,000-prompt factuality benchmark of short fact-seeking questions, measuring parametric knowledge and resistance to hallucination. Scored as accuracy (% answered correctly); higher is better.",
       "short_label": "SimpleQA"
     },
@@ -238,7 +245,7 @@
       "label": "Spireclimb",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-23"
+      "last_updated": "2026-12-28"
     },
     {
       "id": "spireclimb_sts1_a20_heart",
@@ -252,7 +259,7 @@
       "label": "Spireclimb Sts2 A10",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-21"
+      "last_updated": "2026-12-28"
     },
     {
       "id": "vending_bench_2",
@@ -271,6 +278,29 @@
   ],
   "models": [
     {
+      "id": "kimi-k3.2-flash",
+      "name": "kimi-k3.2-flash_max",
+      "display_name": "kimi-k3.2-flash",
+      "creator": "moonshot",
+      "creator_name": "Moonshot",
+      "release_date": "2026-12-22",
+      "effort_level": "max",
+      "scores": {
+        "chess_puzzles": {
+          "value": 0.45,
+          "date": "2026-12-29"
+        },
+        "gpqa_diamond": {
+          "value": 0.9210858585858586,
+          "date": "2026-12-29"
+        },
+        "simpleqa_verified": {
+          "value": 0.348,
+          "date": "2026-12-29"
+        }
+      }
+    },
+    {
       "id": "claude-opus-5-6",
       "name": "claude-opus-5-6",
       "display_name": "claude-opus-5-6",
@@ -278,6 +308,10 @@
       "creator_name": "Anthropic",
       "release_date": "2026-12-21",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.762,
+          "date": "2026-12-21"
+        },
         "arc_agi": {
           "value": 0.985,
           "date": "2026-12-21"
@@ -340,6 +374,10 @@
       "creator_name": "Anthropic",
       "release_date": "2026-12-21",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.716,
+          "date": "2026-12-21"
+        },
         "ale_bench": {
           "value": 2598.9,
           "date": "2026-12-21"
@@ -388,9 +426,17 @@
           "value": 0.724,
           "date": "2026-12-21"
         },
+        "spireclimb": {
+          "value": 0.13,
+          "date": "2026-12-28"
+        },
         "spireclimb_sts1_a20_heart": {
           "value": 0.1,
           "date": "2026-12-23"
+        },
+        "spireclimb_sts2_a10": {
+          "value": 0.16,
+          "date": "2026-12-28"
         }
       }
     },
@@ -469,6 +515,10 @@
       "creator_name": "Meta AI",
       "release_date": "2026-12-18",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.209,
+          "date": "2026-12-18"
+        },
         "chess_puzzles": {
           "value": 0.4,
           "date": "2026-12-20"
@@ -553,6 +603,10 @@
       "creator_name": "Google DeepMind",
       "release_date": "2026-12-18",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.5593330000000001,
+          "date": "2026-12-18"
+        },
         "chess_puzzles": {
           "value": 0.76,
           "date": "2026-12-21"
@@ -608,6 +662,10 @@
       "release_date": "2026-12-17",
       "effort_level": "max",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.367333,
+          "date": "2026-12-17"
+        },
         "critpt_v2": {
           "value": 0.72,
           "date": "2026-12-17"
@@ -651,6 +709,10 @@
       "release_date": "2026-12-17",
       "effort_level": "max",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.19666699999999998,
+          "date": "2026-12-17"
+        },
         "critpt_v2": {
           "value": 0.628571428571429,
           "date": "2026-12-17"
@@ -689,6 +751,10 @@
       "creator_name": "DeepSeek",
       "release_date": "2026-12-14",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.387667,
+          "date": "2026-12-14"
+        },
         "ale_bench": {
           "value": 1966.38,
           "date": "2026-12-14"
@@ -727,6 +793,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-12-11",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.653667,
+          "date": "2026-12-11"
+        },
         "ale_bench": {
           "value": 3372.47,
           "date": "2026-12-11"
@@ -827,13 +897,16 @@
     },
     {
       "id": "muse-ember-1.1",
-      "name": "muse-ember-1.1_max",
+      "name": "muse-ember-1.1",
       "display_name": "muse-ember-1.1",
       "creator": "meta-ai",
       "creator_name": "Meta AI",
       "release_date": "2026-12-08",
-      "effort_level": "max",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.249667,
+          "date": "2026-12-08"
+        },
         "chess_puzzles": {
           "value": 0.47,
           "date": "2026-12-10"
@@ -880,6 +953,10 @@
       "creator_name": "Alibaba",
       "release_date": "2026-12-04",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.192667,
+          "date": "2026-12-04"
+        },
         "chess_puzzles": {
           "value": 0.2,
           "date": "2026-12-08"
@@ -926,6 +1003,10 @@
       "creator_name": "Amazon",
       "release_date": "2026-12-01",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.34,
+          "date": "2026-12-01"
+        },
         "apex_agents": {
           "value": 0.5720000000000001,
           "date": "2026-12-01"
@@ -984,6 +1065,10 @@
       "creator_name": "Z.ai (Zhipu AI)",
       "release_date": "2026-11-23",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.35100000000000003,
+          "date": "2026-11-23"
+        },
         "apex_agents": {
           "value": 0.62,
           "date": "2026-11-23"
@@ -1042,6 +1127,10 @@
       "creator_name": "Thinking Machines",
       "release_date": "2026-11-20",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.20533300000000002,
+          "date": "2026-11-20"
+        },
         "apex_agents": {
           "value": 0.509,
           "date": "2026-11-20"
@@ -1100,6 +1189,10 @@
       "creator_name": "Google DeepMind",
       "release_date": "2026-11-18",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.6046670000000001,
+          "date": "2026-11-18"
+        },
         "ale_bench": {
           "value": 2571.62,
           "date": "2026-11-18"
@@ -1226,6 +1319,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-11-17",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.685667,
+          "date": "2026-11-17"
+        },
         "ale_bench": {
           "value": 3017.12,
           "date": "2026-11-17"
@@ -1354,6 +1451,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-11-17",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.616333,
+          "date": "2026-11-17"
+        },
         "ale_bench": {
           "value": 3036.03,
           "date": "2026-11-17"
@@ -1464,6 +1565,10 @@
       "creator_name": "Alibaba",
       "release_date": "2026-11-16",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.43700000000000006,
+          "date": "2026-11-16"
+        },
         "ale_bench": {
           "value": 1830.97,
           "date": "2026-11-16"
@@ -1546,6 +1651,10 @@
       "creator_name": "Google DeepMind",
       "release_date": "2026-11-12",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.5046670000000001,
+          "date": "2026-11-12"
+        },
         "ale_bench": {
           "value": 1825.67,
           "date": "2026-11-12"
@@ -1668,6 +1777,10 @@
       "creator_name": "Google DeepMind",
       "release_date": "2026-11-10",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.582667,
+          "date": "2026-11-10"
+        },
         "ale_bench": {
           "value": 2374.7,
           "date": "2026-11-10"
@@ -1802,6 +1915,10 @@
       "creator_name": "Anthropic",
       "release_date": "2026-11-09",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.7913330000000001,
+          "date": "2026-11-09"
+        },
         "ale_bench": {
           "value": 2509.8,
           "date": "2026-11-09"
@@ -1967,6 +2084,10 @@
       "creator_name": "Meta AI",
       "release_date": "2026-11-09",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.21366700000000002,
+          "date": "2026-11-09"
+        },
         "apex_agents": {
           "value": 0.643,
           "date": "2026-11-09"
@@ -2037,6 +2158,10 @@
       "creator_name": "Thinking Machines",
       "release_date": "2026-11-05",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.337667,
+          "date": "2026-11-05"
+        },
         "apex_agents": {
           "value": 0.46799999999999997,
           "date": "2026-11-05"
@@ -2153,6 +2278,10 @@
       "creator_name": "Mistral AI",
       "release_date": "2026-10-29",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.26,
+          "date": "2026-10-29"
+        },
         "chess_puzzles": {
           "value": 0.29,
           "date": "2026-11-02"
@@ -2199,6 +2328,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-10-26",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.48033299999999995,
+          "date": "2026-10-26"
+        },
         "ale_bench": {
           "value": 2608.82,
           "date": "2026-10-26"
@@ -2309,6 +2442,10 @@
       "creator_name": "Moonshot",
       "release_date": "2026-10-23",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.489333,
+          "date": "2026-10-23"
+        },
         "ale_bench": {
           "value": 1932.75,
           "date": "2026-10-23"
@@ -2478,6 +2615,10 @@
       "creator_name": "DeepSeek",
       "release_date": "2026-10-17",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.396,
+          "date": "2026-10-17"
+        },
         "ale_bench": {
           "value": 1622.0,
           "date": "2026-10-17"
@@ -2556,6 +2697,10 @@
       "creator_name": "Meta AI",
       "release_date": "2026-10-15",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.42033299999999996,
+          "date": "2026-10-15"
+        },
         "ale_bench": {
           "value": 1590.12,
           "date": "2026-10-15"
@@ -2618,6 +2763,10 @@
       "creator_name": "Google DeepMind",
       "release_date": "2026-10-13",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.489667,
+          "date": "2026-10-13"
+        },
         "ale_bench": {
           "value": 2100.1,
           "date": "2026-10-13"
@@ -2764,6 +2913,10 @@
       "creator_name": "Meta AI",
       "release_date": "2026-10-12",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.38200000000000006,
+          "date": "2026-10-12"
+        },
         "apex_agents": {
           "value": 0.6609999999999999,
           "date": "2026-10-12"
@@ -2858,6 +3011,10 @@
       "creator_name": "Anthropic",
       "release_date": "2026-10-07",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.346667,
+          "date": "2026-10-07"
+        },
         "ale_bench": {
           "value": 1587.0,
           "date": "2026-10-07"
@@ -2980,6 +3137,10 @@
       "creator_name": "Mistral AI",
       "release_date": "2026-10-06",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.239333,
+          "date": "2026-10-06"
+        },
         "ale_bench": {
           "value": 1213.15,
           "date": "2026-10-06"
@@ -3062,6 +3223,10 @@
       "creator_name": "Reflection",
       "release_date": "2026-10-05",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.307333,
+          "date": "2026-10-05"
+        },
         "ale_bench": {
           "value": 1097.53,
           "date": "2026-10-05"
@@ -3104,6 +3269,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-09-29",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.618333,
+          "date": "2026-09-29"
+        },
         "ale_bench": {
           "value": 2743.75,
           "date": "2026-09-29"
@@ -3242,6 +3411,10 @@
       "creator_name": "Anthropic",
       "release_date": "2026-09-28",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.514667,
+          "date": "2026-09-28"
+        },
         "ale_bench": {
           "value": 1819.12,
           "date": "2026-09-28"
@@ -3376,6 +3549,10 @@
       "creator_name": "Anthropic",
       "release_date": "2026-09-22",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.6553329999999999,
+          "date": "2026-09-22"
+        },
         "ale_bench": {
           "value": 2147.38,
           "date": "2026-09-22"
@@ -3541,6 +3718,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-09-22",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.396333,
+          "date": "2026-09-22"
+        },
         "ale_bench": {
           "value": 1576.92,
           "date": "2026-09-22"
@@ -3651,6 +3832,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-09-22",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.511333,
+          "date": "2026-09-22"
+        },
         "ale_bench": {
           "value": 2462.0,
           "date": "2026-09-22"
@@ -3781,6 +3966,10 @@
       "creator_name": "xAI",
       "release_date": "2026-09-21",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.457333,
+          "date": "2026-09-21"
+        },
         "ale_bench": {
           "value": 1545.85,
           "date": "2026-09-21"
@@ -3899,6 +4088,10 @@
       "creator_name": "Xiaomi Corp",
       "release_date": "2026-09-21",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.272,
+          "date": "2026-09-21"
+        },
         "ale_bench": {
           "value": 1244.2,
           "date": "2026-09-21"
@@ -3929,6 +4122,10 @@
       "creator_name": "Xiaomi Corp",
       "release_date": "2026-09-21",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.348,
+          "date": "2026-09-21"
+        },
         "ale_bench": {
           "value": 1158.1,
           "date": "2026-09-21"
@@ -3963,6 +4160,10 @@
       "creator_name": "StepFun",
       "release_date": "2026-09-18",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.363667,
+          "date": "2026-09-18"
+        },
         "critpt": {
           "value": 0.20857142857142902,
           "date": "2026-09-18"
@@ -4113,6 +4314,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-09-03",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.615667,
+          "date": "2026-09-03"
+        },
         "ale_bench": {
           "value": 2951.32,
           "date": "2026-09-03"
@@ -4277,6 +4482,10 @@
       "creator_name": "Google DeepMind",
       "release_date": "2026-09-02",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.505333,
+          "date": "2026-09-02"
+        },
         "ale_bench": {
           "value": 1269.72,
           "date": "2026-09-02"
@@ -4391,6 +4600,10 @@
       "creator_name": "Meta AI",
       "release_date": "2026-09-02",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.38,
+          "date": "2026-09-02"
+        },
         "ale_bench": {
           "value": 1688.35,
           "date": "2026-09-02"
@@ -4477,6 +4690,10 @@
       "creator_name": "Anthropic",
       "release_date": "2026-09-01",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.684,
+          "date": "2026-09-01"
+        },
         "ale_bench": {
           "value": 2143.2,
           "date": "2026-09-01"
@@ -4611,6 +4828,10 @@
       "creator_name": "Alibaba",
       "release_date": "2026-09-01",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.295333,
+          "date": "2026-09-01"
+        },
         "ale_bench": {
           "value": 1679.12,
           "date": "2026-09-01"
@@ -4687,6 +4908,10 @@
       "creator_name": "Z.ai (Zhipu AI)",
       "release_date": "2026-08-20",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.282,
+          "date": "2026-08-20"
+        },
         "ale_bench": {
           "value": 303.55,
           "date": "2026-08-20"
@@ -4761,6 +4986,10 @@
       "creator_name": "Z.ai (Zhipu AI)",
       "release_date": "2026-08-14",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.32333300000000004,
+          "date": "2026-08-14"
+        },
         "ale_bench": {
           "value": 1317.4,
           "date": "2026-08-14"
@@ -4847,6 +5076,10 @@
       "creator_name": "Alibaba",
       "release_date": "2026-08-14",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.18300000000000002,
+          "date": "2026-08-14"
+        },
         "apex_agents": {
           "value": 0.47500000000000003,
           "date": "2026-08-14"
@@ -4925,6 +5158,10 @@
       "creator_name": "DeepSeek",
       "release_date": "2026-08-13",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.452,
+          "date": "2026-08-13"
+        },
         "ale_bench": {
           "value": 1403.15,
           "date": "2026-08-13"
@@ -5105,6 +5342,10 @@
       "creator_name": "xAI",
       "release_date": "2026-08-12",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.462333,
+          "date": "2026-08-12"
+        },
         "ale_bench": {
           "value": 1508.08,
           "date": "2026-08-12"
@@ -5220,6 +5461,10 @@
       "release_date": "2026-08-10",
       "effort_level": "high",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.279667,
+          "date": "2026-08-10"
+        },
         "critpt": {
           "value": 0.0257142857142857,
           "date": "2026-08-10"
@@ -5470,6 +5715,10 @@
       "creator_name": "Anthropic",
       "release_date": "2026-07-24",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.6086670000000001,
+          "date": "2026-07-24"
+        },
         "ale_bench": {
           "value": 2164.57,
           "date": "2026-07-24"
@@ -5592,6 +5841,10 @@
       "creator_name": "Google DeepMind",
       "release_date": "2026-07-21",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.265,
+          "date": "2026-07-21"
+        },
         "ale_bench": {
           "value": 765.27,
           "date": "2026-07-21"
@@ -5752,6 +6005,10 @@
       "creator_name": "Moonshot",
       "release_date": "2026-07-16",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.424,
+          "date": "2026-07-16"
+        },
         "ale_bench": {
           "value": 1524.47,
           "date": "2026-07-16"
@@ -5881,6 +6138,10 @@
       "creator_name": "Thinking Machines",
       "release_date": "2026-07-15",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.39299999999999996,
+          "date": "2026-07-15"
+        },
         "ale_bench": {
           "value": 946.0,
           "date": "2026-07-15"
@@ -5967,6 +6228,10 @@
       "creator_name": "Thinking Machines",
       "release_date": "2026-07-15",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.318,
+          "date": "2026-07-15"
+        },
         "arc_agi": {
           "value": 0.84,
           "date": "2026-07-15"
@@ -6025,6 +6290,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-07-09",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.391333,
+          "date": "2026-07-09"
+        },
         "ale_bench": {
           "value": 1667.4,
           "date": "2026-07-09"
@@ -6311,6 +6580,10 @@
       "creator_name": "OpenAI",
       "release_date": "2026-07-09",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.423,
+          "date": "2026-07-09"
+        },
         "ale_bench": {
           "value": 1951.42,
           "date": "2026-07-09"
@@ -6697,6 +6970,10 @@
       "creator_name": "Z.ai (Zhipu AI)",
       "release_date": "2026-06-16",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.21066700000000002,
+          "date": "2026-06-16"
+        },
         "ale_bench": {
           "value": 1046.95,
           "date": "2026-06-16"
@@ -7032,6 +7309,10 @@
       "creator_name": "Nvidia",
       "release_date": "2026-06-04",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.212333,
+          "date": "2026-06-04"
+        },
         "apex_agents": {
           "value": 0.227,
           "date": "2026-06-04"
@@ -7128,6 +7409,10 @@
       "creator_name": "MiniMax",
       "release_date": "2026-06-01",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.44866700000000004,
+          "date": "2026-06-01"
+        },
         "ale_bench": {
           "value": 640.02,
           "date": "2026-06-01"
@@ -7356,6 +7641,10 @@
       "creator_name": "Cohere",
       "release_date": "2026-05-20",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.098333,
+          "date": "2026-05-20"
+        },
         "critpt": {
           "value": 0.00285714285714286,
           "date": "2026-05-20"
@@ -7550,6 +7839,10 @@
       "creator_name": "Ant Group",
       "release_date": "2026-05-14",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.263,
+          "date": "2026-05-14"
+        },
         "ale_bench": {
           "value": 432.57,
           "date": "2026-05-14"
@@ -7693,6 +7986,10 @@
       "creator_name": "Mistral AI",
       "release_date": "2026-04-28",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.230333,
+          "date": "2026-04-28"
+        },
         "ale_bench": {
           "value": 763.98,
           "date": "2026-04-28"
@@ -8569,6 +8866,10 @@
       "creator_name": "Google DeepMind",
       "release_date": "2026-04-02",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.184,
+          "date": "2026-04-02"
+        },
         "ale_bench": {
           "value": 927.17,
           "date": "2026-04-02"
@@ -8660,6 +8961,10 @@
       "creator_name": "Google DeepMind",
       "release_date": "2026-04-02",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.19933299999999998,
+          "date": "2026-04-02"
+        },
         "ale_bench": {
           "value": 925.5,
           "date": "2026-04-02"
@@ -9144,6 +9449,10 @@
       "creator_name": "Google",
       "release_date": "2026-03-03",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.317,
+          "date": "2026-03-03"
+        },
         "ale_bench": {
           "value": 797.73,
           "date": "2026-03-03"
@@ -10095,6 +10404,10 @@
       "creator_name": "Upstage",
       "release_date": "2026-01-27",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.17533300000000002,
+          "date": "2026-01-27"
+        },
         "critpt": {
           "value": 0.0,
           "date": "2026-01-27"
@@ -11014,6 +11327,10 @@
       "creator_name": "Anthropic",
       "release_date": "2025-10-15",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.17533300000000002,
+          "date": "2025-10-15"
+        },
         "ale_bench": {
           "value": 653.48,
           "date": "2025-10-15"
@@ -11954,6 +12271,10 @@
       "creator_name": "OpenAI",
       "release_date": "2025-08-05",
       "scores": {
+        "aa_omniscience": {
+          "value": 0.216667,
+          "date": "2025-08-05"
+        },
         "critpt": {
           "value": 0.0114285714285714,
           "date": "2025-08-05"
