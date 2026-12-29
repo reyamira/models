@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-28T18:19:11.953029424+00:00",
+    "fetched_at": "2026-12-29T06:18:52.796631082+00:00",
     "verified": true
   },
   "metrics": [
@@ -28,7 +28,7 @@
       "label": "APEX Agents",
       "kind": "percentage",
       "group": "Agentic",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-14",
       "description": "Professional deliverables across investment banking, consulting, law, and primary care that would take practitioners hours, graded against pass/fail rubric criteria. Scored as % of rubric criteria satisfied; higher is better.",
       "short_label": "APEX"
     },
@@ -90,7 +90,7 @@
       "label": "Dtbench",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-11-18"
+      "last_updated": "2026-12-18"
     },
     {
       "id": "ebr_bench",
@@ -155,7 +155,7 @@
       "label": "Lmca",
       "kind": "index",
       "group": "Academic",
-      "last_updated": "2026-11-18"
+      "last_updated": "2026-12-18"
     },
     {
       "id": "mazebench",
@@ -561,6 +561,10 @@
           "value": 0.7914285714285711,
           "date": "2026-12-18"
         },
+        "dtbench": {
+          "value": 0.9840000000000001,
+          "date": "2026-12-18"
+        },
         "ebr_bench": {
           "value": 0.6095238095238095,
           "date": "2026-12-21"
@@ -580,6 +584,10 @@
         "gpqa_diamond": {
           "value": 0.9362373737373737,
           "date": "2026-12-21"
+        },
+        "lmca": {
+          "value": 63.13,
+          "date": "2026-12-18"
         },
         "otis_mock_aime_2024_2025": {
           "value": 1.0,
@@ -674,6 +682,44 @@
       }
     },
     {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "deepseek-v4.1-flash-1214",
+      "display_name": "deepseek-v4.1-flash-1214",
+      "creator": "deepseek",
+      "creator_name": "DeepSeek",
+      "release_date": "2026-12-14",
+      "scores": {
+        "ale_bench": {
+          "value": 1966.38,
+          "date": "2026-12-14"
+        },
+        "apex_agents": {
+          "value": 0.74,
+          "date": "2026-12-14"
+        },
+        "arc_agi": {
+          "value": 0.9550000000000001,
+          "date": "2026-12-14"
+        },
+        "arc_agi_2": {
+          "value": 0.8083333333333333,
+          "date": "2026-12-14"
+        },
+        "critpt_v2": {
+          "value": 0.662857142857143,
+          "date": "2026-12-14"
+        },
+        "dtbench": {
+          "value": 0.9333,
+          "date": "2026-12-14"
+        },
+        "lmca": {
+          "value": 50.15,
+          "date": "2026-12-14"
+        }
+      }
+    },
+    {
       "id": "gpt-6.3-astra",
       "name": "gpt-6.3-astra",
       "display_name": "gpt-6.3-astra",
@@ -713,6 +759,10 @@
           "value": 0.677,
           "date": "2026-12-11"
         },
+        "dtbench": {
+          "value": 0.9813,
+          "date": "2026-12-11"
+        },
         "ebr_bench": {
           "value": 1.0,
           "date": "2026-12-11"
@@ -735,6 +785,10 @@
         },
         "gpqa_diamond": {
           "value": 0.9652777777777778,
+          "date": "2026-12-11"
+        },
+        "lmca": {
+          "value": 64.89,
           "date": "2026-12-11"
         },
         "mystery_game_puzzles": {
