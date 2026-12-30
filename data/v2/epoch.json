@@ -3,7 +3,7 @@
     "id": "epoch",
     "name": "Epoch AI",
     "url": "https://epoch.ai/benchmarks",
-    "fetched_at": "2026-12-30T06:18:15.726022928+00:00",
+    "fetched_at": "2026-12-30T18:18:36.797330112+00:00",
     "verified": true
   },
   "metrics": [
@@ -245,7 +245,7 @@
       "label": "Spireclimb",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-28"
+      "last_updated": "2026-12-29"
     },
     {
       "id": "spireclimb_sts1_a20_heart",
@@ -259,7 +259,7 @@
       "label": "Spireclimb Sts2 A10",
       "kind": "percentage",
       "group": "Academic",
-      "last_updated": "2026-12-28"
+      "last_updated": "2026-12-29"
     },
     {
       "id": "vending_bench_2",
@@ -360,9 +360,17 @@
           "value": 0.891,
           "date": "2026-12-21"
         },
+        "spireclimb": {
+          "value": 0.32833333333333337,
+          "date": "2026-12-29"
+        },
         "spireclimb_sts1_a20_heart": {
           "value": 0.2833333333333333,
           "date": "2026-12-23"
+        },
+        "spireclimb_sts2_a10": {
+          "value": 0.37333333333333335,
+          "date": "2026-12-29"
         }
       }
     },
@@ -2040,16 +2048,16 @@
           "date": "2026-11-06"
         },
         "spireclimb": {
-          "value": 0.16166666666666668,
-          "date": "2026-12-23"
+          "value": 0.175,
+          "date": "2026-12-29"
         },
         "spireclimb_sts1_a20_heart": {
           "value": 0.15,
           "date": "2026-12-23"
         },
         "spireclimb_sts2_a10": {
-          "value": 0.17333333333333334,
-          "date": "2026-11-06"
+          "value": 0.2,
+          "date": "2026-12-29"
         },
         "vending_bench_2": {
           "value": 9628.479999999998,
