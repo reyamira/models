@@ -1,6 +1,7 @@
 mod agents;
 mod api;
 mod benchmarks;
+mod cache;
 mod cli;
 mod config;
 mod data;
@@ -51,6 +52,15 @@ use clap_complete::Shell;
   models link                         Create `agents`, `benchmarks`, and `mstatus` symlinks
 ")]
 struct Cli {
+    /// Serve the models.dev catalog from the local cache only (no network)
+    #[arg(long, global = true)]
+    offline: bool,
+    /// Force a network refresh of the models.dev catalog (ignore cache TTL)
+    #[arg(long, global = true)]
+    refresh: bool,
+    /// Suppress catalog cache warnings on stderr
+    #[arg(long, global = true)]
+    quiet: bool,
     #[command(subcommand)]
     command: Option<Commands>,
 }
@@ -195,6 +205,10 @@ fn main() -> Result<()> {
     }
 
     let cli = Cli::parse();
+    cache::set_flag_mode(cli.offline, cli.refresh);
+    if cli.quiet {
+        cache::set_quiet(true);
+    }
 
     match cli.command {
         Some(Commands::List { provider, json }) => cli::list::models(provider, json)?,
