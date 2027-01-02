@@ -1039,6 +1039,9 @@ fn run_app(
                     // loop is never blocked. Result arrives via `ProvidersRefreshed`.
                     let models_refresh_tx = runtime.models_refresh_tx.clone();
                     tokio::spawn(async move {
+                        // In-app refresh ignores the cache TTL: force a
+                        // conditional request (304 when unchanged).
+                        crate::cache::set_force_refresh();
                         let result =
                             tokio::task::spawn_blocking(|| crate::api::fetch_providers().ok())
                                 .await

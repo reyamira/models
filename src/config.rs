@@ -145,18 +145,26 @@ impl Default for AgentsConfig {
 pub struct CacheConfig {
     #[serde(default = "default_github_ttl")]
     pub github_ttl_seconds: u64,
+    /// TTL for the models.dev catalog cache (issue #63). Default: 24h.
+    #[serde(default = "default_catalog_ttl")]
+    pub catalog_ttl_seconds: u64,
 }
 
 impl Default for CacheConfig {
     fn default() -> Self {
         Self {
             github_ttl_seconds: default_github_ttl(),
+            catalog_ttl_seconds: default_catalog_ttl(),
         }
     }
 }
 
 fn default_github_ttl() -> u64 {
     3600
+}
+
+fn default_catalog_ttl() -> u64 {
+    86400
 }
 
 /// Default: all status providers tracked.
