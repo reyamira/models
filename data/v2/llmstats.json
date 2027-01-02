@@ -3,7 +3,7 @@
     "id": "llmstats",
     "name": "LLM Stats",
     "url": "https://llm-stats.com",
-    "fetched_at": "2027-01-01T05:18:29.381530012+00:00",
+    "fetched_at": "2027-01-02T00:18:51.555974918+00:00",
     "verified": true
   },
   "metrics": [
@@ -12,7 +12,7 @@
       "label": "Agents",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2027-01-01T05:17:41.575372Z",
+      "last_updated": "2027-01-02T00:18:02.117082Z",
       "description": "Capability on agentic, multi-step tool-using tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -20,7 +20,7 @@
       "label": "Code",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2027-01-01T05:17:42.066398Z",
+      "last_updated": "2027-01-02T00:18:02.348091Z",
       "description": "Capability on programming and code-generation tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -28,7 +28,7 @@
       "label": "Finance",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2027-01-01T05:17:42.610066Z",
+      "last_updated": "2027-01-02T00:18:02.817529Z",
       "description": "Capability on finance-domain tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -36,7 +36,7 @@
       "label": "Frontend Dev",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2027-01-01T05:17:42.840454Z",
+      "last_updated": "2027-01-02T00:18:02.988946Z",
       "description": "Capability on front-end / web-UI development tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better.",
       "short_label": "Front. Dev"
     },
@@ -45,7 +45,7 @@
       "label": "General",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2027-01-01T05:17:43.025284Z",
+      "last_updated": "2027-01-02T00:18:03.231754Z",
       "description": "Overall general-capability rating across all tracked benchmarks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -53,7 +53,7 @@
       "label": "Healthcare",
       "kind": "index",
       "group": "Categories I",
-      "last_updated": "2027-01-01T05:17:43.191364Z",
+      "last_updated": "2027-01-02T00:18:03.525448Z",
       "description": "Capability on healthcare and medical-domain tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -61,7 +61,7 @@
       "label": "Legal",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2027-01-01T05:17:43.355686Z",
+      "last_updated": "2027-01-02T00:18:03.664666Z",
       "description": "Capability on legal-domain tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -69,7 +69,7 @@
       "label": "Math",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2027-01-01T05:17:43.520314Z",
+      "last_updated": "2027-01-02T00:18:03.781523Z",
       "description": "Capability on mathematical problem-solving tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -77,7 +77,7 @@
       "label": "Multimodal",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2027-01-01T05:17:43.687498Z",
+      "last_updated": "2027-01-02T00:18:03.960548Z",
       "description": "Capability on multimodal tasks spanning more than one input modality. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -85,7 +85,7 @@
       "label": "Reasoning",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2027-01-01T05:17:43.862612Z",
+      "last_updated": "2027-01-02T00:18:04.113246Z",
       "description": "Capability on logical and multi-step reasoning tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     },
     {
@@ -93,7 +93,7 @@
       "label": "Vision",
       "kind": "index",
       "group": "Categories II",
-      "last_updated": "2027-01-01T05:17:44.028999Z",
+      "last_updated": "2027-01-02T00:18:04.277135Z",
       "description": "Capability on visual understanding tasks. Score is an LLM Stats TrueSkill rating (a conservative skill estimate from the benchmarks tagged with this category); higher is better."
     }
   ],
@@ -108,63 +108,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 45.72,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 45.67,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 45.62,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 45.44,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
           "value": 57.75,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 51.42,
-          "date": "2027-01-01T05:17:43.862612Z"
-        }
-      }
-    },
-    {
-      "id": "claude-fable-5-2",
-      "name": "Claude Fable 5.2",
-      "display_name": "Claude Fable 5.2",
-      "creator": "anthropic",
-      "creator_name": "Anthropic",
-      "release_date": "2026-11-09",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 44.56,
-          "date": "2027-01-01T05:17:41.575372Z"
-        },
-        "code": {
-          "value": 45.04,
-          "date": "2027-01-01T05:17:42.066398Z"
-        },
-        "general": {
-          "value": 58.26,
-          "date": "2027-01-01T05:17:43.025284Z"
-        },
-        "healthcare": {
-          "value": 30.59,
-          "date": "2027-01-01T05:17:43.191364Z"
-        },
-        "math": {
-          "value": 47.18,
-          "date": "2027-01-01T05:17:43.520314Z"
-        },
-        "multimodal": {
-          "value": 37.79,
-          "date": "2027-01-01T05:17:43.687498Z"
-        },
-        "reasoning": {
-          "value": 58.39,
-          "date": "2027-01-01T05:17:43.862612Z"
-        },
-        "vision": {
-          "value": 42.77,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "value": 51.41,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -178,36 +135,79 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 44.37,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 44.42,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 42.74,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 42.72,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 60.06,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 59.93,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "healthcare": {
           "value": 35.54,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "math": {
           "value": 37.32,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 42.6,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 57.79,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 57.58,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 45.48,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
+        }
+      }
+    },
+    {
+      "id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "display_name": "Claude Fable 5.2",
+      "creator": "anthropic",
+      "creator_name": "Anthropic",
+      "release_date": "2026-11-09",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 44.24,
+          "date": "2027-01-02T00:18:02.117082Z"
+        },
+        "code": {
+          "value": 44.67,
+          "date": "2027-01-02T00:18:02.348091Z"
+        },
+        "general": {
+          "value": 57.99,
+          "date": "2027-01-02T00:18:03.231754Z"
+        },
+        "healthcare": {
+          "value": 30.59,
+          "date": "2027-01-02T00:18:03.525448Z"
+        },
+        "math": {
+          "value": 47.18,
+          "date": "2027-01-02T00:18:03.781523Z"
+        },
+        "multimodal": {
+          "value": 37.79,
+          "date": "2027-01-02T00:18:03.960548Z"
+        },
+        "reasoning": {
+          "value": 58.11,
+          "date": "2027-01-02T00:18:04.113246Z"
+        },
+        "vision": {
+          "value": 42.77,
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -221,32 +221,59 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 43.19,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 43.28,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 40.28,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 40.27,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 55.68,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 55.57,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "healthcare": {
           "value": 32.11,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "multimodal": {
           "value": 37.13,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 53.25,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 53.09,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 39.52,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
+        }
+      }
+    },
+    {
+      "id": "grok-5-beta",
+      "name": "Grok 5 Beta",
+      "display_name": "Grok 5 Beta",
+      "creator": "xai",
+      "creator_name": "xAI",
+      "release_date": "2026-12-31",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 42.75,
+          "date": "2027-01-02T00:18:02.117082Z"
+        },
+        "code": {
+          "value": 36.69,
+          "date": "2027-01-02T00:18:02.348091Z"
+        },
+        "general": {
+          "value": 55.25,
+          "date": "2027-01-02T00:18:03.231754Z"
+        },
+        "reasoning": {
+          "value": 52.53,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -260,24 +287,24 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 42.43,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 42.36,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 41.99,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 41.66,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 55.73,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 55.75,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 30.98,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 52.57,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 52.55,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -291,28 +318,28 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 42.12,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 42.09,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 37.8,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 37.71,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 55.46,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 55.43,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 33.18,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 54.86,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 54.82,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 33.59,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -327,27 +354,27 @@
       "scores": {
         "agents": {
           "value": 41.21,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
           "value": 39.46,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 56.92,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 56.83,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 32.78,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
           "value": 51.16,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 34.22,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -361,32 +388,32 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 41.12,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 40.96,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 43.0,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 42.82,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 55.84,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 55.67,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 40.74,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 37.56,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 55.39,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 55.2,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 39.14,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -400,20 +427,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 40.47,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 40.44,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 39.66,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 39.54,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 54.4,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 54.39,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 53.0,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 52.97,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -427,32 +454,32 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 40.13,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 40.05,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 39.92,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 39.74,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "frontend_development": {
           "value": 18.75,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "general": {
-          "value": 54.12,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 54.05,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 31.52,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 52.59,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 52.55,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 30.4,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -466,20 +493,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 39.58,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 39.54,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 39.91,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 39.77,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 52.32,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 52.31,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 46.86,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 46.85,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -493,28 +520,28 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 39.29,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 39.28,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 38.41,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 38.38,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 53.74,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 53.71,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 36.3,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 53.32,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 53.29,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 40.24,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -528,36 +555,36 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 39.28,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 39.19,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 41.05,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 40.93,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 55.0,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 54.86,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "healthcare": {
           "value": 37.96,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "math": {
           "value": 37.64,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 34.42,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 53.71,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 53.55,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 35.95,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -571,20 +598,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 37.51,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 37.45,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 32.42,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 32.17,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 50.55,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 50.46,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 50.77,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 50.76,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -598,28 +625,28 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 37.48,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 37.43,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 37.1,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 37.0,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 51.07,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 51.03,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 32.81,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 49.29,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 49.26,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 33.62,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -633,32 +660,32 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 37.05,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 36.97,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 36.26,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 36.21,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 51.81,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 51.73,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 38.67,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 37.37,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 51.43,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 51.33,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 38.02,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -672,16 +699,16 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 36.69,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 36.67,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 38.4,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 38.37,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 49.56,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 49.46,
+          "date": "2027-01-02T00:18:03.231754Z"
         }
       }
     },
@@ -695,20 +722,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 36.31,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 36.28,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 35.99,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 35.91,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 50.65,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 50.63,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 47.6,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 47.58,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -722,16 +749,16 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 36.21,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 36.19,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 37.25,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 37.21,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 48.93,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 48.82,
+          "date": "2027-01-02T00:18:03.231754Z"
         }
       }
     },
@@ -745,28 +772,28 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 36.2,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 36.13,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 33.35,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 33.21,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 48.98,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 48.92,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 33.54,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 48.76,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 48.68,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 33.09,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -781,27 +808,27 @@
       "scores": {
         "agents": {
           "value": 35.16,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
           "value": 34.54,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 48.22,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 48.19,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 32.91,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 46.19,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 46.15,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 31.96,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -815,28 +842,28 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.98,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 34.97,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "general": {
-          "value": 50.34,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 50.32,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 44.24,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 30.44,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
           "value": 48.78,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 40.7,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -850,20 +877,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.89,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 34.84,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
           "value": 32.74,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 48.86,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 48.79,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 47.7,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 47.6,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -877,20 +904,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.73,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 34.57,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 33.07,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 33.03,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 48.21,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 48.09,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 47.73,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 47.55,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -904,32 +931,32 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.36,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 34.35,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 35.25,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 35.22,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 49.6,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 49.54,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 36.2,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 31.89,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 49.38,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 49.37,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 32.21,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -943,28 +970,28 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.36,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 34.3,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
           "value": 33.44,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 50.38,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 50.33,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 43.4,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "reasoning": {
-          "value": 50.95,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 50.87,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 37.43,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -978,40 +1005,40 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 34.09,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 34.05,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 37.66,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 37.65,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "finance": {
           "value": 27.03,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 36.89,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "general": {
-          "value": 49.6,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 49.57,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 42.11,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 30.14,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 48.15,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 48.11,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 35.0,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1026,27 +1053,27 @@
       "scores": {
         "agents": {
           "value": 33.92,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 34.41,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 34.4,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 46.77,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 46.74,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 30.6,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 45.54,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 45.52,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 30.18,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1061,11 +1088,11 @@
       "scores": {
         "agents": {
           "value": 33.88,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "reasoning": {
           "value": 45.59,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -1079,20 +1106,20 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 33.72,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 33.71,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 33.11,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 33.1,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 48.84,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 48.82,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 47.97,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 47.95,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -1106,16 +1133,16 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 33.59,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 33.57,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 35.92,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 35.88,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 46.62,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 46.54,
+          "date": "2027-01-02T00:18:03.231754Z"
         }
       }
     },
@@ -1129,8 +1156,8 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 33.19,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 33.12,
+          "date": "2027-01-02T00:18:02.117082Z"
         }
       }
     },
@@ -1144,36 +1171,36 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 33.17,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 33.11,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 33.24,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 33.23,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 50.3,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 50.24,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "healthcare": {
           "value": 29.59,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "math": {
           "value": 36.46,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 33.89,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 47.88,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 47.79,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 34.71,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1187,16 +1214,16 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 33.03,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 33.01,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 34.54,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 34.49,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 46.04,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 45.96,
+          "date": "2027-01-02T00:18:03.231754Z"
         }
       }
     },
@@ -1210,51 +1237,20 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 32.93,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 32.85,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "finance": {
           "value": 30.95,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "reasoning": {
-          "value": 45.1,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 45.06,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 34.04,
-          "date": "2027-01-01T05:17:44.028999Z"
-        }
-      }
-    },
-    {
-      "id": "kimi-k3.2-flash",
-      "name": "Kimi K3.2 Flash",
-      "display_name": "Kimi K3.2 Flash",
-      "creator": "moonshotai",
-      "creator_name": "Moonshot AI",
-      "release_date": "2026-12-22",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 32.89,
-          "date": "2027-01-01T05:17:41.575372Z"
-        },
-        "general": {
-          "value": 47.69,
-          "date": "2027-01-01T05:17:43.025284Z"
-        },
-        "multimodal": {
-          "value": 35.75,
-          "date": "2027-01-01T05:17:43.687498Z"
-        },
-        "reasoning": {
-          "value": 47.72,
-          "date": "2027-01-01T05:17:43.862612Z"
-        },
-        "vision": {
-          "value": 35.55,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1268,32 +1264,32 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 32.87,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 32.84,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 34.7,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 34.68,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 48.05,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 48.02,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 42.29,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 34.35,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 48.06,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 48.03,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 34.42,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1306,36 +1302,36 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 32.82,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 32.81,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 39.09,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 39.07,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "frontend_development": {
           "value": 35.69,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "general": {
-          "value": 51.73,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 51.72,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 47.58,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 35.21,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 53.15,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 53.13,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 38.97,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1349,28 +1345,59 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 32.71,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 32.69,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 33.76,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 33.73,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 47.61,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 47.58,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 42.12,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "reasoning": {
-          "value": 48.04,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 48.03,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 34.78,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "display_name": "Kimi K3.2 Flash",
+      "creator": "moonshotai",
+      "creator_name": "Moonshot AI",
+      "release_date": "2026-12-22",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 32.5,
+          "date": "2027-01-02T00:18:02.117082Z"
+        },
+        "general": {
+          "value": 47.49,
+          "date": "2027-01-02T00:18:03.231754Z"
+        },
+        "multimodal": {
+          "value": 35.75,
+          "date": "2027-01-02T00:18:03.960548Z"
+        },
+        "reasoning": {
+          "value": 47.45,
+          "date": "2027-01-02T00:18:04.113246Z"
+        },
+        "vision": {
+          "value": 35.55,
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1384,16 +1411,16 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 32.44,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 32.43,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "general": {
-          "value": 45.77,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 45.74,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 44.87,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 44.84,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -1407,32 +1434,32 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 32.41,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 32.39,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 33.16,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 33.15,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 47.2,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 47.18,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 37.38,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 34.19,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 46.47,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 46.46,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 32.11,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1447,11 +1474,11 @@
       "scores": {
         "agents": {
           "value": 32.11,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
           "value": 32.92,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         }
       }
     },
@@ -1466,30 +1493,15 @@
       "scores": {
         "agents": {
           "value": 32.09,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 32.7,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 32.69,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 45.41,
-          "date": "2027-01-01T05:17:43.025284Z"
-        }
-      }
-    },
-    {
-      "id": "gpt-6.2-astra-law",
-      "name": "GPT-6.2 Astra Law",
-      "display_name": "GPT-6.2 Astra Law",
-      "creator": "openai",
-      "creator_name": "OpenAI",
-      "release_date": "2026-11-17",
-      "open_weights": false,
-      "scores": {
-        "agents": {
-          "value": 32.01,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 45.38,
+          "date": "2027-01-02T00:18:03.231754Z"
         }
       }
     },
@@ -1503,16 +1515,31 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 31.93,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 31.92,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
           "value": 32.59,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "multimodal": {
           "value": 28.28,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
+        }
+      }
+    },
+    {
+      "id": "gpt-6.2-astra-law",
+      "name": "GPT-6.2 Astra Law",
+      "display_name": "GPT-6.2 Astra Law",
+      "creator": "openai",
+      "creator_name": "OpenAI",
+      "release_date": "2026-11-17",
+      "open_weights": false,
+      "scores": {
+        "agents": {
+          "value": 31.84,
+          "date": "2027-01-02T00:18:02.117082Z"
         }
       }
     },
@@ -1527,11 +1554,11 @@
       "scores": {
         "agents": {
           "value": 31.82,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
           "value": 32.11,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         }
       }
     },
@@ -1545,32 +1572,32 @@
       "open_weights": false,
       "scores": {
         "agents": {
-          "value": 31.7,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 31.63,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 31.37,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 31.22,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "finance": {
           "value": 26.43,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "general": {
-          "value": 45.72,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 45.65,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 30.49,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 46.29,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 46.24,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 30.83,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1584,28 +1611,28 @@
       "open_weights": true,
       "scores": {
         "agents": {
-          "value": 31.57,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "value": 31.56,
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 31.83,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 31.82,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 47.53,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 47.51,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 36.54,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 47.02,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 47.01,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 36.3,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1620,54 +1647,19 @@
       "scores": {
         "agents": {
           "value": 31.2,
-          "date": "2027-01-01T05:17:41.575372Z"
+          "date": "2027-01-02T00:18:02.117082Z"
         },
         "code": {
-          "value": 32.14,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 32.11,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 46.0,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 45.97,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "reasoning": {
-          "value": 44.94,
-          "date": "2027-01-01T05:17:43.862612Z"
-        }
-      }
-    },
-    {
-      "id": "deepseek-v4-pro-0813",
-      "name": "DeepSeek-V4-Pro-0813",
-      "display_name": "DeepSeek-V4-Pro-0813",
-      "creator": "deepseek",
-      "creator_name": "DeepSeek",
-      "release_date": "2026-08-13",
-      "open_weights": true,
-      "scores": {
-        "agents": {
-          "value": 30.86,
-          "date": "2027-01-01T05:17:41.575372Z"
-        },
-        "code": {
-          "value": 33.33,
-          "date": "2027-01-01T05:17:42.066398Z"
-        },
-        "general": {
-          "value": 46.85,
-          "date": "2027-01-01T05:17:43.025284Z"
-        },
-        "math": {
-          "value": 38.57,
-          "date": "2027-01-01T05:17:43.520314Z"
-        },
-        "reasoning": {
-          "value": 45.61,
-          "date": "2027-01-01T05:17:43.862612Z"
-        },
-        "vision": {
-          "value": 33.53,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "value": 44.93,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -1682,23 +1674,23 @@
       "scores": {
         "code": {
           "value": 34.97,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "frontend_development": {
           "value": 31.58,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "general": {
-          "value": 45.33,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 45.31,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 28.4,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
           "value": 46.4,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -1713,31 +1705,62 @@
       "scores": {
         "code": {
           "value": 33.77,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "frontend_development": {
           "value": 33.76,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "general": {
-          "value": 46.98,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 46.97,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 40.1,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 34.64,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 47.63,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 47.62,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 36.42,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-pro-0813",
+      "name": "DeepSeek-V4-Pro-0813",
+      "display_name": "DeepSeek-V4-Pro-0813",
+      "creator": "deepseek",
+      "creator_name": "DeepSeek",
+      "release_date": "2026-08-13",
+      "open_weights": true,
+      "scores": {
+        "code": {
+          "value": 33.33,
+          "date": "2027-01-02T00:18:02.348091Z"
+        },
+        "general": {
+          "value": 46.84,
+          "date": "2027-01-02T00:18:03.231754Z"
+        },
+        "math": {
+          "value": 38.57,
+          "date": "2027-01-02T00:18:03.781523Z"
+        },
+        "reasoning": {
+          "value": 45.6,
+          "date": "2027-01-02T00:18:04.113246Z"
+        },
+        "vision": {
+          "value": 33.53,
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1751,16 +1774,16 @@
       "open_weights": false,
       "scores": {
         "code": {
-          "value": 33.23,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 33.17,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 46.59,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 46.52,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 28.5,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         }
       }
     },
@@ -1775,11 +1798,11 @@
       "scores": {
         "code": {
           "value": 32.78,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "frontend_development": {
           "value": 34.65,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -1793,20 +1816,20 @@
       "open_weights": true,
       "scores": {
         "code": {
-          "value": 32.13,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "value": 32.12,
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "general": {
-          "value": 46.07,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 46.03,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 37.0,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "reasoning": {
-          "value": 46.57,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 46.53,
+          "date": "2027-01-02T00:18:04.113246Z"
         }
       }
     },
@@ -1821,27 +1844,27 @@
       "scores": {
         "code": {
           "value": 31.12,
-          "date": "2027-01-01T05:17:42.066398Z"
+          "date": "2027-01-02T00:18:02.348091Z"
         },
         "finance": {
           "value": 30.55,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 32.97,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "math": {
           "value": 39.67,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 30.9,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 33.58,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1854,29 +1877,25 @@
       "release_date": "2026-05-19",
       "open_weights": false,
       "scores": {
-        "code": {
-          "value": 31.09,
-          "date": "2027-01-01T05:17:42.066398Z"
-        },
         "finance": {
           "value": 40.6,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 28.31,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 44.97,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 44.68,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 42.63,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -1891,23 +1910,23 @@
       "scores": {
         "finance": {
           "value": 39.04,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 21.32,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 39.34,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 39.04,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 36.35,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -1922,27 +1941,27 @@
       "scores": {
         "finance": {
           "value": 36.99,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 25.36,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 42.04,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 41.12,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 38.97,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 30.13,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         }
       }
     },
@@ -1957,31 +1976,31 @@
       "scores": {
         "finance": {
           "value": 36.94,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 23.99,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 42.19,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 41.49,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 39.43,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 33.63,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 31.77,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -1996,19 +2015,19 @@
       "scores": {
         "finance": {
           "value": 36.54,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 36.54,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 36.54,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 38.04,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -2023,31 +2042,27 @@
       "scores": {
         "finance": {
           "value": 35.32,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 32.34,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 35.65,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 39.77,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 35.87,
-          "date": "2027-01-01T05:17:43.687498Z"
-        },
-        "reasoning": {
-          "value": 44.86,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 33.67,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -2062,19 +2077,19 @@
       "scores": {
         "finance": {
           "value": 35.29,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 38.03,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 35.29,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 36.0,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -2089,7 +2104,7 @@
       "scores": {
         "finance": {
           "value": 34.52,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         }
       }
     },
@@ -2104,15 +2119,15 @@
       "scores": {
         "finance": {
           "value": 33.98,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 34.73,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 33.98,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2127,15 +2142,15 @@
       "scores": {
         "finance": {
           "value": 33.59,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 33.59,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 33.59,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2151,15 +2166,15 @@
       "scores": {
         "finance": {
           "value": 33.36,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 32.31,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 33.48,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2175,19 +2190,19 @@
       "scores": {
         "finance": {
           "value": 32.92,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 19.73,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 33.14,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 32.92,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2202,19 +2217,19 @@
       "scores": {
         "finance": {
           "value": 32.53,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 22.94,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 36.12,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 32.53,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2229,15 +2244,15 @@
       "scores": {
         "finance": {
           "value": 32.43,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 34.76,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 32.43,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2252,23 +2267,23 @@
       "scores": {
         "finance": {
           "value": 32.2,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 29.23,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 32.2,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 32.2,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 40.27,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -2284,15 +2299,15 @@
       "scores": {
         "finance": {
           "value": 32.09,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 31.89,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 31.88,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2307,23 +2322,23 @@
       "scores": {
         "finance": {
           "value": 31.58,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 22.53,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 34.5,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 31.58,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 36.57,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -2338,11 +2353,11 @@
       "scores": {
         "finance": {
           "value": 31.56,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "legal": {
           "value": 26.24,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2357,15 +2372,15 @@
       "scores": {
         "finance": {
           "value": 31.38,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 31.95,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 31.38,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2380,15 +2395,15 @@
       "scores": {
         "finance": {
           "value": 30.99,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 30.99,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 30.99,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2403,27 +2418,27 @@
       "scores": {
         "finance": {
           "value": 30.56,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 30.33,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 32.49,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 39.03,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 31.58,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 29.54,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -2438,15 +2453,15 @@
       "scores": {
         "finance": {
           "value": 29.5,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 33.41,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 29.5,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2462,11 +2477,11 @@
       "scores": {
         "finance": {
           "value": 29.4,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "legal": {
           "value": 26.95,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2481,23 +2496,23 @@
       "scores": {
         "finance": {
           "value": 29.34,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 24.93,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 29.34,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 29.34,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 36.77,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -2512,11 +2527,11 @@
       "scores": {
         "finance": {
           "value": 28.99,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 27.16,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -2531,15 +2546,15 @@
       "scores": {
         "finance": {
           "value": 28.82,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 28.82,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 28.82,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2555,19 +2570,19 @@
       "scores": {
         "finance": {
           "value": 28.33,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 34.73,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 33.75,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 35.93,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -2582,23 +2597,23 @@
       "scores": {
         "finance": {
           "value": 28.32,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 26.25,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 28.32,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 28.32,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         },
         "math": {
           "value": 39.27,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -2613,15 +2628,15 @@
       "scores": {
         "finance": {
           "value": 28.29,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 28.57,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 27.92,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2636,19 +2651,19 @@
       "scores": {
         "finance": {
           "value": 28.08,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "frontend_development": {
           "value": 19.34,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 31.5,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 28.08,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2664,15 +2679,15 @@
       "scores": {
         "finance": {
           "value": 27.96,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 27.05,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 26.34,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2688,15 +2703,15 @@
       "scores": {
         "finance": {
           "value": 27.92,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 27.45,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 27.17,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2711,27 +2726,23 @@
       "scores": {
         "finance": {
           "value": 27.85,
-          "date": "2027-01-01T05:17:42.610066Z"
-        },
-        "general": {
-          "value": 45.3,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "math": {
           "value": 41.55,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 31.37,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
           "value": 47.02,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 34.46,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -2746,15 +2757,15 @@
       "scores": {
         "finance": {
           "value": 27.75,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "multimodal": {
           "value": 30.54,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 31.04,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -2770,7 +2781,7 @@
       "scores": {
         "finance": {
           "value": 27.59,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         }
       }
     },
@@ -2786,15 +2797,15 @@
       "scores": {
         "finance": {
           "value": 27.36,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 27.43,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 27.36,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2809,15 +2820,15 @@
       "scores": {
         "finance": {
           "value": 27.32,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "healthcare": {
           "value": 27.32,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 27.32,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2832,23 +2843,23 @@
       "scores": {
         "finance": {
           "value": 27.27,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "math": {
           "value": 38.26,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 30.96,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 45.09,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 45.08,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 35.24,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -2863,7 +2874,7 @@
       "scores": {
         "finance": {
           "value": 26.78,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         }
       }
     },
@@ -2878,11 +2889,11 @@
       "scores": {
         "finance": {
           "value": 26.75,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "legal": {
           "value": 26.75,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2897,11 +2908,11 @@
       "scores": {
         "finance": {
           "value": 26.71,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "legal": {
           "value": 26.71,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2916,11 +2927,11 @@
       "scores": {
         "finance": {
           "value": 26.58,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "legal": {
           "value": 26.58,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2935,30 +2946,11 @@
       "scores": {
         "finance": {
           "value": 26.56,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "legal": {
           "value": 26.56,
-          "date": "2027-01-01T05:17:43.355686Z"
-        }
-      }
-    },
-    {
-      "id": "seed-2.0-mini",
-      "name": "Seed 2.0 Mini",
-      "display_name": "Seed 2.0 Mini",
-      "creator": "bytedance",
-      "creator_name": "ByteDance",
-      "release_date": "2026-02-17",
-      "open_weights": false,
-      "scores": {
-        "finance": {
-          "value": 26.49,
-          "date": "2027-01-01T05:17:42.610066Z"
-        },
-        "legal": {
-          "value": 26.49,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2973,11 +2965,30 @@
       "scores": {
         "finance": {
           "value": 26.49,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "legal": {
           "value": 26.49,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
+        }
+      }
+    },
+    {
+      "id": "seed-2.0-mini",
+      "name": "Seed 2.0 Mini",
+      "display_name": "Seed 2.0 Mini",
+      "creator": "bytedance",
+      "creator_name": "ByteDance",
+      "release_date": "2026-02-17",
+      "open_weights": false,
+      "scores": {
+        "finance": {
+          "value": 26.49,
+          "date": "2027-01-02T00:18:02.817529Z"
+        },
+        "legal": {
+          "value": 26.49,
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -2993,11 +3004,11 @@
       "scores": {
         "finance": {
           "value": 26.42,
-          "date": "2027-01-01T05:17:42.610066Z"
+          "date": "2027-01-02T00:18:02.817529Z"
         },
         "legal": {
           "value": 26.42,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3012,23 +3023,23 @@
       "scores": {
         "frontend_development": {
           "value": 32.25,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "math": {
           "value": 36.65,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 30.93,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 44.87,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 44.85,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 33.4,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -3043,7 +3054,7 @@
       "scores": {
         "frontend_development": {
           "value": 30.95,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3058,7 +3069,7 @@
       "scores": {
         "frontend_development": {
           "value": 30.36,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3073,11 +3084,11 @@
       "scores": {
         "frontend_development": {
           "value": 29.78,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "math": {
           "value": 40.64,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -3092,15 +3103,15 @@
       "scores": {
         "frontend_development": {
           "value": 29.34,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "math": {
           "value": 42.71,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "vision": {
           "value": 31.27,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -3115,11 +3126,11 @@
       "scores": {
         "frontend_development": {
           "value": 28.82,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 29.28,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         }
       }
     },
@@ -3134,7 +3145,7 @@
       "scores": {
         "frontend_development": {
           "value": 28.09,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3149,15 +3160,15 @@
       "scores": {
         "frontend_development": {
           "value": 27.95,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "math": {
           "value": 36.58,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 30.35,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         }
       }
     },
@@ -3172,7 +3183,7 @@
       "scores": {
         "frontend_development": {
           "value": 27.82,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3187,19 +3198,19 @@
       "scores": {
         "frontend_development": {
           "value": 27.62,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 31.85,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "math": {
           "value": 37.51,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 29.79,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         }
       }
     },
@@ -3214,7 +3225,7 @@
       "scores": {
         "frontend_development": {
           "value": 26.7,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3229,7 +3240,7 @@
       "scores": {
         "frontend_development": {
           "value": 25.8,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3244,7 +3255,7 @@
       "scores": {
         "frontend_development": {
           "value": 24.84,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3259,7 +3270,7 @@
       "scores": {
         "frontend_development": {
           "value": 24.66,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3274,15 +3285,15 @@
       "scores": {
         "frontend_development": {
           "value": 24.49,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 29.65,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "math": {
           "value": 37.24,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -3297,7 +3308,7 @@
       "scores": {
         "frontend_development": {
           "value": 24.41,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3312,7 +3323,7 @@
       "scores": {
         "frontend_development": {
           "value": 23.76,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3327,7 +3338,7 @@
       "scores": {
         "frontend_development": {
           "value": 23.58,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3342,23 +3353,23 @@
       "scores": {
         "frontend_development": {
           "value": 23.35,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 34.16,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "math": {
           "value": 40.5,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 30.89,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 31.02,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -3373,7 +3384,7 @@
       "scores": {
         "frontend_development": {
           "value": 22.12,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3388,7 +3399,7 @@
       "scores": {
         "frontend_development": {
           "value": 21.72,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3404,11 +3415,11 @@
       "scores": {
         "frontend_development": {
           "value": 21.31,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 31.17,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         }
       }
     },
@@ -3423,11 +3434,11 @@
       "scores": {
         "frontend_development": {
           "value": 21.11,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 31.13,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         }
       }
     },
@@ -3442,11 +3453,11 @@
       "scores": {
         "frontend_development": {
           "value": 20.92,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 31.11,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         }
       }
     },
@@ -3461,15 +3472,15 @@
       "scores": {
         "frontend_development": {
           "value": 20.91,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         },
         "healthcare": {
           "value": 35.18,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "math": {
           "value": 37.38,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -3484,7 +3495,7 @@
       "scores": {
         "frontend_development": {
           "value": 20.52,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3500,7 +3511,7 @@
       "scores": {
         "frontend_development": {
           "value": 20.12,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3515,7 +3526,7 @@
       "scores": {
         "frontend_development": {
           "value": 18.95,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3530,7 +3541,7 @@
       "scores": {
         "frontend_development": {
           "value": 18.76,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3545,7 +3556,7 @@
       "scores": {
         "frontend_development": {
           "value": 18.56,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3560,7 +3571,7 @@
       "scores": {
         "frontend_development": {
           "value": 18.37,
-          "date": "2027-01-01T05:17:42.840454Z"
+          "date": "2027-01-02T00:18:02.988946Z"
         }
       }
     },
@@ -3574,24 +3585,24 @@
       "open_weights": true,
       "scores": {
         "general": {
-          "value": 46.22,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 46.14,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "math": {
           "value": 37.76,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 30.2,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
-          "value": 45.9,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "value": 45.88,
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 31.86,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -3605,16 +3616,16 @@
       "open_weights": false,
       "scores": {
         "general": {
-          "value": 45.38,
-          "date": "2027-01-01T05:17:43.025284Z"
+          "value": 45.35,
+          "date": "2027-01-02T00:18:03.231754Z"
         },
         "multimodal": {
           "value": 31.67,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 31.16,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -3629,7 +3640,7 @@
       "scores": {
         "healthcare": {
           "value": 30.98,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         }
       }
     },
@@ -3644,7 +3655,7 @@
       "scores": {
         "healthcare": {
           "value": 30.69,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         }
       }
     },
@@ -3659,11 +3670,11 @@
       "scores": {
         "healthcare": {
           "value": 27.51,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "legal": {
           "value": 26.11,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3678,7 +3689,7 @@
       "scores": {
         "healthcare": {
           "value": 27.23,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         }
       }
     },
@@ -3693,7 +3704,7 @@
       "scores": {
         "healthcare": {
           "value": 27.23,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         }
       }
     },
@@ -3709,11 +3720,11 @@
       "scores": {
         "healthcare": {
           "value": 27.18,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         },
         "math": {
           "value": 37.77,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -3728,7 +3739,7 @@
       "scores": {
         "healthcare": {
           "value": 27.16,
-          "date": "2027-01-01T05:17:43.191364Z"
+          "date": "2027-01-02T00:18:03.525448Z"
         }
       }
     },
@@ -3743,7 +3754,7 @@
       "scores": {
         "legal": {
           "value": 27.02,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3758,7 +3769,7 @@
       "scores": {
         "legal": {
           "value": 26.41,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3773,7 +3784,7 @@
       "scores": {
         "legal": {
           "value": 26.39,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3788,7 +3799,7 @@
       "scores": {
         "legal": {
           "value": 26.26,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3803,7 +3814,7 @@
       "scores": {
         "legal": {
           "value": 25.98,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3818,7 +3829,7 @@
       "scores": {
         "legal": {
           "value": 25.92,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3833,7 +3844,7 @@
       "scores": {
         "legal": {
           "value": 25.6,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3848,7 +3859,7 @@
       "scores": {
         "legal": {
           "value": 25.3,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3863,7 +3874,7 @@
       "scores": {
         "legal": {
           "value": 25.24,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3878,7 +3889,7 @@
       "scores": {
         "legal": {
           "value": 25.19,
-          "date": "2027-01-01T05:17:43.355686Z"
+          "date": "2027-01-02T00:18:03.664666Z"
         }
       }
     },
@@ -3892,7 +3903,7 @@
       "scores": {
         "math": {
           "value": 41.68,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -3907,11 +3918,11 @@
       "scores": {
         "math": {
           "value": 40.92,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "vision": {
           "value": 29.59,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -3926,7 +3937,7 @@
       "scores": {
         "math": {
           "value": 38.56,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -3941,11 +3952,11 @@
       "scores": {
         "math": {
           "value": 37.32,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "vision": {
           "value": 31.37,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -3960,15 +3971,15 @@
       "scores": {
         "math": {
           "value": 36.18,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         },
         "multimodal": {
           "value": 29.31,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 29.32,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -3983,7 +3994,7 @@
       "scores": {
         "math": {
           "value": 35.74,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -3998,7 +4009,7 @@
       "scores": {
         "math": {
           "value": 35.66,
-          "date": "2027-01-01T05:17:43.520314Z"
+          "date": "2027-01-02T00:18:03.781523Z"
         }
       }
     },
@@ -4013,11 +4024,11 @@
       "scores": {
         "multimodal": {
           "value": 34.67,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 32.15,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -4032,15 +4043,15 @@
       "scores": {
         "multimodal": {
           "value": 33.74,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
           "value": 46.35,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 33.08,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -4055,15 +4066,15 @@
       "scores": {
         "multimodal": {
           "value": 33.72,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "reasoning": {
           "value": 46.25,
-          "date": "2027-01-01T05:17:43.862612Z"
+          "date": "2027-01-02T00:18:04.113246Z"
         },
         "vision": {
           "value": 33.04,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -4078,11 +4089,11 @@
       "scores": {
         "multimodal": {
           "value": 32.94,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 32.42,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -4097,11 +4108,11 @@
       "scores": {
         "multimodal": {
           "value": 31.67,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 30.59,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     },
@@ -4116,11 +4127,11 @@
       "scores": {
         "multimodal": {
           "value": 30.69,
-          "date": "2027-01-01T05:17:43.687498Z"
+          "date": "2027-01-02T00:18:03.960548Z"
         },
         "vision": {
           "value": 30.12,
-          "date": "2027-01-01T05:17:44.028999Z"
+          "date": "2027-01-02T00:18:04.277135Z"
         }
       }
     }
